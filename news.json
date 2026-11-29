@@ -1,15 +1,15 @@
 {
   "date": "2026-11-29",
-  "updated": "22:07",
+  "updated": "23:06",
   "items": [
     {
-      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "21:59",
-      "ts": "2026-11-29T21:59:09+05:30"
+      "time": "22:55",
+      "ts": "2026-11-29T22:55:33+05:30"
     },
     {
       "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
@@ -17,17 +17,17 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "21:48",
-      "ts": "2026-11-29T21:48:31+05:30"
+      "time": "22:37",
+      "ts": "2026-11-29T22:37:35+05:30"
     },
     {
-      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "21:36",
-      "ts": "2026-11-29T21:36:37+05:30"
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी भारत रत्न डॉ. भूपेन हजारिका की जन्म शताब्दी समारोह के समापन कार्यक्रम में शामिल हुए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343614",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "21:17",
+      "ts": "2026-11-29T21:17:00+05:30"
     },
     {
       "title": "डॉ. भूपेन हजारिका के जन्म शताब्दी समारोह के समापन कार्यक्रम में प्रधानमंत्री के संबोधन का मूल पाठ",
@@ -82,6 +82,15 @@
       "category": "Government",
       "time": "18:27",
       "ts": "2026-11-29T18:27:00+05:30"
+    },
+    {
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-11-29T17:30:00+05:30"
     },
     {
       "title": "भारत ने टोगो में आयोजित 21वें लोमे अंतरराष्ट्रीय मेले में अपनी विनिर्माण क्षमता और विविध उत्पाद पोर्टफोलियो का प्रदर्शन किया",
@@ -198,7 +207,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 17,
+      "today": 18,
       "note": ""
     },
     {
@@ -206,7 +215,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -222,7 +231,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -245,8 +254,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 3,
-      "today": 3,
+      "entries": 2,
+      "today": 2,
       "note": ""
     },
     {
@@ -442,6 +451,15 @@
       "time": "21:04",
       "ts": "2026-11-29T21:04:00+05:30"
     },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343598": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343598": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343614": {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी भारत रत्न डॉ. भूपेन हजारिका की जन्म शताब्दी समारोह के समापन कार्यक्रम में शामिल हुए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343614",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "21:17",
+      "ts": "2026-11-29T21:17:00+05:30"
+    }
   }
 }
