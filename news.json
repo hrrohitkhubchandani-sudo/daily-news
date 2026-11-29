@@ -1,7 +1,25 @@
 {
   "date": "2026-11-29",
-  "updated": "16:46",
+  "updated": "17:44",
   "items": [
+    {
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "17:34",
+      "ts": "2026-11-29T17:34:58+05:30"
+    },
+    {
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "16:47",
+      "ts": "2026-11-29T16:47:21+05:30"
+    },
     {
       "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
@@ -12,24 +30,6 @@
       "ts": "2026-11-29T16:38:15+05:30"
     },
     {
-      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "16:24",
-      "ts": "2026-11-29T16:24:17+05:30"
-    },
-    {
-      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "15:45",
-      "ts": "2026-11-29T15:45:05+05:30"
-    },
-    {
       "title": "प्रधानमंत्री ने महिला सशक्तीकरण के प्रति प्रतिबद्धता दोहराई, कहा- नारी शक्ति वंदन संशोधन समय की मांग है",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343461",
       "source": "PIB, Government of India (Hindi)",
@@ -37,6 +37,15 @@
       "category": "Government",
       "time": "15:26",
       "ts": "2026-11-29T15:26:00+05:30"
+    },
+    {
+      "title": "विद्युत मंत्रियों का सम्मेलन संपन्न, राज्यों और केंद्र शासित प्रदेशों ने बिजली क्षेत्र में प्रमुख सुधारों पर की चर्चा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343501",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:46",
+      "ts": "2026-11-29T14:46:00+05:30"
     },
     {
       "title": "भारतीय रेलवे ने पश्चिम बंगाल में काकद्वीप-गंगासागर नई रेल लाइन के लिए अंतिम स्थान सर्वेक्षण को मंजूरी दी",
@@ -126,7 +135,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 9,
+      "today": 10,
       "note": ""
     },
     {
@@ -297,6 +306,15 @@
       "category": "Government",
       "time": "15:26",
       "ts": "2026-11-29T15:26:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343501": {
+      "title": "विद्युत मंत्रियों का सम्मेलन संपन्न, राज्यों और केंद्र शासित प्रदेशों ने बिजली क्षेत्र में प्रमुख सुधारों पर की चर्चा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343501",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:46",
+      "ts": "2026-11-29T14:46:00+05:30"
     }
   }
 }
