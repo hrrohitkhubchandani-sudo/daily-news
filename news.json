@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "11:01",
+  "updated": "12:22",
   "items": [
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
@@ -8,8 +8,44 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "10:45",
-      "ts": "2026-11-29T10:45:39+05:30"
+      "time": "11:43",
+      "ts": "2026-11-29T11:43:57+05:30"
+    },
+    {
+      "title": "मन की बात की 140वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (29.11.2026)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343386",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:38",
+      "ts": "2026-11-29T11:38:00+05:30"
+    },
+    {
+      "title": "भारत में ग्रामीण पर्यटन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343381",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:11",
+      "ts": "2026-11-29T11:11:00+05:30"
+    },
+    {
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "11:10",
+      "ts": "2026-11-29T11:10:43+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने झारखंड के रामगढ़ जिले में दुर्घटना में हुई मौत पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343384",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:50",
+      "ts": "2026-11-29T09:50:00+05:30"
     },
     {
       "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
@@ -19,15 +55,6 @@
       "category": "Disasters",
       "time": "07:17",
       "ts": "2026-11-29T07:17:39+05:30"
-    },
-    {
-      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "05:10",
-      "ts": "2026-11-29T05:10:37+05:30"
     }
   ],
   "health": [
@@ -36,7 +63,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 3,
       "note": ""
     },
     {
@@ -83,7 +110,7 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 5,
+      "entries": 4,
       "today": 3,
       "note": ""
     },
@@ -126,6 +153,33 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343245": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343171": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343350": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343352": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343352": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343386": {
+      "title": "मन की बात की 140वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (29.11.2026)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343386",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:38",
+      "ts": "2026-11-29T11:38:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343381": {
+      "title": "भारत में ग्रामीण पर्यटन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343381",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:11",
+      "ts": "2026-11-29T11:11:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343384": {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने झारखंड के रामगढ़ जिले में दुर्घटना में हुई मौत पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343384",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:50",
+      "ts": "2026-11-29T09:50:00+05:30"
+    }
   }
 }
