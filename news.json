@@ -1,15 +1,42 @@
 {
   "date": "2026-11-29",
-  "updated": "14:47",
+  "updated": "15:49",
   "items": [
+    {
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "15:45",
+      "ts": "2026-11-29T15:45:05+05:30"
+    },
     {
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "14:35",
-      "ts": "2026-11-29T14:35:51+05:30"
+      "time": "15:42",
+      "ts": "2026-11-29T15:42:55+05:30"
+    },
+    {
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "15:09",
+      "ts": "2026-11-29T15:09:22+05:30"
+    },
+    {
+      "title": "भारतीय रेलवे ने पश्चिम बंगाल में काकद्वीप-गंगासागर नई रेल लाइन के लिए अंतिम स्थान सर्वेक्षण को मंजूरी दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343456",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:38",
+      "ts": "2026-11-29T14:38:00+05:30"
     },
     {
       "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world",
@@ -21,22 +48,13 @@
       "ts": "2026-11-29T14:22:41+05:30"
     },
     {
-      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "13:56",
-      "ts": "2026-11-29T13:56:12+05:30"
-    },
-    {
-      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "13:52",
-      "ts": "2026-11-29T13:52:54+05:30"
+      "title": "रक्षा मंत्री श्री राजनाथ सिंह ने पुणे स्थित रक्षा उन्नत प्रौद्योगिकी संस्थान (डीआईएटी) के 15वें दीक्षांत समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343455",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:21",
+      "ts": "2026-11-29T13:21:00+05:30"
     },
     {
       "title": "इंडिया इंटरनेशनल ट्रेड फेयर 2026 में ईपीएफओ पैवेलियन ने जीता कांस्य पदक",
@@ -99,7 +117,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 6,
+      "today": 8,
       "note": ""
     },
     {
@@ -243,6 +261,24 @@
       "category": "Government",
       "time": "12:10",
       "ts": "2026-11-29T12:10:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343456": {
+      "title": "भारतीय रेलवे ने पश्चिम बंगाल में काकद्वीप-गंगासागर नई रेल लाइन के लिए अंतिम स्थान सर्वेक्षण को मंजूरी दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343456",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:38",
+      "ts": "2026-11-29T14:38:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343455": {
+      "title": "रक्षा मंत्री श्री राजनाथ सिंह ने पुणे स्थित रक्षा उन्नत प्रौद्योगिकी संस्थान (डीआईएटी) के 15वें दीक्षांत समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343455",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:21",
+      "ts": "2026-11-29T13:21:00+05:30"
     }
   }
 }
