@@ -1,7 +1,25 @@
 {
   "date": "2026-11-29",
-  "updated": "15:49",
+  "updated": "16:46",
   "items": [
+    {
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "16:38",
+      "ts": "2026-11-29T16:38:15+05:30"
+    },
+    {
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "16:24",
+      "ts": "2026-11-29T16:24:17+05:30"
+    },
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
@@ -12,22 +30,13 @@
       "ts": "2026-11-29T15:45:05+05:30"
     },
     {
-      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "15:42",
-      "ts": "2026-11-29T15:42:55+05:30"
-    },
-    {
-      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "15:09",
-      "ts": "2026-11-29T15:09:22+05:30"
+      "title": "प्रधानमंत्री ने महिला सशक्तीकरण के प्रति प्रतिबद्धता दोहराई, कहा- नारी शक्ति वंदन संशोधन समय की मांग है",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343461",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "15:26",
+      "ts": "2026-11-29T15:26:00+05:30"
     },
     {
       "title": "भारतीय रेलवे ने पश्चिम बंगाल में काकद्वीप-गंगासागर नई रेल लाइन के लिए अंतिम स्थान सर्वेक्षण को मंजूरी दी",
@@ -117,7 +126,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 8,
+      "today": 9,
       "note": ""
     },
     {
@@ -279,6 +288,15 @@
       "category": "Government",
       "time": "13:21",
       "ts": "2026-11-29T13:21:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343461": {
+      "title": "प्रधानमंत्री ने महिला सशक्तीकरण के प्रति प्रतिबद्धता दोहराई, कहा- नारी शक्ति वंदन संशोधन समय की मांग है",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343461",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "15:26",
+      "ts": "2026-11-29T15:26:00+05:30"
     }
   }
 }
