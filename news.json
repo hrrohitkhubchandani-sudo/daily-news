@@ -1,7 +1,25 @@
 {
   "date": "2026-11-29",
-  "updated": "12:22",
+  "updated": "13:38",
   "items": [
+    {
+      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "13:29",
+      "ts": "2026-11-29T13:29:01+05:30"
+    },
+    {
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "13:12",
+      "ts": "2026-11-29T13:12:48+05:30"
+    },
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
@@ -21,6 +39,15 @@
       "ts": "2026-11-29T11:38:00+05:30"
     },
     {
+      "title": "रक्षा मंत्री ने एनडीए, खडकवासला में 151वें पाठ्यक्रम, शरद सत्र 2026 की पासिंग आउट परेड की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343413",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:24",
+      "ts": "2026-11-29T11:24:00+05:30"
+    },
+    {
       "title": "भारत में ग्रामीण पर्यटन",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343381",
       "source": "PIB, Government of India (Hindi)",
@@ -30,15 +57,6 @@
       "ts": "2026-11-29T11:11:00+05:30"
     },
     {
-      "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "11:10",
-      "ts": "2026-11-29T11:10:43+05:30"
-    },
-    {
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने झारखंड के रामगढ़ जिले में दुर्घटना में हुई मौत पर शोक व्यक्त किया",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343384",
       "source": "PIB, Government of India (Hindi)",
@@ -46,15 +64,6 @@
       "category": "Government",
       "time": "09:50",
       "ts": "2026-11-29T09:50:00+05:30"
-    },
-    {
-      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "07:17",
-      "ts": "2026-11-29T07:17:39+05:30"
     }
   ],
   "health": [
@@ -63,7 +72,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 3,
+      "today": 4,
       "note": ""
     },
     {
@@ -180,6 +189,15 @@
       "category": "Government",
       "time": "09:50",
       "ts": "2026-11-29T09:50:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343413": {
+      "title": "रक्षा मंत्री ने एनडीए, खडकवासला में 151वें पाठ्यक्रम, शरद सत्र 2026 की पासिंग आउट परेड की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343413",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:24",
+      "ts": "2026-11-29T11:24:00+05:30"
     }
   }
 }
