@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "13:38",
+  "updated": "14:47",
   "items": [
     {
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
@@ -8,17 +8,17 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "13:29",
-      "ts": "2026-11-29T13:29:01+05:30"
+      "time": "14:35",
+      "ts": "2026-11-29T14:35:51+05:30"
     },
     {
-      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "13:12",
-      "ts": "2026-11-29T13:12:48+05:30"
+      "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world",
+      "link": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:22",
+      "ts": "2026-11-29T14:22:41+05:30"
     },
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
@@ -26,8 +26,35 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "11:43",
-      "ts": "2026-11-29T11:43:57+05:30"
+      "time": "13:56",
+      "ts": "2026-11-29T13:56:12+05:30"
+    },
+    {
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "13:52",
+      "ts": "2026-11-29T13:52:54+05:30"
+    },
+    {
+      "title": "इंडिया इंटरनेशनल ट्रेड फेयर 2026 में ईपीएफओ पैवेलियन ने जीता कांस्य पदक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343425",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:05",
+      "ts": "2026-11-29T13:05:00+05:30"
+    },
+    {
+      "title": "केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया ने 100वें ‘फिट इंडिया संडेज़ ऑन साइकिल’ के ऐतिहासिक अवसर पर भारत की पहली ओलंपिक फिल्म का शुभारंभ किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343428",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:10",
+      "ts": "2026-11-29T12:10:00+05:30"
     },
     {
       "title": "मन की बात की 140वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (29.11.2026)",
@@ -72,7 +99,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 4,
+      "today": 6,
       "note": ""
     },
     {
@@ -128,7 +155,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -198,6 +225,24 @@
       "category": "Government",
       "time": "11:24",
       "ts": "2026-11-29T11:24:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343425": {
+      "title": "इंडिया इंटरनेशनल ट्रेड फेयर 2026 में ईपीएफओ पैवेलियन ने जीता कांस्य पदक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343425",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:05",
+      "ts": "2026-11-29T13:05:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343428": {
+      "title": "केंद्रीय खेल मंत्री डॉ. मनसुख मांडविया ने 100वें ‘फिट इंडिया संडेज़ ऑन साइकिल’ के ऐतिहासिक अवसर पर भारत की पहली ओलंपिक फिल्म का शुभारंभ किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343428",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:10",
+      "ts": "2026-11-29T12:10:00+05:30"
     }
   }
 }
