@@ -1,24 +1,24 @@
 {
   "date": "2026-11-29",
-  "updated": "05:01",
+  "updated": "06:11",
   "items": [
-    {
-      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "03:17",
-      "ts": "2026-11-29T03:17:33+05:30"
-    },
     {
       "title": "M 5.0 - 5 km SW of Manhattan Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "03:10",
-      "ts": "2026-11-29T03:10:44+05:30"
+      "time": "05:10",
+      "ts": "2026-11-29T05:10:37+05:30"
+    },
+    {
+      "title": "M 4.5 - 7 km WSW of Manhattan Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "05:10",
+      "ts": "2026-11-29T05:10:09+05:30"
     }
   ],
   "health": [
