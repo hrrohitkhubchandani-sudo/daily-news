@@ -1,7 +1,16 @@
 {
   "date": "2026-11-30",
-  "updated": "01:15",
+  "updated": "02:10",
   "items": [
+    {
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "01:19",
+      "ts": "2026-11-30T01:19:52+05:30"
+    },
     {
       "title": "Temporary disruption to some DWP online services",
       "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
@@ -10,15 +19,6 @@
       "category": "Government",
       "time": "00:22",
       "ts": "2026-11-30T00:22:28+05:30"
-    },
-    {
-      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "00:06",
-      "ts": "2026-11-30T00:06:18+05:30"
     }
   ],
   "health": [
