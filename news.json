@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "10:34",
+  "updated": "12:15",
   "items": [
     {
       "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
@@ -8,8 +8,17 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "10:32",
-      "ts": "2026-11-30T10:32:42+05:30"
+      "time": "12:04",
+      "ts": "2026-11-30T12:04:09+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने सांसदों से अपील की कि वे पार्टी लाइन से ऊपर उठकर महिलाओं के लिए अधिक प्रतिनिधित्व का समर्थन करें क्योंकि संसद की महत्वपूर्ण बैठक शुरू हो रही है",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343640",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:23",
+      "ts": "2026-11-30T09:23:00+05:30"
     },
     {
       "title": "New curriculum makes school unmissable and builds vital skills",
@@ -54,7 +63,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -144,6 +153,15 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343598": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343350": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343624": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343623": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343623": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343640": {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने सांसदों से अपील की कि वे पार्टी लाइन से ऊपर उठकर महिलाओं के लिए अधिक प्रतिनिधित्व का समर्थन करें क्योंकि संसद की महत्वपूर्ण बैठक शुरू हो रही है",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343640",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:23",
+      "ts": "2026-11-30T09:23:00+05:30"
+    }
   }
 }
