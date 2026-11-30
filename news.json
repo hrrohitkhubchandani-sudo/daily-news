@@ -1,7 +1,88 @@
 {
   "date": "2026-11-30",
-  "updated": "14:02",
+  "updated": "15:39",
   "items": [
+    {
+      "title": "Hosting at Christmas? Simple festive food tips for sharing food safely",
+      "link": "https://www.gov.uk/government/news/hosting-at-christmas-simple-festive-food-tips-for-sharing-food-safely",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:30",
+      "ts": "2026-11-30T15:30:10+05:30"
+    },
+    {
+      "title": "The difficult reality of inappropriate access to health and care records by staff",
+      "link": "https://www.gov.uk/government/news/the-difficult-reality-of-inappropriate-access-to-health-and-care-records-by-staff",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:26",
+      "ts": "2026-11-30T15:26:22+05:30"
+    },
+    {
+      "title": "Thousands of Online Listings Removed Following Asbestos Recalls",
+      "link": "https://www.gov.uk/government/news/thousands-of-online-listings-removed-following-asbestos-recalls",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:15",
+      "ts": "2026-11-30T15:15:00+05:30"
+    },
+    {
+      "title": "HM Treasury's Statement on Bank Sepah International Plc",
+      "link": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:00",
+      "ts": "2026-11-30T15:00:25+05:30"
+    },
+    {
+      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "14:47",
+      "ts": "2026-11-30T14:47:46+05:30"
+    },
+    {
+      "title": "New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs",
+      "link": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:37",
+      "ts": "2026-11-30T14:37:49+05:30"
+    },
+    {
+      "title": "Civil Service Pension Recovery Plan Updates",
+      "link": "https://www.gov.uk/government/publications/civil-service-pension-recovery-plan-updates",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:30",
+      "ts": "2026-11-30T14:30:01+05:30"
+    },
+    {
+      "title": "पश्चिम बंगाल के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343748",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:45",
+      "ts": "2026-11-30T13:45:00+05:30"
+    },
+    {
+      "title": "भूमि संसाधन विभाग ने म्यूनिख में आयोजित ‘ओजीसी कनेक्ट आईडेज 2026’ में 'भारत लैंड स्टैक' और भूमि शासन सुधारों को प्रदर्शित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343725",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:29",
+      "ts": "2026-11-30T13:29:00+05:30"
+    },
     {
       "title": "भारत की राष्ट्रपति आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोहों के समापन कार्यक्रम में शामिल हुईं",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701",
@@ -12,15 +93,6 @@
       "ts": "2026-11-30T13:12:00+05:30"
     },
     {
-      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "13:04",
-      "ts": "2026-11-30T13:04:18+05:30"
-    },
-    {
       "title": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री की अध्यक्षता में मंत्रालय की हिंदी सलाहकार समिति की बैठक का नई दिल्ली में आयोजन किया गया",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697",
       "source": "PIB, Government of India (Hindi)",
@@ -28,6 +100,15 @@
       "category": "Government",
       "time": "12:57",
       "ts": "2026-11-30T12:57:00+05:30"
+    },
+    {
+      "title": "आदि कर्मयोगी अभियान",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343752",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:41",
+      "ts": "2026-11-30T12:41:00+05:30"
     },
     {
       "title": "संघ लोक सेवा आयोग ने अक्टूबर, 2026 के भर्ती परिणाम घोषित किए",
@@ -108,7 +189,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 6,
+      "today": 9,
       "note": ""
     },
     {
@@ -164,7 +245,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 4,
+      "today": 10,
       "note": ""
     },
     {
@@ -252,6 +333,33 @@
       "category": "Government",
       "time": "09:21",
       "ts": "2026-11-30T09:21:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343748": {
+      "title": "पश्चिम बंगाल के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343748",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:45",
+      "ts": "2026-11-30T13:45:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343725": {
+      "title": "भूमि संसाधन विभाग ने म्यूनिख में आयोजित ‘ओजीसी कनेक्ट आईडेज 2026’ में 'भारत लैंड स्टैक' और भूमि शासन सुधारों को प्रदर्शित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343725",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:29",
+      "ts": "2026-11-30T13:29:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343752": {
+      "title": "आदि कर्मयोगी अभियान",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343752",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:41",
+      "ts": "2026-11-30T12:41:00+05:30"
     }
   }
 }
