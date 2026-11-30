@@ -1,15 +1,33 @@
 {
   "date": "2026-12-01",
-  "updated": "00:26",
+  "updated": "01:29",
   "items": [
     {
-      "title": "M 4.8 - 18 km SE of Silver Springs, Nevada",
+      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "00:22",
-      "ts": "2026-12-01T00:22:59+05:30"
+      "time": "01:19",
+      "ts": "2026-12-01T01:19:29+05:30"
+    },
+    {
+      "title": "PM letter to Liaison Committee on AI: 30 November 2026",
+      "link": "https://www.gov.uk/government/publications/pm-letter-to-liaison-committee-on-ai-30-november-2026",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "01:19",
+      "ts": "2026-12-01T01:19:18+05:30"
+    },
+    {
+      "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "01:11",
+      "ts": "2026-12-01T01:11:44+05:30"
     },
     {
       "title": "Care leavers to be fast-tracked into work through guaranteed jobs scheme",
@@ -18,7 +36,7 @@
       "country": "United Kingdom",
       "category": "Government",
       "time": "00:03",
-      "ts": "2026-12-01T00:03:16+05:30"
+      "ts": "2026-12-01T00:03:00+05:30"
     }
   ],
   "health": [
@@ -75,7 +93,7 @@
       "country": "World",
       "ok": true,
       "entries": 3,
-      "today": 1,
+      "today": 2,
       "note": ""
     },
     {
@@ -83,7 +101,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 2,
       "note": ""
     },
     {
