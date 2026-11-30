@@ -1,7 +1,97 @@
 {
   "date": "2026-11-30",
-  "updated": "18:27",
+  "updated": "19:55",
   "items": [
+    {
+      "title": "M 6.8 - 8 km WNW of Nuevo México, Mexico",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "19:52",
+      "ts": "2026-11-30T19:52:33+05:30"
+    },
+    {
+      "title": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
+      "link": "https://www.gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "19:52",
+      "ts": "2026-11-30T19:52:23+05:30"
+    },
+    {
+      "title": "Nearly £100 million boost to tackle violence against women and girls",
+      "link": "https://www.gov.uk/government/news/nearly-100-million-boost-to-tackle-violence-against-women-and-girls",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "19:14",
+      "ts": "2026-11-30T19:14:57+05:30"
+    },
+    {
+      "title": "Telecoms Minister Ian Murray writes to telecoms bosses",
+      "link": "https://www.gov.uk/government/publications/telecoms-minister-ian-murray-writes-to-telecoms-bosses",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "18:54",
+      "ts": "2026-11-30T18:54:38+05:30"
+    },
+    {
+      "title": "Writing’s on the wall for Northallerton man after ink leak",
+      "link": "https://www.gov.uk/government/news/writings-on-the-wall-for-northallerton-man-after-ink-leak",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "18:37",
+      "ts": "2026-11-30T18:37:25+05:30"
+    },
+    {
+      "title": "आर्थिक सशक्तीकरण की यात्रा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343986",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:34",
+      "ts": "2026-11-30T18:34:00+05:30"
+    },
+    {
+      "title": "Free training to support seafarers drive out on-board bullying and assault",
+      "link": "https://www.gov.uk/government/news/free-training-to-support-seafarers-drive-out-on-board-bullying-and-assault",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "18:33",
+      "ts": "2026-11-30T18:33:17+05:30"
+    },
+    {
+      "title": "आवासीय बाधाओं से लेकर शैक्षिक अवसरों तक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343987",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:24",
+      "ts": "2026-11-30T18:24:00+05:30"
+    },
+    {
+      "title": "वाणिज्य विभाग ने स्वच्छता, ई-कचरा प्रबंधन और प्रशासनिक दक्षता पर केंद्रित विशेष अभियान 6 का समापन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343956",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:00",
+      "ts": "2026-11-30T18:00:00+05:30"
+    },
+    {
+      "title": "एनएचआरसी,भारत ने उत्तर प्रदेश के गाजियाबाद में सहपाठियों द्वारा रैगिंग और प्रताड़ना के बाद एक एमबीए छात्र को चार दिन तक अस्पताल की आईसीयू में भर्ती रहने की सूचना पर स्वतः संज्ञान लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343990",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:58",
+      "ts": "2026-11-30T17:58:00+05:30"
+    },
     {
       "title": "Social tenants get stronger protections from unsafe homes",
       "link": "https://www.gov.uk/government/news/social-tenants-get-stronger-protections-from-unsafe-homes",
@@ -10,6 +100,15 @@
       "category": "Government",
       "time": "17:57",
       "ts": "2026-11-30T17:57:21+05:30"
+    },
+    {
+      "title": "साइबरएक्स-2026: मुख्यालय एकीकृत रक्षा स्टाफ के तत्वावधान में संयुक्त साइबर अभ्यास का शुभारंभ",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343945",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:57",
+      "ts": "2026-11-30T17:57:00+05:30"
     },
     {
       "title": "Tougher crossbow controls to protect lives",
@@ -21,6 +120,24 @@
       "ts": "2026-11-30T17:50:00+05:30"
     },
     {
+      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-11-30T17:30:00+05:30"
+    },
+    {
+      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-11-30T17:30:00+05:30"
+    },
+    {
       "title": "New National Park and National Landscape appointments",
       "link": "https://www.gov.uk/government/news/new-national-park-and-national-landscape-appointments",
       "source": "GOV.UK: News and communications",
@@ -28,6 +145,42 @@
       "category": "Government",
       "time": "17:30",
       "ts": "2026-11-30T17:30:00+05:30"
+    },
+    {
+      "title": "छठा भारत इंटरनेट गवर्नेंस फोरम (आईआईजीएफ 2026) चेन्नई में संपन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343979",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:12",
+      "ts": "2026-11-30T17:12:00+05:30"
+    },
+    {
+      "title": "आईटीयू पूर्णाधिकार सम्मेलन 2026 (पीपी-26) का दोहा में समापन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343974",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:03",
+      "ts": "2026-11-30T17:03:00+05:30"
+    },
+    {
+      "title": "भारत और फिलीपींस ने छठी संयुक्त रक्षा सहयोग समिति बैठक में रक्षा उपकरणों के संयुक्त अनुसंधान, विकास एवं उत्पादन के लिए सहयोग के नए अवसरों की संभावनाओं पर बातचीत की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343947",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:01",
+      "ts": "2026-11-30T17:01:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने वित्त वर्ष 2026-27 की दूसरी तिमाही में जीडीपी की 7.9 प्रतिशत वृद्धि को देश की तीव्र विकास यात्रा का प्रमाण बताया, उन्होंने सुधारों की गति निरंतर बनाए रखने का आश्वासन दिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343955",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:00",
+      "ts": "2026-11-30T17:00:00+05:30"
     },
     {
       "title": "UK supports Lebanese Army's capability on border with Syria",
@@ -93,6 +246,15 @@
       "ts": "2026-11-30T16:32:34+05:30"
     },
     {
+      "title": "पेयजल एवं स्वच्छता विभाग ने जल जीवन मिशन 2.0 के अंतर्गत ‘सुजल ग्राम संवाद’ का 13वां संस्करण आयोजित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343969",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:30",
+      "ts": "2026-11-30T16:30:00+05:30"
+    },
+    {
       "title": "Office for Budget Responsibility appoints two new non-executive members",
       "link": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
       "source": "GOV.UK: News and communications",
@@ -131,6 +293,15 @@
     {
       "title": "सितंबर 2026 (आधार वर्ष 2024-25) के लिए समग्र सेवा उत्पादन सूचकांक (आईएसपी) तथा उप-क्षेत्रीय सूचकांकों की परीक्षण श्रृंखला जारी",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343898",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:00",
+      "ts": "2026-11-30T16:00:00+05:30"
+    },
+    {
+      "title": "2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए सकल घरेलू उत्पाद का तिमाही अनुमान",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343952",
       "source": "PIB, Government of India (Hindi)",
       "country": "India",
       "category": "Government",
@@ -226,141 +397,6 @@
       "category": "Government",
       "time": "14:41",
       "ts": "2026-11-30T14:41:00+05:30"
-    },
-    {
-      "title": "New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs",
-      "link": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "14:37",
-      "ts": "2026-11-30T14:37:49+05:30"
-    },
-    {
-      "title": "Civil Service Pension Recovery Plan Updates",
-      "link": "https://www.gov.uk/government/publications/civil-service-pension-recovery-plan-updates",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "14:30",
-      "ts": "2026-11-30T14:30:01+05:30"
-    },
-    {
-      "title": "पश्चिम बंगाल के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343748",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:45",
-      "ts": "2026-11-30T13:45:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने जलवायु कार्रवाई के साथ-साथ जलवायु न्याय सुनिश्चित करने की आवश्‍यकता को रेखांकित करने वाला लेख साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343807",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:43",
-      "ts": "2026-11-30T13:43:00+05:30"
-    },
-    {
-      "title": "भूमि संसाधन विभाग ने म्यूनिख में आयोजित ‘ओजीसी कनेक्ट आईडेज 2026’ में 'भारत लैंड स्टैक' और भूमि शासन सुधारों को प्रदर्शित किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343725",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:29",
-      "ts": "2026-11-30T13:29:00+05:30"
-    },
-    {
-      "title": "भारत की राष्ट्रपति आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोहों के समापन कार्यक्रम में शामिल हुईं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:12",
-      "ts": "2026-11-30T13:12:00+05:30"
-    },
-    {
-      "title": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री की अध्यक्षता में मंत्रालय की हिंदी सलाहकार समिति की बैठक का नई दिल्ली में आयोजन किया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:57",
-      "ts": "2026-11-30T12:57:00+05:30"
-    },
-    {
-      "title": "आदि कर्मयोगी अभियान",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343752",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:41",
-      "ts": "2026-11-30T12:41:00+05:30"
-    },
-    {
-      "title": "संघ लोक सेवा आयोग ने अक्टूबर, 2026 के भर्ती परिणाम घोषित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343692",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:29",
-      "ts": "2026-11-30T11:29:00+05:30"
-    },
-    {
-      "title": "सार्वजनिक क्षेत्र के बैंक कुशल जोखिम प्रबंधन के साथ लाभप्रदता में लगातार वृद्धि कर रहे हैं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:46",
-      "ts": "2026-11-30T10:46:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने सांसदों से अपील की कि वे पार्टी लाइन से ऊपर उठकर महिलाओं के लिए अधिक प्रतिनिधित्व का समर्थन करें क्योंकि संसद की महत्वपूर्ण बैठक शुरू हो रही है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343640",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:23",
-      "ts": "2026-11-30T09:23:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने नारी को समृद्धि की प्रतीक बताते हुए उनके सम्मान का संदेश देने वाला संस्कृत सुभाषितम् साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:21",
-      "ts": "2026-11-30T09:21:00+05:30"
-    },
-    {
-      "title": "New curriculum makes school unmissable and builds vital skills",
-      "link": "https://www.gov.uk/government/news/new-curriculum-makes-school-unmissable-and-builds-vital-skills",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:40",
-      "ts": "2026-11-30T05:40:06+05:30"
-    },
-    {
-      "title": "Over 700,000 extra train seats every week on publicly owned services from December",
-      "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-11-30T05:31:04+05:30"
-    },
-    {
-      "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
-      "link": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-11-30T05:31:00+05:30"
     }
   ],
   "health": [
@@ -369,7 +405,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 19,
+      "today": 20,
       "note": ""
     },
     {
@@ -377,7 +413,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
@@ -401,7 +437,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -416,8 +452,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 1,
-      "today": 1,
+      "entries": 2,
+      "today": 2,
       "note": ""
     },
     {
@@ -630,6 +666,105 @@
       "category": "Government",
       "time": "15:25",
       "ts": "2026-11-30T15:25:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343986": {
+      "title": "आर्थिक सशक्तीकरण की यात्रा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343986",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:34",
+      "ts": "2026-11-30T18:34:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343987": {
+      "title": "आवासीय बाधाओं से लेकर शैक्षिक अवसरों तक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343987",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:24",
+      "ts": "2026-11-30T18:24:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343956": {
+      "title": "वाणिज्य विभाग ने स्वच्छता, ई-कचरा प्रबंधन और प्रशासनिक दक्षता पर केंद्रित विशेष अभियान 6 का समापन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343956",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:00",
+      "ts": "2026-11-30T18:00:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343990": {
+      "title": "एनएचआरसी,भारत ने उत्तर प्रदेश के गाजियाबाद में सहपाठियों द्वारा रैगिंग और प्रताड़ना के बाद एक एमबीए छात्र को चार दिन तक अस्पताल की आईसीयू में भर्ती रहने की सूचना पर स्वतः संज्ञान लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343990",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:58",
+      "ts": "2026-11-30T17:58:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343945": {
+      "title": "साइबरएक्स-2026: मुख्यालय एकीकृत रक्षा स्टाफ के तत्वावधान में संयुक्त साइबर अभ्यास का शुभारंभ",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343945",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:57",
+      "ts": "2026-11-30T17:57:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343979": {
+      "title": "छठा भारत इंटरनेट गवर्नेंस फोरम (आईआईजीएफ 2026) चेन्नई में संपन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343979",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:12",
+      "ts": "2026-11-30T17:12:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343974": {
+      "title": "आईटीयू पूर्णाधिकार सम्मेलन 2026 (पीपी-26) का दोहा में समापन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343974",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:03",
+      "ts": "2026-11-30T17:03:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343947": {
+      "title": "भारत और फिलीपींस ने छठी संयुक्त रक्षा सहयोग समिति बैठक में रक्षा उपकरणों के संयुक्त अनुसंधान, विकास एवं उत्पादन के लिए सहयोग के नए अवसरों की संभावनाओं पर बातचीत की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343947",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:01",
+      "ts": "2026-11-30T17:01:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343955": {
+      "title": "प्रधानमंत्री ने वित्त वर्ष 2026-27 की दूसरी तिमाही में जीडीपी की 7.9 प्रतिशत वृद्धि को देश की तीव्र विकास यात्रा का प्रमाण बताया, उन्होंने सुधारों की गति निरंतर बनाए रखने का आश्वासन दिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343955",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:00",
+      "ts": "2026-11-30T17:00:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343969": {
+      "title": "पेयजल एवं स्वच्छता विभाग ने जल जीवन मिशन 2.0 के अंतर्गत ‘सुजल ग्राम संवाद’ का 13वां संस्करण आयोजित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343969",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:30",
+      "ts": "2026-11-30T16:30:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343952": {
+      "title": "2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए सकल घरेलू उत्पाद का तिमाही अनुमान",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343952",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:00",
+      "ts": "2026-11-30T16:00:00+05:30"
     }
   }
 }
