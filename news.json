@@ -1,7 +1,79 @@
 {
   "date": "2026-11-30",
-  "updated": "15:39",
+  "updated": "17:02",
   "items": [
+    {
+      "title": "UK supports Lebanese Army's capability on border with Syria",
+      "link": "https://www.gov.uk/government/news/uk-supports-lebanese-armys-capability-on-border-with-syria",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:48",
+      "ts": "2026-11-30T16:48:15+05:30"
+    },
+    {
+      "title": "Anglian Water fined £600,000 for Norfolk pollution",
+      "link": "https://www.gov.uk/government/news/anglian-water-fined-600000-for-norfolk-pollution",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:40",
+      "ts": "2026-11-30T16:40:48+05:30"
+    },
+    {
+      "title": "Edition 9: Making Tax Digital for Income Tax — software developer newsletter",
+      "link": "https://www.gov.uk/government/publications/edition-9-making-tax-digital-for-income-tax-software-developer-newsletter",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:37",
+      "ts": "2026-11-30T16:37:49+05:30"
+    },
+    {
+      "title": "High-level action plan published to improve UK veterinary vaccine availability",
+      "link": "https://www.gov.uk/government/news/high-level-action-plan-published-to-improve-uk-veterinary-vaccine-availability",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:32",
+      "ts": "2026-11-30T16:32:34+05:30"
+    },
+    {
+      "title": "Office for Budget Responsibility appoints two new non-executive members",
+      "link": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:30",
+      "ts": "2026-11-30T16:30:00+05:30"
+    },
+    {
+      "title": "Working with communities to tackle gender-based violence",
+      "link": "https://www.gov.uk/government/news/working-with-communities-to-tackle-gender-based-violence",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:28",
+      "ts": "2026-11-30T16:28:56+05:30"
+    },
+    {
+      "title": "Lisa Tennant appointed as Environment Agency Chair",
+      "link": "https://www.gov.uk/government/news/lisa-tennant-appointed-as-environment-agency-chair",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "16:20",
+      "ts": "2026-11-30T16:20:58+05:30"
+    },
+    {
+      "title": "Sellafield plutonium gloveboxes pass the test",
+      "link": "https://www.gov.uk/government/news/sellafield-plutonium-gloveboxes-pass-the-test",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:57",
+      "ts": "2026-11-30T15:57:42+05:30"
+    },
     {
       "title": "Hosting at Christmas? Simple festive food tips for sharing food safely",
       "link": "https://www.gov.uk/government/news/hosting-at-christmas-simple-festive-food-tips-for-sharing-food-safely",
@@ -39,6 +111,15 @@
       "ts": "2026-11-30T15:00:25+05:30"
     },
     {
+      "title": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343812",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:58",
+      "ts": "2026-11-30T14:58:00+05:30"
+    },
+    {
       "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
       "source": "USGS: Significant earthquakes",
@@ -46,6 +127,24 @@
       "category": "Disasters",
       "time": "14:47",
       "ts": "2026-11-30T14:47:46+05:30"
+    },
+    {
+      "title": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343821",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:43",
+      "ts": "2026-11-30T14:43:00+05:30"
+    },
+    {
+      "title": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343818",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:41",
+      "ts": "2026-11-30T14:41:00+05:30"
     },
     {
       "title": "New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs",
@@ -73,6 +172,15 @@
       "category": "Government",
       "time": "13:45",
       "ts": "2026-11-30T13:45:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने जलवायु कार्रवाई के साथ-साथ जलवायु न्याय सुनिश्चित करने की आवश्‍यकता को रेखांकित करने वाला लेख साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343807",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:43",
+      "ts": "2026-11-30T13:43:00+05:30"
     },
     {
       "title": "भूमि संसाधन विभाग ने म्यूनिख में आयोजित ‘ओजीसी कनेक्ट आईडेज 2026’ में 'भारत लैंड स्टैक' और भूमि शासन सुधारों को प्रदर्शित किया",
@@ -156,15 +264,6 @@
       "ts": "2026-11-30T05:40:06+05:30"
     },
     {
-      "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
-      "link": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-11-30T05:31:05+05:30"
-    },
-    {
       "title": "Over 700,000 extra train seats every week on publicly owned services from December",
       "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
       "source": "GOV.UK: News and communications",
@@ -172,6 +271,15 @@
       "category": "Government",
       "time": "05:31",
       "ts": "2026-11-30T05:31:04+05:30"
+    },
+    {
+      "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
+      "link": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-11-30T05:31:00+05:30"
     },
     {
       "title": "Temporary disruption to some DWP online services",
@@ -189,7 +297,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 9,
+      "today": 13,
       "note": ""
     },
     {
@@ -245,7 +353,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 10,
+      "today": 18,
       "note": ""
     },
     {
@@ -360,6 +468,42 @@
       "category": "Government",
       "time": "12:41",
       "ts": "2026-11-30T12:41:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343812": {
+      "title": "प्रधानमंत्री ने मध्य प्रदेश की सतना दुर्घटना में लोगों की मौत पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343812",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:58",
+      "ts": "2026-11-30T14:58:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343821": {
+      "title": "स्वास्थ्य एवं परिवार कल्याण राज्य मंत्री श्रीमती अनुप्रिया पटेल विश्व एड्स दिवस 2026 के राष्ट्रीय आयोजन का नेतृत्व करेंगी; भारत वैश्विक 95-95-95 लक्ष्यों की प्राप्ति की दिशा में अग्रसर",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343821",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:43",
+      "ts": "2026-11-30T14:43:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343818": {
+      "title": "भारत का ऊर्जा परिवर्तन स्वच्छ ऊर्जा, परमाणु ऊर्जा और 'वेस्ट-टू-वेल्थ' पर आधारित होगा; डॉ. जितेंद्र सिंह ने एआई और डेटा सेंटर क्रांति के लिए भरोसेमंद बिजली की आवश्यकता पर जोर दिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343818",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:41",
+      "ts": "2026-11-30T14:41:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343807": {
+      "title": "प्रधानमंत्री ने जलवायु कार्रवाई के साथ-साथ जलवायु न्याय सुनिश्चित करने की आवश्‍यकता को रेखांकित करने वाला लेख साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343807",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:43",
+      "ts": "2026-11-30T13:43:00+05:30"
     }
   }
 }
