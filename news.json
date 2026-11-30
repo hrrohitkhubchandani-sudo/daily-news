@@ -1,15 +1,51 @@
 {
   "date": "2026-11-30",
-  "updated": "12:15",
+  "updated": "14:02",
   "items": [
+    {
+      "title": "भारत की राष्ट्रपति आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोहों के समापन कार्यक्रम में शामिल हुईं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:12",
+      "ts": "2026-11-30T13:12:00+05:30"
+    },
     {
       "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "12:04",
-      "ts": "2026-11-30T12:04:09+05:30"
+      "time": "13:04",
+      "ts": "2026-11-30T13:04:18+05:30"
+    },
+    {
+      "title": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री की अध्यक्षता में मंत्रालय की हिंदी सलाहकार समिति की बैठक का नई दिल्ली में आयोजन किया गया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:57",
+      "ts": "2026-11-30T12:57:00+05:30"
+    },
+    {
+      "title": "संघ लोक सेवा आयोग ने अक्टूबर, 2026 के भर्ती परिणाम घोषित किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343692",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:29",
+      "ts": "2026-11-30T11:29:00+05:30"
+    },
+    {
+      "title": "सार्वजनिक क्षेत्र के बैंक कुशल जोखिम प्रबंधन के साथ लाभप्रदता में लगातार वृद्धि कर रहे हैं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:46",
+      "ts": "2026-11-30T10:46:00+05:30"
     },
     {
       "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने सांसदों से अपील की कि वे पार्टी लाइन से ऊपर उठकर महिलाओं के लिए अधिक प्रतिनिधित्व का समर्थन करें क्योंकि संसद की महत्वपूर्ण बैठक शुरू हो रही है",
@@ -19,6 +55,15 @@
       "category": "Government",
       "time": "09:23",
       "ts": "2026-11-30T09:23:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने नारी को समृद्धि की प्रतीक बताते हुए उनके सम्मान का संदेश देने वाला संस्कृत सुभाषितम् साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:21",
+      "ts": "2026-11-30T09:21:00+05:30"
     },
     {
       "title": "New curriculum makes school unmissable and builds vital skills",
@@ -63,7 +108,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 6,
       "note": ""
     },
     {
@@ -162,6 +207,51 @@
       "category": "Government",
       "time": "09:23",
       "ts": "2026-11-30T09:23:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701": {
+      "title": "भारत की राष्ट्रपति आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोहों के समापन कार्यक्रम में शामिल हुईं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:12",
+      "ts": "2026-11-30T13:12:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697": {
+      "title": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री की अध्यक्षता में मंत्रालय की हिंदी सलाहकार समिति की बैठक का नई दिल्ली में आयोजन किया गया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:57",
+      "ts": "2026-11-30T12:57:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343692": {
+      "title": "संघ लोक सेवा आयोग ने अक्टूबर, 2026 के भर्ती परिणाम घोषित किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343692",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:29",
+      "ts": "2026-11-30T11:29:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704": {
+      "title": "सार्वजनिक क्षेत्र के बैंक कुशल जोखिम प्रबंधन के साथ लाभप्रदता में लगातार वृद्धि कर रहे हैं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:46",
+      "ts": "2026-11-30T10:46:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703": {
+      "title": "प्रधानमंत्री ने नारी को समृद्धि की प्रतीक बताते हुए उनके सम्मान का संदेश देने वाला संस्कृत सुभाषितम् साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:21",
+      "ts": "2026-11-30T09:21:00+05:30"
     }
   }
 }
