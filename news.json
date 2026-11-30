@@ -1,7 +1,34 @@
 {
   "date": "2026-11-30",
-  "updated": "05:05",
+  "updated": "06:18",
   "items": [
+    {
+      "title": "New curriculum makes school unmissable and builds vital skills",
+      "link": "https://www.gov.uk/government/news/new-curriculum-makes-school-unmissable-and-builds-vital-skills",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:40",
+      "ts": "2026-11-30T05:40:06+05:30"
+    },
+    {
+      "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
+      "link": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-11-30T05:31:05+05:30"
+    },
+    {
+      "title": "Over 700,000 extra train seats every week on publicly owned services from December",
+      "link": "https://www.gov.uk/government/news/over-700000-extra-train-seats-every-week-on-publicly-owned-services-from-december",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-11-30T05:31:04+05:30"
+    },
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
@@ -83,7 +110,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 4,
       "note": ""
     },
     {
