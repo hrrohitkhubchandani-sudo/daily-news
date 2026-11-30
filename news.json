@@ -1,15 +1,24 @@
 {
   "date": "2026-11-30",
-  "updated": "07:46",
+  "updated": "09:03",
   "items": [
+    {
+      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "09:02",
+      "ts": "2026-11-30T09:02:40+05:30"
+    },
     {
       "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "07:38",
-      "ts": "2026-11-30T07:38:57+05:30"
+      "time": "08:43",
+      "ts": "2026-11-30T08:43:47+05:30"
     },
     {
       "title": "New curriculum makes school unmissable and builds vital skills",
@@ -101,8 +110,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 1,
-      "today": 1,
+      "entries": 2,
+      "today": 2,
       "note": ""
     },
     {
