@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "02:16",
+  "updated": "03:16",
   "items": [
     {
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
@@ -8,8 +8,17 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "02:12",
-      "ts": "2026-12-01T02:12:10+05:30"
+      "time": "03:16",
+      "ts": "2026-12-01T03:16:40+05:30"
+    },
+    {
+      "title": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "03:11",
+      "ts": "2026-12-01T03:11:49+05:30"
     },
     {
       "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
@@ -17,8 +26,26 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "02:09",
-      "ts": "2026-12-01T02:09:28+05:30"
+      "time": "03:08",
+      "ts": "2026-12-01T03:08:45+05:30"
+    },
+    {
+      "title": "Wessex Water fined £1 million for fish kill incident",
+      "link": "https://www.gov.uk/government/news/wessex-water-fined-1-million-for-fish-kill-incident",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "02:49",
+      "ts": "2026-12-01T02:49:36+05:30"
+    },
+    {
+      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "02:47",
+      "ts": "2026-12-01T02:47:53+05:30"
     },
     {
       "title": "Ambitious Cadet Action Plan will grow Cadet Forces and expand opportunities for young people",
@@ -102,7 +129,7 @@
       "country": "World",
       "ok": true,
       "entries": 3,
-      "today": 2,
+      "today": 3,
       "note": ""
     },
     {
@@ -110,7 +137,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 3,
+      "today": 5,
       "note": ""
     },
     {
