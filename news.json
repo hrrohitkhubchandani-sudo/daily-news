@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "06:44",
+  "updated": "08:59",
   "items": [
     {
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
@@ -8,8 +8,8 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "06:40",
-      "ts": "2026-12-01T06:40:36+05:30"
+      "time": "08:52",
+      "ts": "2026-12-01T08:52:59+05:30"
     },
     {
       "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
@@ -17,8 +17,8 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "06:30",
-      "ts": "2026-12-01T06:30:50+05:30"
+      "time": "08:00",
+      "ts": "2026-12-01T08:00:18+05:30"
     },
     {
       "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
@@ -46,15 +46,6 @@
       "category": "Government",
       "time": "05:31",
       "ts": "2026-12-01T05:31:02+05:30"
-    },
-    {
-      "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "04:52",
-      "ts": "2026-12-01T04:52:29+05:30"
     },
     {
       "title": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
@@ -155,8 +146,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 3,
-      "today": 3,
+      "entries": 2,
+      "today": 2,
       "note": ""
     },
     {
