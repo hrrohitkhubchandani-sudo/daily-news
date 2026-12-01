@@ -1,7 +1,25 @@
 {
   "date": "2026-12-02",
-  "updated": "03:19",
+  "updated": "05:04",
   "items": [
+    {
+      "title": "Rape victims protected from victim blaming in the courtroom",
+      "link": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:40",
+      "ts": "2026-12-02T04:40:08+05:30"
+    },
+    {
+      "title": "UK launches new military command centre to boost homeland defence",
+      "link": "https://www.gov.uk/government/news/uk-launches-new-military-command-centre-to-boost-homeland-defence",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-02T04:00:06+05:30"
+    },
     {
       "title": "Respect for Syrian sovereignty and territorial integrity is crucial: UK Explanation of Vote at the UN General Assembly",
       "link": "https://www.gov.uk/government/speeches/respect-for-syrian-sovereignty-and-territorial-integrity-is-crucial-uk-explanation-of-vote-at-the-un-general-assembly",
@@ -83,7 +101,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 3,
       "note": ""
     },
     {
