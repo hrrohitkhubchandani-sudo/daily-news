@@ -1,7 +1,97 @@
 {
   "date": "2026-12-01",
-  "updated": "18:39",
+  "updated": "21:09",
   "items": [
+    {
+      "title": "Five non-executive members appointed to the Local Audit Office",
+      "link": "https://www.gov.uk/government/news/five-non-executive-members-appointed-to-the-local-audit-office",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "20:34",
+      "ts": "2026-12-01T20:34:15+05:30"
+    },
+    {
+      "title": "जनगणना 2027 के दूसरे चरण के अंतर्गत गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-हिमाच्छादित वाले क्षेत्रों में जनसंख्या गणना का Field Operation शुरू",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:56",
+      "ts": "2026-12-01T19:56:00+05:30"
+    },
+    {
+      "title": "वाराणसी में तमिल भाषा सीखने को बढ़ावा देने के लिए सीआईसीटी और काशी तमिल संगम के बीच समझौते पर हस्ताक्षर",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344511",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:53",
+      "ts": "2026-12-01T19:53:00+05:30"
+    },
+    {
+      "title": "Cluster of meningitis cases in South East London",
+      "link": "https://www.gov.uk/government/news/cluster-of-meningitis-cases-in-south-east-london",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "19:39",
+      "ts": "2026-12-01T19:39:28+05:30"
+    },
+    {
+      "title": "Regulators encourage giving safely this Giving Tuesday",
+      "link": "https://www.gov.uk/government/news/regulators-encourage-giving-safely-this-giving-tuesday",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "19:37",
+      "ts": "2026-12-01T19:37:38+05:30"
+    },
+    {
+      "title": "शिक्षा की आकांक्षाओं से लेकर बड़े अवसरों को हासिल करने तक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344514",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:30",
+      "ts": "2026-12-01T19:30:00+05:30"
+    },
+    {
+      "title": "पश्चिमी वायु कमान : कमांडरों का सम्मेलन – 2026",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344519",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:25",
+      "ts": "2026-12-01T19:25:00+05:30"
+    },
+    {
+      "title": "Cell-Cultivated Products Sandbox extended by a year and expanded to cover precision-fermented foods",
+      "link": "https://www.gov.uk/government/news/cell-cultivated-products-sandbox-extended-by-a-year-and-expanded-to-cover-precision-fermented-foods",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "19:00",
+      "ts": "2026-12-01T19:00:03+05:30"
+    },
+    {
+      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "18:52",
+      "ts": "2026-12-01T18:52:21+05:30"
+    },
+    {
+      "title": "राष्ट्रपति दिव्यांगजनों के सशक्तिकरण के लिए 2026 के राष्ट्रीय पुरस्कार प्रदान करेंगे",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344475",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:34",
+      "ts": "2026-12-01T18:34:00+05:30"
+    },
     {
       "title": "PM statement on attack on Kyiv: 1 December 2026",
       "link": "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
@@ -9,16 +99,16 @@
       "country": "United Kingdom",
       "category": "Government",
       "time": "18:21",
-      "ts": "2026-12-01T18:21:51+05:30"
+      "ts": "2026-12-01T18:21:00+05:30"
     },
     {
-      "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "18:04",
-      "ts": "2026-12-01T18:04:47+05:30"
+      "title": "रक्षा राज्य मंत्री ने एमआरएसएएम के रखरखाव, मरम्मत और ओवरहॉल व्यवस्था को सुदृढ़ करने के उद्देश्य से गुरुग्राम में रेजिलिएंस एंड इनोवेशन सेंटर का वर्चुअल उद्घाटन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:13",
+      "ts": "2026-12-01T18:13:00+05:30"
     },
     {
       "title": "English law plan to power growth and investment across Britain",
@@ -28,6 +118,15 @@
       "category": "Government",
       "time": "17:51",
       "ts": "2026-12-01T17:51:37+05:30"
+    },
+    {
+      "title": "'विकसित भारत के लिए नशा मुक्त युवा' अभियान के 11वें सप्ताह के दौरान माय भारत-एनएसएस में 47,600 से अधिक लोगों ने हिस्सा लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344452",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:51",
+      "ts": "2026-12-01T17:51:00+05:30"
     },
     {
       "title": "From Nuclear Innovation to Precision Cancer Therapies",
@@ -48,13 +147,13 @@
       "ts": "2026-12-01T17:28:55+05:30"
     },
     {
-      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "17:15",
-      "ts": "2026-12-01T17:15:01+05:30"
+      "title": "एनएलएमसी ने प्रयागराज में 11 आवासीय फ्लैटों और चेन्नई में एक आवासीय फ्लैट की ई-नीलामी के लिए सफलतापूर्वक बोली-पूर्व बैठकें आयोजित कीं; प्रयागराज के फ्लैटों का आरक्षित मूल्य 46.93 लाख रुपये से शुरू, जबकि चेन्नई के फ्लैट का आरक्षित मूल्य 1.687 करोड़ रुपये",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344461",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:24",
+      "ts": "2026-12-01T17:24:00+05:30"
     },
     {
       "title": "उपराष्ट्रपति एवं राज्यसभा के सभापति श्री सी.पी. राधाकृष्णन ने राज्यसभा कक्ष में आज नवनिर्वाचित/पुनर्निर्वाचित सांसदों को शपथ दिलाई",
@@ -109,6 +208,15 @@
       "category": "Government",
       "time": "16:12",
       "ts": "2026-12-01T16:12:00+05:30"
+    },
+    {
+      "title": "महर्षि रिसर्च फेलोशिप 2026 का उद्घाटन ग्लोबल सेंटर ऑफ एक्सीलेंस ऑन मिलेट्स (जीसीओई), आईसीएआर–आईआईएमआर, हैदराबाद में सम्पन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344463",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:03",
+      "ts": "2026-12-01T16:03:00+05:30"
     },
     {
       "title": "श्रम संवाद: भंडारा जिला स्तरीय क्षमता-विकास और श्रम संहिताओं पर जागरूकता कार्यक्रम",
@@ -210,15 +318,6 @@
       "ts": "2026-12-01T14:49:00+05:30"
     },
     {
-      "title": "सीसीआरएएस ने 58वें स्थापना दिवस के अवसर पर देशव्यापी ओपन हाउस ‘अभ्युदय दर्शन 2026’ का आयोजन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344262",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:39",
-      "ts": "2026-12-01T14:39:00+05:30"
-    },
-    {
       "title": "One size fits none: Local leaders given flexibility to tailor public services",
       "link": "https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services",
       "source": "GOV.UK: News and communications",
@@ -228,51 +327,6 @@
       "ts": "2026-12-01T14:33:32+05:30"
     },
     {
-      "title": "प्रधानमंत्री ने काशी और तमिलनाडु के बीच गहरे सांस्कृतिक और सभ्यतागत संबंधों पर आधारित आलेख साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344222",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:07",
-      "ts": "2026-12-01T14:07:00+05:30"
-    },
-    {
-      "title": "भारतीय दूरसंचार नियामक प्राधिकरण ने “एक्सेस (वायरलाइन एवं वायरलेस) तथा ब्रॉडबैंड (वायरलाइन एवं वायरलेस) सेवा की गुणवत्ता के मानक (संशोधन) विनियम, 2026” जारी किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344310",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:06",
-      "ts": "2026-12-01T14:06:00+05:30"
-    },
-    {
-      "title": "मेघालय के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344225",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:05",
-      "ts": "2026-12-01T14:05:00+05:30"
-    },
-    {
-      "title": "गोवा के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344223",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:01",
-      "ts": "2026-12-01T14:01:00+05:30"
-    },
-    {
-      "title": "मेरा युवा भारत के ‘विकसित भारत के लिए नशा मुक्त युवा’ अभियान के 11वें सप्ताह में 36 राज्यों/केंद्रशासित प्रदेशों के 2.68 लाख से अधिक प्रतिभागियों ने भाग लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344205",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:40",
-      "ts": "2026-12-01T12:40:00+05:30"
-    },
-    {
       "title": "Almost 5,000 jobs protected as government and combined authority step in to keep West Midlands buses on the road",
       "link": "https://www.gov.uk/government/news/almost-5000-jobs-protected-as-government-and-combined-authority-step-in-to-keep-west-midlands-buses-on-the-road",
       "source": "GOV.UK: News and communications",
@@ -280,33 +334,6 @@
       "category": "Government",
       "time": "12:30",
       "ts": "2026-12-01T12:30:05+05:30"
-    },
-    {
-      "title": "सरकार ने होम्योपैथिक दवाओं की आपूर्ति शृंखला और उपलब्धता को सुदृढ़ करने के लिए 'औषधि नियम, 1945' में संशोधन का प्रस्ताव रखा है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344162",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:58",
-      "ts": "2026-12-01T09:58:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने श्री अभिजीत गंगोपाध्याय के निधन पर गहरा शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344139",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:20",
-      "ts": "2026-12-01T09:20:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने नागालैंड के लोगों को राज्य स्थापना दिवस की शुभकामनाएं दीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344132",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:19",
-      "ts": "2026-12-01T09:19:00+05:30"
     },
     {
       "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
@@ -333,7 +360,7 @@
       "country": "United Kingdom",
       "category": "Government",
       "time": "05:31",
-      "ts": "2026-12-01T05:31:02+05:30"
+      "ts": "2026-12-01T05:31:00+05:30"
     },
     {
       "title": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
@@ -343,33 +370,6 @@
       "category": "Government",
       "time": "03:11",
       "ts": "2026-12-01T03:11:49+05:30"
-    },
-    {
-      "title": "Ambitious Cadet Action Plan will grow Cadet Forces and expand opportunities for young people",
-      "link": "https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "01:40",
-      "ts": "2026-12-01T01:40:10+05:30"
-    },
-    {
-      "title": "PM letter to Liaison Committee on AI: 30 November 2026",
-      "link": "https://www.gov.uk/government/publications/pm-letter-to-liaison-committee-on-ai-30-november-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "01:19",
-      "ts": "2026-12-01T01:19:18+05:30"
-    },
-    {
-      "title": "Care leavers to be fast-tracked into work through guaranteed jobs scheme",
-      "link": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "00:03",
-      "ts": "2026-12-01T00:03:00+05:30"
     }
   ],
   "health": [
@@ -425,8 +425,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 2,
-      "today": 2,
+      "entries": 1,
+      "today": 1,
       "note": ""
     },
     {
@@ -434,7 +434,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 19,
+      "today": 20,
       "note": ""
     },
     {
@@ -665,6 +665,87 @@
       "category": "Government",
       "time": "14:06",
       "ts": "2026-12-01T14:06:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489": {
+      "title": "जनगणना 2027 के दूसरे चरण के अंतर्गत गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-हिमाच्छादित वाले क्षेत्रों में जनसंख्या गणना का Field Operation शुरू",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344489",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:56",
+      "ts": "2026-12-01T19:56:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344511": {
+      "title": "वाराणसी में तमिल भाषा सीखने को बढ़ावा देने के लिए सीआईसीटी और काशी तमिल संगम के बीच समझौते पर हस्ताक्षर",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344511",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:53",
+      "ts": "2026-12-01T19:53:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344514": {
+      "title": "शिक्षा की आकांक्षाओं से लेकर बड़े अवसरों को हासिल करने तक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344514",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:30",
+      "ts": "2026-12-01T19:30:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344519": {
+      "title": "पश्चिमी वायु कमान : कमांडरों का सम्मेलन – 2026",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344519",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:25",
+      "ts": "2026-12-01T19:25:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344475": {
+      "title": "राष्ट्रपति दिव्यांगजनों के सशक्तिकरण के लिए 2026 के राष्ट्रीय पुरस्कार प्रदान करेंगे",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344475",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:34",
+      "ts": "2026-12-01T18:34:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509": {
+      "title": "रक्षा राज्य मंत्री ने एमआरएसएएम के रखरखाव, मरम्मत और ओवरहॉल व्यवस्था को सुदृढ़ करने के उद्देश्य से गुरुग्राम में रेजिलिएंस एंड इनोवेशन सेंटर का वर्चुअल उद्घाटन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344509",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:13",
+      "ts": "2026-12-01T18:13:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344452": {
+      "title": "'विकसित भारत के लिए नशा मुक्त युवा' अभियान के 11वें सप्ताह के दौरान माय भारत-एनएसएस में 47,600 से अधिक लोगों ने हिस्सा लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344452",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:51",
+      "ts": "2026-12-01T17:51:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344461": {
+      "title": "एनएलएमसी ने प्रयागराज में 11 आवासीय फ्लैटों और चेन्नई में एक आवासीय फ्लैट की ई-नीलामी के लिए सफलतापूर्वक बोली-पूर्व बैठकें आयोजित कीं; प्रयागराज के फ्लैटों का आरक्षित मूल्य 46.93 लाख रुपये से शुरू, जबकि चेन्नई के फ्लैट का आरक्षित मूल्य 1.687 करोड़ रुपये",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344461",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:24",
+      "ts": "2026-12-01T17:24:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344463": {
+      "title": "महर्षि रिसर्च फेलोशिप 2026 का उद्घाटन ग्लोबल सेंटर ऑफ एक्सीलेंस ऑन मिलेट्स (जीसीओई), आईसीएआर–आईआईएमआर, हैदराबाद में सम्पन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344463",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:03",
+      "ts": "2026-12-01T16:03:00+05:30"
     }
   }
 }
