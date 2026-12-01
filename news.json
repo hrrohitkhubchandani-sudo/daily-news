@@ -1,7 +1,70 @@
 {
   "date": "2026-12-01",
-  "updated": "21:09",
+  "updated": "23:14",
   "items": [
+    {
+      "title": "Skills Minister Jacqui Smith speech at UK ENIC conference",
+      "link": "https://www.gov.uk/government/speeches/skills-minister-jacqui-smith-speech-at-uk-enic-conference",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "23:04",
+      "ts": "2026-12-01T23:04:53+05:30"
+    },
+    {
+      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "22:44",
+      "ts": "2026-12-01T22:44:25+05:30"
+    },
+    {
+      "title": "Bill to deliver truth for victims and better protections for veterans of the Northern Ireland Troubles returns to Parliament tomorrow",
+      "link": "https://www.gov.uk/government/news/bill-to-deliver-truth-for-victims-and-better-protections-for-veterans-of-the-northern-ireland-troubles-returns-to-parliament-tomorrow",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "22:44",
+      "ts": "2026-12-01T22:44:00+05:30"
+    },
+    {
+      "title": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "22:15",
+      "ts": "2026-12-01T22:15:00+05:30"
+    },
+    {
+      "title": "How to submit applications and complaints to the CAC",
+      "link": "https://www.gov.uk/government/news/applications-and-complaints",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "22:01",
+      "ts": "2026-12-01T22:01:59+05:30"
+    },
+    {
+      "title": "Statement: FCDO summons Russian Chargé d’Affaires",
+      "link": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "21:38",
+      "ts": "2026-12-01T21:38:39+05:30"
+    },
+    {
+      "title": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:38",
+      "ts": "2026-12-01T20:38:00+05:30"
+    },
     {
       "title": "Five non-executive members appointed to the Local Audit Office",
       "link": "https://www.gov.uk/government/news/five-non-executive-members-appointed-to-the-local-audit-office",
@@ -10,6 +73,33 @@
       "category": "Government",
       "time": "20:34",
       "ts": "2026-12-01T20:34:15+05:30"
+    },
+    {
+      "title": "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344538",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:17",
+      "ts": "2026-12-01T20:17:00+05:30"
+    },
+    {
+      "title": "पुनर्विकसित ई-अनुदान पोर्टल https://eanudaan.dosje.gov.in/ पर एनजीओ के लिए अनुदान प्रक्रिया सरल बनाई गई, पारदर्शिता बढ़ाई गई और कामकाज करने में सुगमता लाई गई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:11",
+      "ts": "2026-12-01T20:11:00+05:30"
+    },
+    {
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने युवा कार्यक्रम विभाग के सहयोग से एनएमबीए पोर्टल, एनएमबीए ऐप और माई भारत पोर्टल के माध्यम से ‘नशा मुक्त भारत क्विज़’ की शुरुआत की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:04",
+      "ts": "2026-12-01T20:04:00+05:30"
     },
     {
       "title": "जनगणना 2027 के दूसरे चरण के अंतर्गत गोवा, पंजाब, उत्तर प्रदेश और उत्तराखंड के गैर-हिमाच्छादित वाले क्षेत्रों में जनसंख्या गणना का Field Operation शुरू",
@@ -66,6 +156,24 @@
       "ts": "2026-12-01T19:25:00+05:30"
     },
     {
+      "title": "धान की कटाई का 2026 का सीजन समाप्त; पंजाब, हरियाणा और दिल्ली-एनसीआर के अन्य हिस्सों में, 2021 की तुलना में धान के खेतों में आग की कुल घटनाओं में 90 प्रतिशत से अधिक की कमी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:20",
+      "ts": "2026-12-01T19:20:00+05:30"
+    },
+    {
+      "title": "काशी तमिल संगमम् के चौथे दिन तमिलनाडु से आए छात्र प्रतिनिधियों के पहले समूह ने अयोध्या स्थित श्री राम जन्मभूमि मंदिर के दर्शन किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344573",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:04",
+      "ts": "2026-12-01T19:04:00+05:30"
+    },
+    {
       "title": "Cell-Cultivated Products Sandbox extended by a year and expanded to cover precision-fermented foods",
       "link": "https://www.gov.uk/government/news/cell-cultivated-products-sandbox-extended-by-a-year-and-expanded-to-cover-precision-fermented-foods",
       "source": "GOV.UK: News and communications",
@@ -73,15 +181,6 @@
       "category": "Government",
       "time": "19:00",
       "ts": "2026-12-01T19:00:03+05:30"
-    },
-    {
-      "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "18:52",
-      "ts": "2026-12-01T18:52:21+05:30"
     },
     {
       "title": "राष्ट्रपति दिव्यांगजनों के सशक्तिकरण के लिए 2026 के राष्ट्रीय पुरस्कार प्रदान करेंगे",
@@ -136,6 +235,33 @@
       "category": "Government",
       "time": "17:33",
       "ts": "2026-12-01T17:33:42+05:30"
+    },
+    {
+      "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-12-01T17:30:00+05:30"
+    },
+    {
+      "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-12-01T17:30:00+05:30"
+    },
+    {
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-12-01T17:30:00+05:30"
     },
     {
       "title": "Vehicle Certification Agency business plan for 2026 to 2027",
@@ -210,33 +336,6 @@
       "ts": "2026-12-01T16:12:00+05:30"
     },
     {
-      "title": "महर्षि रिसर्च फेलोशिप 2026 का उद्घाटन ग्लोबल सेंटर ऑफ एक्सीलेंस ऑन मिलेट्स (जीसीओई), आईसीएआर–आईआईएमआर, हैदराबाद में सम्पन्न",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344463",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:03",
-      "ts": "2026-12-01T16:03:00+05:30"
-    },
-    {
-      "title": "श्रम संवाद: भंडारा जिला स्तरीय क्षमता-विकास और श्रम संहिताओं पर जागरूकता कार्यक्रम",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344312",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:58",
-      "ts": "2026-12-01T15:58:00+05:30"
-    },
-    {
-      "title": "डिजिटल इंडिया भाषिणी प्रभाग को वैश्विक पहचान मिली, संयुक्त राष्ट्र विकास कार्यक्रम के एटलस ऑफ इनोवेशन इन पब्लिक कम्युनिकेशन में शामिल किया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344349",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:56",
-      "ts": "2026-12-01T15:56:00+05:30"
-    },
-    {
       "title": "9 in 10 homes can now get gigabit broadband, as government rollout gathers pace",
       "link": "https://www.gov.uk/government/news/9-in-10-homes-can-now-get-gigabit-broadband-as-government-rollout-gathers-pace",
       "source": "GOV.UK: News and communications",
@@ -264,15 +363,6 @@
       "ts": "2026-12-01T15:21:06+05:30"
     },
     {
-      "title": "भारत यूएनएड्स के 95-95-95 लक्ष्यों की दिशा में आगे बढ़ा, वर्ष 2010 के बाद नए एचआईवी संक्रमणों में 60.6 प्रतिशत और एड्स से संबंधित मौतों में 89.1 प्रतिशत की गिरावट दर्ज",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344375",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:20",
-      "ts": "2026-12-01T15:20:00+05:30"
-    },
-    {
       "title": "Tech companies urged to step up action to protect Brits from online scams",
       "link": "https://www.gov.uk/government/news/tech-companies-urged-to-step-up-action-to-protect-brits-from-online-scams",
       "source": "GOV.UK: News and communications",
@@ -282,15 +372,6 @@
       "ts": "2026-12-01T15:18:43+05:30"
     },
     {
-      "title": "राष्ट्रव्यापी डिजिटल जीवन प्रमाण-पत्र अभियान 5 के तहत 1.94 करोड़ डिजिटल जीवन प्रमाण-पत्र जारी किए जाने के साथ यह अभियान संपन्न",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344305",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:18",
-      "ts": "2026-12-01T15:18:00+05:30"
-    },
-    {
       "title": "New service improves digital adverse event reporting for the animal medicines industry",
       "link": "https://www.gov.uk/government/news/new-service-improves-digital-adverse-event-reporting-for-the-animal-medicines-industry",
       "source": "GOV.UK: News and communications",
@@ -298,24 +379,6 @@
       "category": "Government",
       "time": "15:05",
       "ts": "2026-12-01T15:05:05+05:30"
-    },
-    {
-      "title": "केंद्रीय मंत्रिमंडल की ओर से अधिकृत वैकल्पिक तंत्र ने केंद्रीय सार्वजनिक क्षेत्र के उद्यमों (सीपीएसई) की 1,162 करोड़ रुपये से अधिक मूल्य की परिसंपत्तियों के मुद्रीकरण के प्रस्तावों को स्वीकृति दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344259",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:49",
-      "ts": "2026-12-01T14:49:00+05:30"
-    },
-    {
-      "title": "राष्ट्रीय भूमि मुद्रीकरण निगम ने नई दिल्ली के जखीरा स्थित 5.12 एकड़ के प्रमुख भूखंड की ई-नीलामी के लिए पंजीकरण और निविदा जमा करने की समय-सीमा 30 नवंबर से बढ़ाकर 10 दिसंबर, 2026 की; ई-नीलामी 24 दिसंबर, 2026 को होगी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344297",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:49",
-      "ts": "2026-12-01T14:49:00+05:30"
     },
     {
       "title": "One size fits none: Local leaders given flexibility to tailor public services",
@@ -334,42 +397,6 @@
       "category": "Government",
       "time": "12:30",
       "ts": "2026-12-01T12:30:05+05:30"
-    },
-    {
-      "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
-      "link": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-01T05:31:02+05:30"
-    },
-    {
-      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
-      "link": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-01T05:31:02+05:30"
-    },
-    {
-      "title": "Ticket touting to be banned as Prime Minister accelerates law",
-      "link": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-01T05:31:00+05:30"
-    },
-    {
-      "title": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "03:11",
-      "ts": "2026-12-01T03:11:49+05:30"
     }
   ],
   "health": [
@@ -386,7 +413,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 3,
       "note": ""
     },
     {
@@ -410,7 +437,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
@@ -746,6 +773,69 @@
       "category": "Government",
       "time": "16:03",
       "ts": "2026-12-01T16:03:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558": {
+      "title": "भारत की राष्ट्रपति नागालैंड के किसामा में 27वें हॉर्नबिल महोत्सव के उद्घाटन समारोह में शामिल हुईं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344558",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "22:15",
+      "ts": "2026-12-01T22:15:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548": {
+      "title": "सीएआरआई झांसी में रसौषधियों पर राष्ट्रीय सम्मेलन शुरू, साथ ही सीसीआरएएस अभ्युदय दर्शन 2026 का आयोजन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344548",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:38",
+      "ts": "2026-12-01T20:38:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344538": {
+      "title": "सीएक्यूएम की 144वीं प्रवर्तन कार्य बल बैठक में एनसीआर में अनुपालन स्थिति एवं प्रवर्तन कार्रवाइयों की समीक्षा हुई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344538",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:17",
+      "ts": "2026-12-01T20:17:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549": {
+      "title": "पुनर्विकसित ई-अनुदान पोर्टल https://eanudaan.dosje.gov.in/ पर एनजीओ के लिए अनुदान प्रक्रिया सरल बनाई गई, पारदर्शिता बढ़ाई गई और कामकाज करने में सुगमता लाई गई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344549",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:11",
+      "ts": "2026-12-01T20:11:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554": {
+      "title": "सामाजिक न्याय एवं अधिकारिता मंत्रालय ने युवा कार्यक्रम विभाग के सहयोग से एनएमबीए पोर्टल, एनएमबीए ऐप और माई भारत पोर्टल के माध्यम से ‘नशा मुक्त भारत क्विज़’ की शुरुआत की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344554",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:04",
+      "ts": "2026-12-01T20:04:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537": {
+      "title": "धान की कटाई का 2026 का सीजन समाप्त; पंजाब, हरियाणा और दिल्ली-एनसीआर के अन्य हिस्सों में, 2021 की तुलना में धान के खेतों में आग की कुल घटनाओं में 90 प्रतिशत से अधिक की कमी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344537",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:20",
+      "ts": "2026-12-01T19:20:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344573": {
+      "title": "काशी तमिल संगमम् के चौथे दिन तमिलनाडु से आए छात्र प्रतिनिधियों के पहले समूह ने अयोध्या स्थित श्री राम जन्मभूमि मंदिर के दर्शन किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344573",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:04",
+      "ts": "2026-12-01T19:04:00+05:30"
     }
   }
 }
