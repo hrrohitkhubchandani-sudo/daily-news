@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "08:59",
+  "updated": "11:12",
   "items": [
     {
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
@@ -8,8 +8,8 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "08:52",
-      "ts": "2026-12-01T08:52:59+05:30"
+      "time": "10:58",
+      "ts": "2026-12-01T10:58:36+05:30"
     },
     {
       "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
@@ -17,8 +17,8 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "08:00",
-      "ts": "2026-12-01T08:00:18+05:30"
+      "time": "10:42",
+      "ts": "2026-12-01T10:42:58+05:30"
     },
     {
       "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
@@ -187,6 +187,7 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343879": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343878": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343969": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344046": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344046": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344088": null
   }
 }
