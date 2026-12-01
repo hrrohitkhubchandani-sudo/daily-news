@@ -1,7 +1,26 @@
 {
   "date": "2026-12-02",
-  "updated": "01:16",
-  "items": [],
+  "updated": "03:19",
+  "items": [
+    {
+      "title": "Respect for Syrian sovereignty and territorial integrity is crucial: UK Explanation of Vote at the UN General Assembly",
+      "link": "https://www.gov.uk/government/speeches/respect-for-syrian-sovereignty-and-territorial-integrity-is-crucial-uk-explanation-of-vote-at-the-un-general-assembly",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "02:56",
+      "ts": "2026-12-02T02:56:07+05:30"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "US Federal Reserve: Press releases",
+      "country": "United States",
+      "category": "Economy",
+      "time": "02:30",
+      "ts": "2026-12-02T02:30:00+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -64,7 +83,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -72,7 +91,7 @@
       "country": "United States",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     }
   ],
