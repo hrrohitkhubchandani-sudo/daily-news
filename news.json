@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "05:25",
+  "updated": "06:44",
   "items": [
     {
       "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
@@ -8,8 +8,44 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "04:59",
-      "ts": "2026-12-01T04:59:47+05:30"
+      "time": "06:40",
+      "ts": "2026-12-01T06:40:36+05:30"
+    },
+    {
+      "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "06:30",
+      "ts": "2026-12-01T06:30:50+05:30"
+    },
+    {
+      "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
+      "link": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-01T05:31:02+05:30"
+    },
+    {
+      "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
+      "link": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-01T05:31:02+05:30"
+    },
+    {
+      "title": "Ticket touting to be banned as Prime Minister accelerates law",
+      "link": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-01T05:31:02+05:30"
     },
     {
       "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
@@ -19,15 +55,6 @@
       "category": "Disasters",
       "time": "04:52",
       "ts": "2026-12-01T04:52:29+05:30"
-    },
-    {
-      "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "03:38",
-      "ts": "2026-12-01T03:38:39+05:30"
     },
     {
       "title": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
@@ -137,7 +164,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 5,
+      "today": 8,
       "note": ""
     },
     {
