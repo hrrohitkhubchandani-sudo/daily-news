@@ -1,7 +1,34 @@
 {
   "date": "2026-12-02",
-  "updated": "05:04",
+  "updated": "07:07",
   "items": [
+    {
+      "title": "Call for evidence launched into online image abuse",
+      "link": "https://www.gov.uk/government/news/call-for-evidence-launched-into-online-image-abuse",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "06:00",
+      "ts": "2026-12-02T06:00:07+05:30"
+    },
+    {
+      "title": "British AI to strengthen defence and cut government costs",
+      "link": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-02T05:31:03+05:30"
+    },
+    {
+      "title": "Free training to help small businesses support employee health and tackle workplace sickness",
+      "link": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:15",
+      "ts": "2026-12-02T05:15:00+05:30"
+    },
     {
       "title": "Rape victims protected from victim blaming in the courtroom",
       "link": "https://www.gov.uk/government/news/rape-victims-protected-from-victim-blaming-in-the-courtroom",
@@ -101,7 +128,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 3,
+      "today": 6,
       "note": ""
     },
     {
