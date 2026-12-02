@@ -1,7 +1,16 @@
 {
   "date": "2026-12-02",
-  "updated": "07:07",
+  "updated": "09:37",
   "items": [
+    {
+      "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "09:33",
+      "ts": "2026-12-02T09:33:51+05:30"
+    },
     {
       "title": "Call for evidence launched into online image abuse",
       "link": "https://www.gov.uk/government/news/call-for-evidence-launched-into-online-image-abuse",
@@ -55,15 +64,6 @@
       "category": "Government",
       "time": "02:56",
       "ts": "2026-12-02T02:56:07+05:30"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-      "source": "US Federal Reserve: Press releases",
-      "country": "United States",
-      "category": "Economy",
-      "time": "02:30",
-      "ts": "2026-12-02T02:30:00+05:30"
     }
   ],
   "health": [
@@ -86,18 +86,18 @@
     {
       "name": "UN News: Health",
       "country": "World",
-      "ok": true,
-      "entries": 30,
+      "ok": false,
+      "entries": 0,
       "today": 0,
-      "note": ""
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "UN News: Climate change",
       "country": "World",
-      "ok": true,
-      "entries": 30,
+      "ok": false,
+      "entries": 0,
       "today": 0,
-      "note": ""
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "UN News: Peace and security",
@@ -118,10 +118,10 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 1,
+      "today": 1,
+      "note": ""
     },
     {
       "name": "GOV.UK: News and communications",
@@ -134,10 +134,10 @@
     {
       "name": "US Federal Reserve: Press releases",
       "country": "United States",
-      "ok": true,
-      "entries": 20,
-      "today": 1,
-      "note": ""
+      "ok": false,
+      "entries": 0,
+      "today": 0,
+      "note": "no entries returned (address may be wrong or blocked)"
     }
   ],
   "checked": {
@@ -160,6 +160,9 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344321": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344373": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344374": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344346": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344346": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344582": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344578": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344580": null
   }
 }
