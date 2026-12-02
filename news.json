@@ -1,24 +1,24 @@
 {
   "date": "2026-12-02",
-  "updated": "12:07",
+  "updated": "14:54",
   "items": [
     {
-      "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "11:29",
-      "ts": "2026-12-02T11:29:14+05:30"
+      "title": "Infrastructure Pipeline includes £73 bn more investment supporting skills, jobs and growth",
+      "link": "https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:45",
+      "ts": "2026-12-02T14:45:02+05:30"
     },
     {
-      "title": "पंचायत उन्नति सूचकांक (पीएआई)",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344611",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
+      "title": "UK targets Kremlin’s attempts to weaponise space with new round of sanctions",
+      "link": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
       "category": "Government",
-      "time": "11:21",
-      "ts": "2026-12-02T11:21:00+05:30"
+      "time": "14:42",
+      "ts": "2026-12-02T14:42:54+05:30"
     },
     {
       "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
@@ -26,8 +26,98 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "11:06",
-      "ts": "2026-12-02T11:06:40+05:30"
+      "time": "14:37",
+      "ts": "2026-12-02T14:37:37+05:30"
+    },
+    {
+      "title": "Are you accidentally doubling up on your cold and flu medicines?",
+      "link": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:30",
+      "ts": "2026-12-02T14:30:01+05:30"
+    },
+    {
+      "title": "Deputy Trade Commissioner visit strengthens UK-Turkmenistan ties",
+      "link": "https://www.gov.uk/government/news/deputy-trade-commissioner-visit-strengthens-uk-turkmenistan-ties",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:04",
+      "ts": "2026-12-02T14:04:02+05:30"
+    },
+    {
+      "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "12:47",
+      "ts": "2026-12-02T12:47:48+05:30"
+    },
+    {
+      "title": "Launch of new National Cloud Infrastructure Programme",
+      "link": "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "12:30",
+      "ts": "2026-12-02T12:30:00+05:30"
+    },
+    {
+      "title": "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के कार्यान्वयन को सुदृढ़ करने और हितधारकों के साथ परामर्श बढ़ाने के लिए हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड के साथ की बैठक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344700",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:09",
+      "ts": "2026-12-02T12:09:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने असम दिवस के अवसर पर असम की जनता को शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344654",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:00",
+      "ts": "2026-12-02T12:00:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने महिला आरक्षण की दिशा में हुई प्रगति और इसके महत्व पर आधारित लेख साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344697",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:36",
+      "ts": "2026-12-02T11:36:00+05:30"
+    },
+    {
+      "title": "भारत-स्विट्जरलैंड गोलमेज बैठक में सार्वजनिक, समावेशी और विश्वसनीय एआई अवसंरचना के लिए सहयोग के नए मार्गों पर चर्चा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344691",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:07",
+      "ts": "2026-12-02T11:07:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने स्वीडन के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर महामहिम उल्फ क्रिस्टरसन को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344694",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:58",
+      "ts": "2026-12-02T10:58:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने स्पेन में आम चुनावों में पार्टीडो पॉपुलर की जीत पर महामहिम अल्बर्टो नुनेज़ फेइजो को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344693",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:56",
+      "ts": "2026-12-02T10:56:00+05:30"
     },
     {
       "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने लोकसभा में महिला आरक्षण से संबंधित विधेयकों के पारित होने को करोड़ों माताओं, बहनों और बेटियों की गरिमा, अधिकारों एवं आकांक्षाओं की जीत बताया",
@@ -37,6 +127,15 @@
       "category": "Government",
       "time": "09:52",
       "ts": "2026-12-02T09:52:00+05:30"
+    },
+    {
+      "title": "राष्ट्रीय वर्षा-सिंचित क्षेत्र प्राधिकरण ने कर्नाटक में रिवार्ड कार्यक्रम और राष्ट्रीय आपदा प्रबंधन प्राधिकरण परियोजनाओं की प्रगति की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344632",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:11",
+      "ts": "2026-12-02T09:11:00+05:30"
     },
     {
       "title": "Call for evidence launched into online image abuse",
@@ -108,7 +207,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 2,
+      "today": 8,
       "note": ""
     },
     {
@@ -164,7 +263,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 6,
+      "today": 11,
       "note": ""
     },
     {
@@ -218,6 +317,69 @@
       "time": "09:52",
       "ts": "2026-12-02T09:52:00+05:30"
     },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344591": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344591": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344700": {
+      "title": "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के कार्यान्वयन को सुदृढ़ करने और हितधारकों के साथ परामर्श बढ़ाने के लिए हिंदुस्तान पेट्रोलियम कॉर्पोरेशन लिमिटेड के साथ की बैठक",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344700",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:09",
+      "ts": "2026-12-02T12:09:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344654": {
+      "title": "प्रधानमंत्री ने असम दिवस के अवसर पर असम की जनता को शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344654",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:00",
+      "ts": "2026-12-02T12:00:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344697": {
+      "title": "प्रधानमंत्री ने महिला आरक्षण की दिशा में हुई प्रगति और इसके महत्व पर आधारित लेख साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344697",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:36",
+      "ts": "2026-12-02T11:36:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344691": {
+      "title": "भारत-स्विट्जरलैंड गोलमेज बैठक में सार्वजनिक, समावेशी और विश्वसनीय एआई अवसंरचना के लिए सहयोग के नए मार्गों पर चर्चा",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344691",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:07",
+      "ts": "2026-12-02T11:07:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344694": {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने स्वीडन के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर महामहिम उल्फ क्रिस्टरसन को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344694",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:58",
+      "ts": "2026-12-02T10:58:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344693": {
+      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने स्पेन में आम चुनावों में पार्टीडो पॉपुलर की जीत पर महामहिम अल्बर्टो नुनेज़ फेइजो को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344693",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:56",
+      "ts": "2026-12-02T10:56:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344632": {
+      "title": "राष्ट्रीय वर्षा-सिंचित क्षेत्र प्राधिकरण ने कर्नाटक में रिवार्ड कार्यक्रम और राष्ट्रीय आपदा प्रबंधन प्राधिकरण परियोजनाओं की प्रगति की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344632",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:11",
+      "ts": "2026-12-02T09:11:00+05:30"
+    }
   }
 }
