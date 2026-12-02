@@ -1,15 +1,42 @@
 {
   "date": "2026-12-02",
-  "updated": "09:37",
+  "updated": "12:07",
   "items": [
+    {
+      "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "11:29",
+      "ts": "2026-12-02T11:29:14+05:30"
+    },
+    {
+      "title": "पंचायत उन्नति सूचकांक (पीएआई)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344611",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:21",
+      "ts": "2026-12-02T11:21:00+05:30"
+    },
     {
       "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "09:33",
-      "ts": "2026-12-02T09:33:51+05:30"
+      "time": "11:06",
+      "ts": "2026-12-02T11:06:40+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने लोकसभा में महिला आरक्षण से संबंधित विधेयकों के पारित होने को करोड़ों माताओं, बहनों और बेटियों की गरिमा, अधिकारों एवं आकांक्षाओं की जीत बताया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344623",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:52",
+      "ts": "2026-12-02T09:52:00+05:30"
     },
     {
       "title": "Call for evidence launched into online image abuse",
@@ -64,6 +91,15 @@
       "category": "Government",
       "time": "02:56",
       "ts": "2026-12-02T02:56:07+05:30"
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "source": "US Federal Reserve: Press releases",
+      "country": "United States",
+      "category": "Economy",
+      "time": "02:30",
+      "ts": "2026-12-02T02:30:00+05:30"
     }
   ],
   "health": [
@@ -72,7 +108,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
@@ -119,8 +155,8 @@
       "name": "USGS: Significant earthquakes",
       "country": "World",
       "ok": true,
-      "entries": 1,
-      "today": 1,
+      "entries": 2,
+      "today": 2,
       "note": ""
     },
     {
@@ -134,10 +170,10 @@
     {
       "name": "US Federal Reserve: Press releases",
       "country": "United States",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 20,
+      "today": 1,
+      "note": ""
     }
   ],
   "checked": {
@@ -163,6 +199,25 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344346": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344582": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344578": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344580": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344580": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344611": {
+      "title": "पंचायत उन्नति सूचकांक (पीएआई)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344611",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:21",
+      "ts": "2026-12-02T11:21:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344623": {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने लोकसभा में महिला आरक्षण से संबंधित विधेयकों के पारित होने को करोड़ों माताओं, बहनों और बेटियों की गरिमा, अधिकारों एवं आकांक्षाओं की जीत बताया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344623",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:52",
+      "ts": "2026-12-02T09:52:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344591": null
   }
 }
