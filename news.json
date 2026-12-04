@@ -1,402 +1,33 @@
 {
-  "date": "2026-12-04",
-  "updated": "21:49",
+  "date": "2026-12-05",
+  "updated": "04:54",
   "items": [
     {
-      "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
+      "title": "M 6.4 - Fiji region",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "21:44",
-      "ts": "2026-12-04T21:44:06+05:30"
+      "time": "04:10",
+      "ts": "2026-12-05T04:10:27+05:30"
     },
     {
-      "title": "A joint statement from Downing Street and the Élysée Palace: 4 December 2026",
-      "link": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026",
+      "title": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
+      "link": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "21:33",
-      "ts": "2026-12-04T21:33:00+05:30"
+      "time": "03:21",
+      "ts": "2026-12-05T03:21:46+05:30"
     },
     {
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज आंध्र प्रदेश के तिरुपति में 'आत्मनिर्भर भारत: शक्ति, सुरक्षा और न्याय' थीम पर आयोजित 61वें DGsP/IGsP सम्मेलन का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345866",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "21:08",
-      "ts": "2026-12-04T21:08:00+05:30"
-    },
-    {
-      "title": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
-      "link": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:56",
-      "ts": "2026-12-04T20:56:02+05:30"
-    },
-    {
-      "title": "Juliet Chua appointed as the Interim Permanent Secretary, Office for the Prime Minister and the Cabinet",
-      "link": "https://www.gov.uk/government/news/juliet-chua-appointed-as-the-interim-permanent-secretary-office-for-the-prime-minister-and-the-cabinet",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:51",
-      "ts": "2026-12-04T20:51:06+05:30"
-    },
-    {
-      "title": "Protecting journalists and defending media freedom: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/protecting-journalists-and-defending-media-freedom-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:50",
-      "ts": "2026-12-04T20:50:17+05:30"
-    },
-    {
-      "title": "9/2026: Movement to the Common Platform for liability orders",
-      "link": "https://www.gov.uk/government/publications/92026-movement-to-the-common-platform-for-liability-orders",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:44",
-      "ts": "2026-12-04T20:44:26+05:30"
-    },
-    {
-      "title": "Council tax information letter 9/2026: Movement to Common Platform for processing liability orders, and Lifelong Learning Entitlement",
-      "link": "https://www.gov.uk/government/publications/council-tax-information-letter-92026-movement-to-common-platform-for-processing-liability-orders-and-lifelong-learning-entitlement",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:43",
-      "ts": "2026-12-04T20:43:34+05:30"
-    },
-    {
-      "title": "Human Rights in the Russian Federation: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-in-the-russian-federation-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:42",
-      "ts": "2026-12-04T20:42:29+05:30"
-    },
-    {
-      "title": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
-      "link": "https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:54",
-      "ts": "2026-12-04T19:54:59+05:30"
-    },
-    {
-      "title": "इस शनिवार (5 दिसम्बर 2026) से गार्ड परिवर्तन समारोह प्रातः 08:30 बजे से 09:30 बजे के बीच आयोजित होगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345828",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:48",
-      "ts": "2026-12-04T19:48:00+05:30"
-    },
-    {
-      "title": "Call for proposals: public procurement toolkit for UK companies in Costa Rica",
-      "link": "https://www.gov.uk/government/news/call-for-proposals-public-procurement-toolkit-for-uk-companies-in-costa-rica",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:37",
-      "ts": "2026-12-04T19:37:57+05:30"
-    },
-    {
-      "title": "वरिष्ठ नागरिकों के कल्याण से जुड़ी सेवाओं तक डिजिटल पहुंच मजबूत बनाने के लिए सरकार ने वरिष्ठ नागरिक कल्याण पोर्टल को समावेश (SAMAVESH) के साथ एकीकृत किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:12",
-      "ts": "2026-12-04T19:12:00+05:30"
-    },
-    {
-      "title": "रक्षा मंत्री ने मित्र देशों के वरिष्ठ सैन्य नेतृत्व और वैश्विक रक्षा उद्योग के प्रतिनिधियों को ‘एयरो इंडिया-2027’ में भाग लेने के लिए आमंत्रित किया सुरक्षित और शांतिपूर्ण विश्व के निर्माण के लिए सह-विकास, सह-उत्पादन और मजबूत साझेदारियों को बढ़ावा देने का आह्वान किया।",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:12",
-      "ts": "2026-12-04T19:12:00+05:30"
-    },
-    {
-      "title": "आरपीएफ/आरपीएसएफ की पहली महिला कमांडो टीम ने मानेसर में एनएसजी अकादमी में विशेष प्रशिक्षण सफलतापूर्वक पूरा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:09",
-      "ts": "2026-12-04T19:09:00+05:30"
-    },
-    {
-      "title": "काशी तमिल संगमम 5.0 का 7वां दिन – लगभग 100 छात्रों ने राष्ट्रीय पुस्तक न्यास द्वारा नमो घाट पर आयोजित योग और शैक्षिक गतिविधियों में भाग लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:07",
-      "ts": "2026-12-04T19:07:00+05:30"
-    },
-    {
-      "title": "क्'प्रोजेक्ट चीता' 66 चीतों के साथ स्थिरता की ओर बढ़ रहा है, श्री भूपेंद्र यादव ने अंतर्राष्ट्रीय चीता दिवस 2026 पर आयोजित राष्ट्रीय कार्यशाला का उद्घाटन करते हुए 'लैंडस्केप-स्तर' पर संरक्षण के लिए एक रोडमैप तैयार करने का आह्वान किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:00",
-      "ts": "2026-12-04T19:00:00+05:30"
-    },
-    {
-      "title": "गुजरात के गिर सोमनाथ जिले में सेप्टिक टैंक की सफाई के दौरान जहरीली गैसों की चपेट में आने से दो व्यक्तियों की मौत की खबर पर एनएचआरसी, भारत ने स्वतः संज्ञान लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345812",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-04T18:15:00+05:30"
-    },
-    {
-      "title": "केंद्रीय मंत्री एचडी कुमारस्वामी ने नागपुर में मॉयल की गुमगांव खदान में 165.20 करोड़ रूपये की हाई-स्पीड खदान का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:11",
-      "ts": "2026-12-04T18:11:00+05:30"
-    },
-    {
-      "title": "राष्ट्रीय मानवाधिकार आयोग ने राजस्थान के विद्यालयों में दिव्यांग विद्यार्थियों के लिए सुलभ शौचालयों, रैंप और हैंडरेल की कथित कमी का स्वतः संज्ञान लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345811",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:05",
-      "ts": "2026-12-04T18:05:00+05:30"
-    },
-    {
-      "title": "Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026",
-      "link": "https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:37",
-      "ts": "2026-12-04T17:37:53+05:30"
-    },
-    {
-      "title": "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:36",
-      "ts": "2026-12-04T17:36:00+05:30"
-    },
-    {
-      "title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
-      "link": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:32",
-      "ts": "2026-12-04T17:32:36+05:30"
-    },
-    {
-      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-04T17:30:00+05:30"
-    },
-    {
-      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168931",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-04T17:30:00+05:30"
-    },
-    {
-      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-04T17:30:00+05:30"
-    },
-    {
-      "title": "Women, Peace and Security: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/women-peace-and-security-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:21",
-      "ts": "2026-12-04T17:21:53+05:30"
-    },
-    {
-      "title": "डॉ. अम्बेडकर प्रतिष्ठान रविवार 6 दिसंबर को भारत रत्न बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाएगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:19",
-      "ts": "2026-12-04T17:19:00+05:30"
-    },
-    {
-      "title": "Human Rights situation in Belarus: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-situation-in-belarus-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:16",
-      "ts": "2026-12-04T17:16:41+05:30"
-    },
-    {
-      "title": "Human rights and fundamental freedoms: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:15",
-      "ts": "2026-12-04T17:15:34+05:30"
-    },
-    {
-      "title": "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:06",
-      "ts": "2026-12-04T17:06:59+05:30"
-    },
-    {
-      "title": "Look out for each other this winter: security are here to help",
-      "link": "https://www.gov.uk/government/news/look-out-for-each-other-this-winter-security-are-here-to-help",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:55",
-      "ts": "2026-12-04T16:55:18+05:30"
-    },
-    {
-      "title": "इस्पात मंत्रालय ने स्टार्टअप और केंद्रीय सार्वजनिक क्षेत्र के उद्यमों के बीच सहयोग को मजबूत करने के लिए ‘इस्पात क्षेत्र में डिजिटलीकरण’ विषय पर संगोष्ठी आयोजित की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:45",
-      "ts": "2026-12-04T16:45:00+05:30"
-    },
-    {
-      "title": "भारत अब केवल ‘असेंबलिंग करने वाला देश’ नहीं रहा, बल्कि स्वदेशी प्रौद्योगिकियों और नवाचार के दम पर एक ग्लोबल मैन्युफैक्चरिंग हब के रूप में उभर रहा है: सीआईआई एडवांस्ड मैन्युफैक्चरिंग समिट 2026 में डॉ. जितेंद्र सिंह",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345726",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:41",
-      "ts": "2026-12-04T16:41:00+05:30"
-    },
-    {
-      "title": "गेहूं की चार नई जलवायु अनुकूल किस्में विकसित, प्रायद्वीपीय और मध्य भारत के किसानों की चुनौतियों का समाधान करेंगी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:35",
-      "ts": "2026-12-04T16:35:00+05:30"
-    },
-    {
-      "title": "Roadmap for the Prevention and Eradication of Torture: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/roadmap-for-the-prevention-and-eradication-of-torture-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:24",
-      "ts": "2026-12-04T16:24:39+05:30"
-    },
-    {
-      "title": "केंद्रीय मंत्री श्री जयंत चौधरी ने भारत के कौशल विकास पारितंत्र सशक्त बनाने के लिए कौशल प्रशिक्षक रजिस्ट्री का शुभारंभ किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:24",
-      "ts": "2026-12-04T16:24:00+05:30"
-    },
-    {
-      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन 5 दिसंबर को चंडीगढ़ का दौरा करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:21",
-      "ts": "2026-12-04T16:21:00+05:30"
-    },
-    {
-      "title": "Government steps up industry pressure on loot box protections",
-      "link": "https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:19",
-      "ts": "2026-12-04T16:19:30+05:30"
-    },
-    {
-      "title": "एनबीए ने एबीएस तंत्र के अंतर्गत 28 राज्यों और 4 केंद्र शासित प्रदेशों को 9.75 करोड़ रुपये जारी किए, आयुष क्षेत्र के विकास को जैव विविधता संरक्षण से जोड़ा गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:10",
-      "ts": "2026-12-04T16:10:00+05:30"
-    },
-    {
-      "title": "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/supporting-a-just-and-lasting-peace-in-ukraine-uk-closing-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:08",
-      "ts": "2026-12-04T16:08:01+05:30"
-    },
-    {
-      "title": "आईसीएआर-आईएआरआई ने पहले संयुक्त अंतर-आईसीएआर खेल और सांस्कृतिक उत्सव क्वाड्रिकर-2026 और युवा तरंग-2026 के उद्घाटन समारोह की मेजबानी की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:08",
-      "ts": "2026-12-04T16:08:00+05:30"
-    },
-    {
-      "title": "Reducing military risks through the OSCE: joint statement by Switzerland, the UK and Norway",
-      "link": "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "15:51",
-      "ts": "2026-12-04T15:51:46+05:30"
-    },
-    {
-      "title": "उत्तराखंड विकसित भारत सम्मेलन 2047 में भाषिणी की भागीदारी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345690",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:27",
-      "ts": "2026-12-04T15:27:00+05:30"
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "source": "US Federal Reserve: Press releases",
+      "country": "United States",
+      "category": "Economy",
+      "time": "03:00",
+      "ts": "2026-12-05T03:00:00+05:30"
     }
   ],
   "health": [
@@ -405,7 +36,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 20,
+      "today": 0,
       "note": ""
     },
     {
@@ -413,7 +44,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 3,
+      "today": 0,
       "note": ""
     },
     {
@@ -461,7 +92,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 20,
+      "today": 1,
       "note": ""
     },
     {
@@ -469,242 +100,30 @@
       "country": "United States",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345545": {
-      "title": "भारत की राष्ट्रपति ने श्री आर. वेंकटरमण की जयंती पर पुष्पांजलि अर्पित की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345545",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:48",
-      "ts": "2026-12-04T12:48:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345546": {
-      "title": "भारत का स्वच्छ ऊर्जा विनिर्माण: घरेलू आपूर्ति शृंखला को मजबूत करना",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345546",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:42",
-      "ts": "2026-12-04T12:42:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345479": {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने नौसेना दिवस पर भारतीय नौसेना के सभी कर्मियों को शुभकामनाएं दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345479",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:13",
-      "ts": "2026-12-04T09:13:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345483": {
-      "title": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने राज्यसभा में महिला आरक्षण से संबंधित विधेयकों के पारित होने का स्वागत किया, जो विकसित भारत की दिशा में एक महत्‍वपूर्ण उपलब्धि है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345483",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:11",
-      "ts": "2026-12-04T09:11:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345439": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345438": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345434": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345432": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345436": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345435": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345381": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345343": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345433": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345437": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345369": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345361": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345327": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345323": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345346": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345337": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345866": {
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज आंध्र प्रदेश के तिरुपति में 'आत्मनिर्भर भारत: शक्ति, सुरक्षा और न्याय' थीम पर आयोजित 61वें DGsP/IGsP सम्मेलन का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345866",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "21:08",
-      "ts": "2026-12-04T21:08:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345828": {
-      "title": "इस शनिवार (5 दिसम्बर 2026) से गार्ड परिवर्तन समारोह प्रातः 08:30 बजे से 09:30 बजे के बीच आयोजित होगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345828",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:48",
-      "ts": "2026-12-04T19:48:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847": {
-      "title": "वरिष्ठ नागरिकों के कल्याण से जुड़ी सेवाओं तक डिजिटल पहुंच मजबूत बनाने के लिए सरकार ने वरिष्ठ नागरिक कल्याण पोर्टल को समावेश (SAMAVESH) के साथ एकीकृत किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:12",
-      "ts": "2026-12-04T19:12:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869": {
-      "title": "रक्षा मंत्री ने मित्र देशों के वरिष्ठ सैन्य नेतृत्व और वैश्विक रक्षा उद्योग के प्रतिनिधियों को ‘एयरो इंडिया-2027’ में भाग लेने के लिए आमंत्रित किया सुरक्षित और शांतिपूर्ण विश्व के निर्माण के लिए सह-विकास, सह-उत्पादन और मजबूत साझेदारियों को बढ़ावा देने का आह्वान किया।",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:12",
-      "ts": "2026-12-04T19:12:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838": {
-      "title": "आरपीएफ/आरपीएसएफ की पहली महिला कमांडो टीम ने मानेसर में एनएसजी अकादमी में विशेष प्रशिक्षण सफलतापूर्वक पूरा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:09",
-      "ts": "2026-12-04T19:09:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849": {
-      "title": "काशी तमिल संगमम 5.0 का 7वां दिन – लगभग 100 छात्रों ने राष्ट्रीय पुस्तक न्यास द्वारा नमो घाट पर आयोजित योग और शैक्षिक गतिविधियों में भाग लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:07",
-      "ts": "2026-12-04T19:07:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867": {
-      "title": "क्'प्रोजेक्ट चीता' 66 चीतों के साथ स्थिरता की ओर बढ़ रहा है, श्री भूपेंद्र यादव ने अंतर्राष्ट्रीय चीता दिवस 2026 पर आयोजित राष्ट्रीय कार्यशाला का उद्घाटन करते हुए 'लैंडस्केप-स्तर' पर संरक्षण के लिए एक रोडमैप तैयार करने का आह्वान किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:00",
-      "ts": "2026-12-04T19:00:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345812": {
-      "title": "गुजरात के गिर सोमनाथ जिले में सेप्टिक टैंक की सफाई के दौरान जहरीली गैसों की चपेट में आने से दो व्यक्तियों की मौत की खबर पर एनएचआरसी, भारत ने स्वतः संज्ञान लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345812",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-04T18:15:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848": {
-      "title": "केंद्रीय मंत्री एचडी कुमारस्वामी ने नागपुर में मॉयल की गुमगांव खदान में 165.20 करोड़ रूपये की हाई-स्पीड खदान का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:11",
-      "ts": "2026-12-04T18:11:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345811": {
-      "title": "राष्ट्रीय मानवाधिकार आयोग ने राजस्थान के विद्यालयों में दिव्यांग विद्यार्थियों के लिए सुलभ शौचालयों, रैंप और हैंडरेल की कथित कमी का स्वतः संज्ञान लिया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345811",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:05",
-      "ts": "2026-12-04T18:05:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803": {
-      "title": "सूचना और प्रसारण मंत्रालय ने 73वें राष्ट्रीय फिल्म पुरस्कार, 2025 के लिए प्रविष्टियां आमंत्रित कीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:36",
-      "ts": "2026-12-04T17:36:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807": {
-      "title": "डॉ. अम्बेडकर प्रतिष्ठान रविवार 6 दिसंबर को भारत रत्न बाबासाहेब डॉ. बी.आर. अम्बेडकर का 71वां महापरिनिर्वाण दिवस मनाएगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:19",
-      "ts": "2026-12-04T17:19:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741": {
-      "title": "इस्पात मंत्रालय ने स्टार्टअप और केंद्रीय सार्वजनिक क्षेत्र के उद्यमों के बीच सहयोग को मजबूत करने के लिए ‘इस्पात क्षेत्र में डिजिटलीकरण’ विषय पर संगोष्ठी आयोजित की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:45",
-      "ts": "2026-12-04T16:45:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345726": {
-      "title": "भारत अब केवल ‘असेंबलिंग करने वाला देश’ नहीं रहा, बल्कि स्वदेशी प्रौद्योगिकियों और नवाचार के दम पर एक ग्लोबल मैन्युफैक्चरिंग हब के रूप में उभर रहा है: सीआईआई एडवांस्ड मैन्युफैक्चरिंग समिट 2026 में डॉ. जितेंद्र सिंह",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345726",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:41",
-      "ts": "2026-12-04T16:41:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739": {
-      "title": "गेहूं की चार नई जलवायु अनुकूल किस्में विकसित, प्रायद्वीपीय और मध्य भारत के किसानों की चुनौतियों का समाधान करेंगी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:35",
-      "ts": "2026-12-04T16:35:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722": {
-      "title": "केंद्रीय मंत्री श्री जयंत चौधरी ने भारत के कौशल विकास पारितंत्र सशक्त बनाने के लिए कौशल प्रशिक्षक रजिस्ट्री का शुभारंभ किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:24",
-      "ts": "2026-12-04T16:24:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714": {
-      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन 5 दिसंबर को चंडीगढ़ का दौरा करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:21",
-      "ts": "2026-12-04T16:21:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717": {
-      "title": "एनबीए ने एबीएस तंत्र के अंतर्गत 28 राज्यों और 4 केंद्र शासित प्रदेशों को 9.75 करोड़ रुपये जारी किए, आयुष क्षेत्र के विकास को जैव विविधता संरक्षण से जोड़ा गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:10",
-      "ts": "2026-12-04T16:10:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743": {
-      "title": "आईसीएआर-आईएआरआई ने पहले संयुक्त अंतर-आईसीएआर खेल और सांस्कृतिक उत्सव क्वाड्रिकर-2026 और युवा तरंग-2026 के उद्घाटन समारोह की मेजबानी की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:08",
-      "ts": "2026-12-04T16:08:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345690": {
-      "title": "उत्तराखंड विकसित भारत सम्मेलन 2047 में भाषिणी की भागीदारी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345690",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:27",
-      "ts": "2026-12-04T15:27:00+05:30"
-    }
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345866": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345828": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345886": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345847": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345869": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345838": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345849": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345867": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345812": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345848": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345811": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345803": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345807": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345741": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345726": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345739": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743": null
   }
 }
