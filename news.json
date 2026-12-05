@@ -1,15 +1,24 @@
 {
   "date": "2026-12-05",
-  "updated": "04:54",
+  "updated": "10:05",
   "items": [
+    {
+      "title": "एग्रीस्टैक – भारतीय कृषि के लिए डिजिटल सार्वजनिक अवसंरचना का निर्माण",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345905",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:47",
+      "ts": "2026-12-05T09:47:00+05:30"
+    },
     {
       "title": "M 6.4 - Fiji region",
       "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "04:10",
-      "ts": "2026-12-05T04:10:27+05:30"
+      "time": "05:53",
+      "ts": "2026-12-05T05:53:24+05:30"
     },
     {
       "title": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
@@ -36,7 +45,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -124,6 +133,18 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345722": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345714": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345717": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345743": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345905": {
+      "title": "एग्रीस्टैक – भारतीय कृषि के लिए डिजिटल सार्वजनिक अवसंरचना का निर्माण",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345905",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:47",
+      "ts": "2026-12-05T09:47:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345902": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345901": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2345907": null
   }
 }
