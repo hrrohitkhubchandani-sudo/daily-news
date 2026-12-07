@@ -1,7 +1,17 @@
 {
   "date": "2026-12-07",
-  "updated": "00:56",
-  "items": [],
+  "updated": "06:54",
+  "items": [
+    {
+      "title": "Health Secretary sets plan for NHS to eradicate corridor care",
+      "link": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:31",
+      "ts": "2026-12-07T04:31:45+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -64,7 +74,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
