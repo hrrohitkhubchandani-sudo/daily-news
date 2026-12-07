@@ -1,7 +1,115 @@
 {
   "date": "2026-12-07",
-  "updated": "06:54",
+  "updated": "15:41",
   "items": [
+    {
+      "title": "DAO 09/26 Fraud Risk",
+      "link": "https://www.gov.uk/government/publications/dao-0926-fraud-risk",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:30",
+      "ts": "2026-12-07T15:30:06+05:30"
+    },
+    {
+      "title": "Report 15/2026: Derailment of a passenger train at Shap",
+      "link": "https://www.gov.uk/government/news/report-152026-derailment-of-a-passenger-train-at-shap",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "15:26",
+      "ts": "2026-12-07T15:26:33+05:30"
+    },
+    {
+      "title": "British AI hardware pioneers backed with over £140 million in further support for industries of the future",
+      "link": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:45",
+      "ts": "2026-12-07T14:45:01+05:30"
+    },
+    {
+      "title": "Homes England launches search for developer to regenerate landmark Moorfoot site in Sheffield",
+      "link": "https://www.gov.uk/government/news/homes-england-launches-search-for-developer-to-regenerate-landmark-moorfoot-site-in-sheffield",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "14:41",
+      "ts": "2026-12-07T14:41:38+05:30"
+    },
+    {
+      "title": "भारतीय राजस्व सेवा (सीमा शुल्क एवं अप्रत्यक्ष कर) तथा भारतीय नौसेना आयुध सेवा के अधिकारी प्रशिक्षुओं ने राष्ट्रपति से मुलाकात की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346520",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:38",
+      "ts": "2026-12-07T14:38:00+05:30"
+    },
+    {
+      "title": "मेरा युवा भारत के ‘विकसित भारत के लिए नशा मुक्त युवा’ अभियान के 12वें सप्ताह में 36 राज्यों व केंद्रशासित प्रदेशों के 65,900 से अधिक प्रतिभागियों ने हिस्सा लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346525",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:06",
+      "ts": "2026-12-07T14:06:00+05:30"
+    },
+    {
+      "title": "रक्षा मंत्री श्री राजनाथ सिंह ने रक्षा अनुसंधान एवं विनिर्माण में स्वदेशी नवाचार और उद्योगों की भागीदारी को बढ़ावा देने के लिए हैदराबाद में मिसाइल प्रौद्योगिकी स्टार्टअप ग्राम ‘सृजन’ का उद्घाटन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346512",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:13",
+      "ts": "2026-12-07T13:13:00+05:30"
+    },
+    {
+      "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:40",
+      "ts": "2026-12-07T11:40:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने अरुलमि‍गु सुब्रमण्यस्वामी मंदिर की अपनी यात्रा के दौरान दीया द्वारा तिरुप्पुगल के गायन को याद किया; उनके उज्ज्वल भविष्य के प्रयासों के लिए शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:37",
+      "ts": "2026-12-07T11:37:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने मदुरै यात्रा की झलकियां साझा कीं; आस्था के उत्साह, परंपरा की भव्यता और भगवान मुरुगन की शाश्वत महिमा का गुणगान किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:35",
+      "ts": "2026-12-07T11:35:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने कर्तव्य, पृथ्वी के संरक्षण और नागरिक सुरक्षा पर प्रकाश डालने वाला संस्कृत सुभाषितम् साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:33",
+      "ts": "2026-12-07T11:33:00+05:30"
+    },
+    {
+      "title": "सतत विकास के लिए बायोचार का उपयोग",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:08",
+      "ts": "2026-12-07T10:08:00+05:30"
+    },
     {
       "title": "Health Secretary sets plan for NHS to eradicate corridor care",
       "link": "https://www.gov.uk/government/news/health-secretary-sets-plan-for-nhs-to-eradicate-corridor-care",
@@ -18,7 +126,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 8,
       "note": ""
     },
     {
@@ -74,7 +182,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 5,
       "note": ""
     },
     {
@@ -106,6 +214,79 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346192": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346197": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346196": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346174": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346174": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346520": {
+      "title": "भारतीय राजस्व सेवा (सीमा शुल्क एवं अप्रत्यक्ष कर) तथा भारतीय नौसेना आयुध सेवा के अधिकारी प्रशिक्षुओं ने राष्ट्रपति से मुलाकात की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346520",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:38",
+      "ts": "2026-12-07T14:38:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346525": {
+      "title": "मेरा युवा भारत के ‘विकसित भारत के लिए नशा मुक्त युवा’ अभियान के 12वें सप्ताह में 36 राज्यों व केंद्रशासित प्रदेशों के 65,900 से अधिक प्रतिभागियों ने हिस्सा लिया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346525",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:06",
+      "ts": "2026-12-07T14:06:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346512": {
+      "title": "रक्षा मंत्री श्री राजनाथ सिंह ने रक्षा अनुसंधान एवं विनिर्माण में स्वदेशी नवाचार और उद्योगों की भागीदारी को बढ़ावा देने के लिए हैदराबाद में मिसाइल प्रौद्योगिकी स्टार्टअप ग्राम ‘सृजन’ का उद्घाटन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346512",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:13",
+      "ts": "2026-12-07T13:13:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471": {
+      "title": "राष्ट्रीय हस्तशिल्प पुरस्कार: उत्कृष्टता को सम्मान और भारत की समृद्ध शिल्प विरासत का उत्सव",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346471",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:40",
+      "ts": "2026-12-07T11:40:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459": {
+      "title": "प्रधानमंत्री ने अरुलमि‍गु सुब्रमण्यस्वामी मंदिर की अपनी यात्रा के दौरान दीया द्वारा तिरुप्पुगल के गायन को याद किया; उनके उज्ज्वल भविष्य के प्रयासों के लिए शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346459",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:37",
+      "ts": "2026-12-07T11:37:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460": {
+      "title": "प्रधानमंत्री ने मदुरै यात्रा की झलकियां साझा कीं; आस्था के उत्साह, परंपरा की भव्यता और भगवान मुरुगन की शाश्वत महिमा का गुणगान किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346460",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:35",
+      "ts": "2026-12-07T11:35:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438": {
+      "title": "प्रधानमंत्री ने कर्तव्य, पृथ्वी के संरक्षण और नागरिक सुरक्षा पर प्रकाश डालने वाला संस्कृत सुभाषितम् साझा किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346438",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:33",
+      "ts": "2026-12-07T11:33:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405": {
+      "title": "सतत विकास के लिए बायोचार का उपयोग",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346405",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:08",
+      "ts": "2026-12-07T10:08:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346414": null
   }
 }
