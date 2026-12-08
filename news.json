@@ -1,177 +1,24 @@
 {
-  "date": "2026-12-08",
-  "updated": "15:20",
+  "date": "2026-12-09",
+  "updated": "03:12",
   "items": [
     {
-      "title": "Temporary disruption to some DWP online services",
-      "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+      "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "02:55",
+      "ts": "2026-12-09T02:55:04+05:30"
+    },
+    {
+      "title": "The United Kingdom supports an integrated international approach to tackling drug trafficking in Africa: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "15:15",
-      "ts": "2026-12-08T15:15:03+05:30"
-    },
-    {
-      "title": "We’re hiring – looking for scientific experts for high-profile roles",
-      "link": "https://www.gov.uk/government/news/were-hiring-looking-for-scientific-experts-for-high-profile-roles",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "15:02",
-      "ts": "2026-12-08T15:02:20+05:30"
-    },
-    {
-      "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
-      "link": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "15:00",
-      "ts": "2026-12-08T15:00:08+05:30"
-    },
-    {
-      "title": "Reaffirming OSCE commitments to counter antisemitism: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/reaffirming-osce-commitments-to-counter-antisemitism-joint-statement-to-the-osce-ministerial-council-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "13:53",
-      "ts": "2026-12-08T13:53:25+05:30"
-    },
-    {
-      "title": "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के प्रभावी कार्यान्वयन और अनुषंगी कंपनियों में श्रम अनुपालन को सुदृढ़ करने के लिए कोल इंडिया लिमिटेड के साथ बैठक की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346960",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:56",
-      "ts": "2026-12-08T11:56:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने साहस, शौर्य और दृढ़ता के महत्व को दर्शाने वाले संस्कृत सुभाषित को साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346933",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:37",
-      "ts": "2026-12-08T11:37:00+05:30"
-    },
-    {
-      "title": "टीटीबी-डीएसटी ने अगली पीढ़ी की मेटल थ्री-डी प्रिंटिंग तकनीक को आगे बढ़ाने के लिए थिंकमेटल के साथ 6.7 करोड़ रुपये के अनुसंधान, विकास और नवाचार सहयोग का समझौता किया है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346907",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:33",
-      "ts": "2026-12-08T11:33:00+05:30"
-    },
-    {
-      "title": "अंतरराष्ट्रीय नागरिक उड्डयन दिवस पर मुख्य श्रम आयुक्त (केंद्रीय) के क्षेत्रीय अधिकारियों ने जीएमआर एयरो टावर्स में प्रौद्योगिकी आधारित हवाई अड्डा संचालन का प्रत्यक्ष अनुभव प्राप्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346956",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:24",
-      "ts": "2026-12-08T11:24:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री 10 से 17 दिसंबर, 2026 के दौरान चेक गणराज्य, कनाडा, अमरीका और बेल्जियम की यात्रा करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346911",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:18",
-      "ts": "2026-12-08T11:18:00+05:30"
-    },
-    {
-      "title": "Defence Jobs Plan to tackle youth unemployment",
-      "link": "https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:01+05:30"
-    },
-    {
-      "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
-      "link": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:01+05:30"
-    },
-    {
-      "title": "New flood and coastal strategy to put communities at heart of climate plans",
-      "link": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:01+05:30"
-    },
-    {
-      "title": "New legal package to make justice more affordable",
-      "link": "https://www.gov.uk/government/news/new-legal-package-to-make-justice-more-affordable",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:01+05:30"
-    },
-    {
-      "title": "Civilian Gallantry List: December 2026",
-      "link": "https://www.gov.uk/government/news/civilian-gallantry-list-december-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:00+05:30"
-    },
-    {
-      "title": "Children better protected under tough new sex offence laws to target vile predators",
-      "link": "https://www.gov.uk/government/news/children-better-protected-under-tough-new-sex-offence-laws-to-target-vile-predators",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "04:30",
-      "ts": "2026-12-08T04:30:03+05:30"
-    },
-    {
-      "title": "Childhood first: Government raises social media age to 16 from May 2027",
-      "link": "https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "04:00",
-      "ts": "2026-12-08T04:00:02+05:30"
-    },
-    {
-      "title": "New domestic abuse courts to protect victims and hold abusers to account",
-      "link": "https://www.gov.uk/government/news/new-domestic-abuse-courts-to-protect-victims-and-hold-abusers-to-account",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "04:00",
-      "ts": "2026-12-08T04:00:02+05:30"
-    },
-    {
-      "title": "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "03:22",
-      "ts": "2026-12-08T03:22:42+05:30"
-    },
-    {
-      "title": "Joint Statement on the Human Rights Situation in China",
-      "link": "https://www.gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "01:29",
-      "ts": "2026-12-08T01:29:50+05:30"
+      "time": "00:37",
+      "ts": "2026-12-09T00:37:49+05:30"
     }
   ],
   "health": [
@@ -180,7 +27,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 5,
+      "today": 0,
       "note": ""
     },
     {
@@ -226,17 +73,17 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 1,
+      "today": 1,
+      "note": ""
     },
     {
       "name": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 14,
+      "today": 1,
       "note": ""
     },
     {
@@ -249,74 +96,25 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346839": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346836": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346783": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346824": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346835": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346810": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346744": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346768": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346792": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346762": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346778": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346766": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346752": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346764": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346753": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346750": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346745": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346751": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346747": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346693": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346960": {
-      "title": "मुख्य श्रम आयुक्त (केंद्रीय) ने श्रम संहिताओं के प्रभावी कार्यान्वयन और अनुषंगी कंपनियों में श्रम अनुपालन को सुदृढ़ करने के लिए कोल इंडिया लिमिटेड के साथ बैठक की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346960",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:56",
-      "ts": "2026-12-08T11:56:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346933": {
-      "title": "प्रधानमंत्री ने साहस, शौर्य और दृढ़ता के महत्व को दर्शाने वाले संस्कृत सुभाषित को साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346933",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:37",
-      "ts": "2026-12-08T11:37:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346907": {
-      "title": "टीटीबी-डीएसटी ने अगली पीढ़ी की मेटल थ्री-डी प्रिंटिंग तकनीक को आगे बढ़ाने के लिए थिंकमेटल के साथ 6.7 करोड़ रुपये के अनुसंधान, विकास और नवाचार सहयोग का समझौता किया है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346907",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:33",
-      "ts": "2026-12-08T11:33:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346956": {
-      "title": "अंतरराष्ट्रीय नागरिक उड्डयन दिवस पर मुख्य श्रम आयुक्त (केंद्रीय) के क्षेत्रीय अधिकारियों ने जीएमआर एयरो टावर्स में प्रौद्योगिकी आधारित हवाई अड्डा संचालन का प्रत्यक्ष अनुभव प्राप्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346956",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:24",
-      "ts": "2026-12-08T11:24:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346911": {
-      "title": "प्रधानमंत्री 10 से 17 दिसंबर, 2026 के दौरान चेक गणराज्य, कनाडा, अमरीका और बेल्जियम की यात्रा करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346911",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:18",
-      "ts": "2026-12-08T11:18:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346841": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346919": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346840": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346922": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347280": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347269": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347245": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347258": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347277": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347265": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347252": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347234": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347212": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347218": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347207": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347182": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347202": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347203": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347193": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347254": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347240": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347233": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347248": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347201": null
   }
 }
