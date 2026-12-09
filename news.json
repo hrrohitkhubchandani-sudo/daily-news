@@ -1,15 +1,51 @@
 {
   "date": "2026-12-09",
-  "updated": "03:12",
+  "updated": "11:51",
   "items": [
     {
-      "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "02:55",
-      "ts": "2026-12-09T02:55:04+05:30"
+      "title": "Security Minister issues Call to Action at a moment of “national reckoning” on cyber security, as government launches National Cyber Action Plan",
+      "link": "https://www.gov.uk/government/news/security-minister-issues-call-to-action-at-a-moment-of-national-reckoning-on-cyber-security-as-government-launches-national-cyber-action-plan",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "11:30",
+      "ts": "2026-12-09T11:30:08+05:30"
+    },
+    {
+      "title": "निर्माण उपकरण विनिर्माण की दिशा में एक नया प्रयास",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347302",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:45",
+      "ts": "2026-12-09T09:45:00+05:30"
+    },
+    {
+      "title": "Government to reform children’s homes to improve standards",
+      "link": "https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-09T05:31:03+05:30"
+    },
+    {
+      "title": "Ofqual fines Pearson £420,000 over a 14-year failure of automated moderation quality check",
+      "link": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-09T05:31:03+05:30"
+    },
+    {
+      "title": "Mayors handed £9m to fix everyday problems with AI and tech",
+      "link": "https://www.gov.uk/government/news/mayors-handed-9m-to-fix-everyday-problems-with-ai-and-tech",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-09T05:31:03+05:30"
     },
     {
       "title": "The United Kingdom supports an integrated international approach to tackling drug trafficking in Africa: UK statement at the UN Security Council",
@@ -27,7 +63,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -73,17 +109,17 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": true,
-      "entries": 1,
-      "today": 1,
-      "note": ""
+      "ok": false,
+      "entries": 0,
+      "today": 0,
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 5,
       "note": ""
     },
     {
@@ -115,6 +151,20 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347240": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347233": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347248": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347201": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347201": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347302": {
+      "title": "निर्माण उपकरण विनिर्माण की दिशा में एक नया प्रयास",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347302",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:45",
+      "ts": "2026-12-09T09:45:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347298": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347297": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347295": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347296": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347304": null
   }
 }
