@@ -1,69 +1,24 @@
 {
-  "date": "2026-12-11",
-  "updated": "08:29",
+  "date": "2026-12-12",
+  "updated": "00:48",
   "items": [
     {
-      "title": "England and Wales coast paths link up, opening new routes for walkers",
-      "link": "https://www.gov.uk/government/news/england-and-wales-coast-paths-link-up-opening-new-routes-for-walkers",
+      "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "00:20",
+      "ts": "2026-12-12T00:20:25+05:30"
+    },
+    {
+      "title": "Intertrade UK holds Northern Ireland business event to unlock internal market growth",
+      "link": "https://www.gov.uk/government/news/intertrade-uk-holds-northern-ireland-business-event-to-unlock-internal-market-growth",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-11T05:31:00+05:30"
-    },
-    {
-      "title": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
-      "link": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-11T05:31:00+05:30"
-    },
-    {
-      "title": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford",
-      "link": "https://www.gov.uk/government/news/national-rollout-of-youth-hubs-to-help-young-people-into-work-reaches-halfway-point-with-new-opening-in-salford",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-11T05:31:00+05:30"
-    },
-    {
-      "title": "Iran’s repression carries chilling echoes of the response to the Women, Life, Freedom movement: UK Statement at the UN Third Committee",
-      "link": "https://www.gov.uk/government/speeches/irans-repression-carries-chilling-echoes-of-the-response-to-the-women-life-freedom-movement-uk-statement-at-the-un-third-committee",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "02:55",
-      "ts": "2026-12-11T02:55:08+05:30"
-    },
-    {
-      "title": "PM statement on Gadi Eisenkot's election as Prime Minister of Israel: 10 December 2026",
-      "link": "https://www.gov.uk/government/news/pm-statement-on-gadi-eisenkots-election-as-prime-minister-of-israel-10-december-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "02:31",
-      "ts": "2026-12-11T02:31:00+05:30"
-    },
-    {
-      "title": "Accountability in action and continuing these functions is \n\nan important part of ensuring the legacy of the International Residual Mechanism for Criminal Tribunals and its predecessor tribunals: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/accountability-in-action-and-continuing-these-functions-is-----an-important-part-of-ensuring-the-legacy-of-the-international-residual-mechanism-for-cr",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "02:30",
-      "ts": "2026-12-11T02:30:32+05:30"
-    },
-    {
-      "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "00:57",
-      "ts": "2026-12-11T00:57:00+05:30"
+      "time": "00:03",
+      "ts": "2026-12-12T00:03:41+05:30"
     }
   ],
   "health": [
@@ -72,7 +27,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -118,17 +73,17 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 1,
+      "today": 1,
+      "note": ""
     },
     {
       "name": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 6,
+      "today": 1,
       "note": ""
     },
     {
@@ -141,33 +96,24 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113": {
-      "title": "चेक रिपब्लिक के प्रधानमंत्री के साथ जॉइंट प्रेस स्टेटमेंट के दौरान प्रधानमंत्री का प्रेस स्टेटमेंट",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348113",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "00:57",
-      "ts": "2026-12-11T00:57:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348015": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348037": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348041": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348030": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348032": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348040": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348036": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348021": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348031": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347998": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348004": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348079": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347945": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347972": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347946": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348033": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347879": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347942": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347943": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348630": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348586": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348608": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348609": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348578": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348589": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348521": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348565": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348541": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348527": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348558": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348525": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348583": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348500": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348537": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348496": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348557": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348480": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348504": null
   }
 }
