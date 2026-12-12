@@ -1,15 +1,87 @@
 {
   "date": "2026-12-12",
-  "updated": "00:48",
+  "updated": "15:44",
   "items": [
     {
-      "title": "M 5.2 - 8 km NNW of Minto, Alaska",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "00:20",
-      "ts": "2026-12-12T00:20:25+05:30"
+      "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें; आवास और सड़क परियोजनाओं पर खर्च होंगे 2,509.75 करोड़ रुपए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348746",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:00",
+      "ts": "2026-12-12T14:00:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता मिलने पर खुशी जताई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:28",
+      "ts": "2026-12-12T12:28:00+05:30"
+    },
+    {
+      "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:47",
+      "ts": "2026-12-12T11:47:00+05:30"
+    },
+    {
+      "title": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापूर्वक पूरी की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:10",
+      "ts": "2026-12-12T11:10:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:42",
+      "ts": "2026-12-12T09:42:00+05:30"
+    },
+    {
+      "title": "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:36",
+      "ts": "2026-12-12T09:36:00+05:30"
+    },
+    {
+      "title": "परिवारों के लिए किफायती स्वास्थ्य देखभाल",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:23",
+      "ts": "2026-12-12T09:23:00+05:30"
+    },
+    {
+      "title": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prosperous and peaceful future for all Syrians: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "03:30",
+      "ts": "2026-12-12T03:30:22+05:30"
+    },
+    {
+      "title": "Change of British High Commissioner to Pakistan: Dr Richard Montgomery CMG",
+      "link": "https://www.gov.uk/government/news/change-of-british-high-commissioner-to-pakistan-dr-richard-montgomery-cmg",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "02:32",
+      "ts": "2026-12-12T02:32:15+05:30"
     },
     {
       "title": "Intertrade UK holds Northern Ireland business event to unlock internal market growth",
@@ -27,7 +99,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 7,
       "note": ""
     },
     {
@@ -73,17 +145,17 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": true,
-      "entries": 1,
-      "today": 1,
-      "note": ""
+      "ok": false,
+      "entries": 0,
+      "today": 0,
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 3,
       "note": ""
     },
     {
@@ -114,6 +186,82 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348496": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348557": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348480": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348504": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348504": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348746": {
+      "title": "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने शिलांग से पूर्वोत्तर के लिए दी अनेक सौगातें; आवास और सड़क परियोजनाओं पर खर्च होंगे 2,509.75 करोड़ रुपए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348746",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:00",
+      "ts": "2026-12-12T14:00:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747": {
+      "title": "प्रधानमंत्री ने यूएनडब्ल्यूटीओ द्वारा धोलावीरा को 'सर्वश्रेष्ठ पर्यटन गांव 2026' के रूप में मान्यता मिलने पर खुशी जताई",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348747",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:28",
+      "ts": "2026-12-12T12:28:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736": {
+      "title": "नई दिल्ली में बांध सुरक्षा पर राष्ट्रीय समिति (एनसीडीएस) की 13वीं बैठक संपन्न",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348736",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:47",
+      "ts": "2026-12-12T11:47:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737": {
+      "title": "एनएलएमसी द्वारा चेन्नई और प्रयागराज में अपनी 12 आवासीय संपत्तियों की ई-नीलामी सफलतापूर्वक पूरी की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348737",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:10",
+      "ts": "2026-12-12T11:10:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681": {
+      "title": "प्रधानमंत्री ने टोरंटो में भारतीय समुदाय को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348681",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:42",
+      "ts": "2026-12-12T09:42:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666": {
+      "title": "कैनेडा में भारतीय समुदाय को प्रधानमंत्री का संबोधन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348666",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:36",
+      "ts": "2026-12-12T09:36:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663": {
+      "title": "परिवारों के लिए किफायती स्वास्थ्य देखभाल",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348663",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:23",
+      "ts": "2026-12-12T09:23:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348668": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348687": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348669": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348664": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348676": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348680": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348675": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348679": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348672": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348660": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348677": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348652": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2348673": null
   }
 }
