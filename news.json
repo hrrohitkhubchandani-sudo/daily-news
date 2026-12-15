@@ -1,51 +1,24 @@
 {
-  "date": "2026-12-15",
-  "updated": "08:36",
+  "date": "2026-12-16",
+  "updated": "05:06",
   "items": [
     {
-      "title": "PM meeting with President Xi of China: 14 Dec 2026",
-      "link": "https://www.gov.uk/government/news/pm-meeting-with-president-xi-of-china-14-dec-2026",
+      "title": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "06:31",
-      "ts": "2026-12-15T06:31:04+05:30"
+      "time": "02:48",
+      "ts": "2026-12-16T02:48:27+05:30"
     },
     {
-      "title": "Passenger protections boosted in taxi and private hire vehicle licensing shake-up",
-      "link": "https://www.gov.uk/government/news/passenger-protections-boosted-in-taxi-and-private-hire-vehicle-licensing-shake-up",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-15T05:31:07+05:30"
-    },
-    {
-      "title": "New measures will help stop vulnerable children being drawn into crime",
-      "link": "https://www.gov.uk/government/news/new-measures-will-help-stop-vulnerable-children-being-drawn-into-crime",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "04:00",
-      "ts": "2026-12-15T04:00:02+05:30"
-    },
-    {
-      "title": "CDS RUSI Lecture: Establishing reality and offering hope",
-      "link": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "01:15",
-      "ts": "2026-12-15T01:15:43+05:30"
-    },
-    {
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656",
+      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
       "source": "PIB, Government of India (Hindi)",
       "country": "India",
       "category": "Government",
-      "time": "00:50",
-      "ts": "2026-12-15T00:50:00+05:30"
+      "time": "00:14",
+      "ts": "2026-12-16T00:14:00+05:30"
     }
   ],
   "health": [
@@ -110,7 +83,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 4,
+      "today": 1,
       "note": ""
     },
     {
@@ -123,33 +96,33 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656": {
-      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 1 “Growth and Deregulation\"",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349656",
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135": {
+      "title": "G20 समिट के दौरान प्रधानमंत्री की टिप्पणी: Session 2 “Energy Abundance\"",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350135",
       "source": "PIB, Government of India (Hindi)",
       "country": "India",
       "category": "Government",
-      "time": "00:50",
-      "ts": "2026-12-15T00:50:00+05:30"
+      "time": "00:14",
+      "ts": "2026-12-16T00:14:00+05:30"
     },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349616": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349608": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349589": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349617": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349590": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349575": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349536": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349574": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349533": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349535": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349600": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349526": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349530": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349517": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349609": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349538": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349576": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349532": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349527": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350097": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350060": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350002": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349986": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350049": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350005": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350016": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350036": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350003": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350015": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349939": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350006": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350007": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349923": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349945": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349965": null
   }
 }
