@@ -1,221 +1,22 @@
 {
-  "date": "2026-12-17",
-  "updated": "20:29",
-  "items": [
-    {
-      "title": "Latest weekly winter virus surveillance data",
-      "link": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:07",
-      "ts": "2026-12-17T20:07:31+05:30"
-    },
-    {
-      "title": "A message to the private security industry for Christmas 2026",
-      "link": "https://www.gov.uk/government/news/a-message-to-the-private-security-industry-for-christmas-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:40",
-      "ts": "2026-12-17T19:40:00+05:30"
-    },
-    {
-      "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
-      "link": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:32",
-      "ts": "2026-12-17T19:32:49+05:30"
-    },
-    {
-      "title": "From Commitment to Capability: AUKUS progress in 2026",
-      "link": "https://www.gov.uk/government/news/from-commitment-to-capability-aukus-progress-in-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:19",
-      "ts": "2026-12-17T19:19:00+05:30"
-    },
-    {
-      "title": "Oil and gas: OPRED communications, 2026",
-      "link": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:16",
-      "ts": "2026-12-17T19:16:41+05:30"
-    },
-    {
-      "title": "Circular 014/2026: legislative controls on new drugs",
-      "link": "https://www.gov.uk/government/publications/circular-0142026-legislative-controls-on-new-drugs",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:11",
-      "ts": "2026-12-17T19:11:59+05:30"
-    },
-    {
-      "title": "PM statement to the House of Commons: 17 December 2026",
-      "link": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:54",
-      "ts": "2026-12-17T18:54:25+05:30"
-    },
-    {
-      "title": "LAA mileage rates increase from today",
-      "link": "https://www.gov.uk/government/news/laa-mileage-rates-increase-from-today",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:53",
-      "ts": "2026-12-17T18:53:41+05:30"
-    },
-    {
-      "title": "Young people urged to get free MenB jab as deadline extended",
-      "link": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:36",
-      "ts": "2026-12-17T18:36:30+05:30"
-    },
-    {
-      "title": "Lifting of the Silvertown Tunnel safeguarding direction",
-      "link": "https://www.gov.uk/government/speeches/lifting-of-the-silvertown-tunnel-safeguarding-direction",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:36",
-      "ts": "2026-12-17T18:36:09+05:30"
-    },
-    {
-      "title": "UK and Italy launch co-operation on critical minerals",
-      "link": "https://www.gov.uk/government/news/uk-and-italy-launch-co-operation-on-critical-minerals",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:32",
-      "ts": "2026-12-17T18:32:31+05:30"
-    },
-    {
-      "title": "Lower tariffs for UK following new deal with Morocco",
-      "link": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "18:30",
-      "ts": "2026-12-17T18:30:09+05:30"
-    },
-    {
-      "title": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control",
-      "link": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:56",
-      "ts": "2026-12-17T17:56:43+05:30"
-    },
-    {
-      "title": "Open letters between HM Treasury and Bank of England, December 2026",
-      "link": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:43",
-      "ts": "2026-12-17T17:43:39+05:30"
-    },
-    {
-      "title": "UK collaboration strengthens disease surveillance capability in sub-Antarctic British Overseas Territories",
-      "link": "https://www.gov.uk/government/news/uk-collaboration-strengthens-disease-surveillance-capability-in-sub-antarctic-british-overseas-territories",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:34",
-      "ts": "2026-12-17T17:34:19+05:30"
-    },
-    {
-      "title": "Healthcare Ireland to sell all Hutchinson Homes sites to resolve competition concerns",
-      "link": "https://www.gov.uk/government/news/healthcare-ireland-to-sell-all-hutchinson-homes-sites-to-resolve-competition-concerns",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:30",
-      "ts": "2026-12-17T17:30:02+05:30"
-    },
-    {
-      "title": "Two Trustees extended to the National Heritage Memorial Fund and The National Lottery Heritage Fund",
-      "link": "https://www.gov.uk/government/news/two-trustees-extended-to-the-national-heritage-memorial-fund-and-the-national-lottery-heritage-fund",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:30",
-      "ts": "2026-12-17T17:30:02+05:30"
-    },
-    {
-      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-17T17:30:00+05:30"
-    },
-    {
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-17T17:30:00+05:30"
-    },
-    {
-      "title": "Hannah Gray joins NDA Board as a Non-Executive Board Member",
-      "link": "https://www.gov.uk/government/news/hannah-gray-joins-nda-board-as-a-non-executive-board-member",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:27",
-      "ts": "2026-12-17T17:27:23+05:30"
-    },
-    {
-      "title": "PM speech at Hope for Britain launch: 17 December 2026",
-      "link": "https://www.gov.uk/government/speeches/pm-speech-at-hope-for-britain-launch-17-december-2026",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:42",
-      "ts": "2026-12-17T16:42:53+05:30"
-    },
-    {
-      "title": "Current inspections",
-      "link": "https://www.gov.uk/government/news/current-inspections",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "15:58",
-      "ts": "2026-12-17T15:58:08+05:30"
-    }
-  ],
+  "date": "2026-12-18",
+  "updated": "01:07",
+  "items": [],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     },
     {
       "name": "UN News: Top stories",
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 2,
+      "today": 0,
       "note": ""
     },
     {
@@ -263,7 +64,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 20,
+      "today": 0,
       "note": ""
     },
     {
@@ -276,88 +77,25 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350704": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350659": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350616": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350594": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350623": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350535": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350599": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350552": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350545": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350575": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350518": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350534": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350570": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350536": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350548": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350468": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350590": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350540": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350844": {
-      "title": "रक्षा मंत्री ने रक्षा मंत्रालय के अंतर्गत वित्तीय शक्तियों के प्रत्यायोजन के संशोधित प्रावधान जारी किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350844",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:13",
-      "ts": "2026-12-17T12:13:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350841": {
-      "title": "भारत की संप्रभु भाषा एआई प्रणाली का कोरिया-भारत एआई संवाद 2026 में प्रदर्शन किया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350841",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:02",
-      "ts": "2026-12-17T12:02:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350813": {
-      "title": "क्रांतिकारी ‘स्मार्ट ग्लास’ भवनों को ठंडा रखने के साथ ऊर्जा की बचत करता है और स्वयं की सफाई भी करता है",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350813",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:18",
-      "ts": "2026-12-17T11:18:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350785": {
-      "title": "प्रधानमंत्री ने उदारता, पराक्रम, करुणा और क्षमा के गुणों को दर्शाने वाला संस्कृत सुभाषितम् साझा किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350785",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:55",
-      "ts": "2026-12-17T09:55:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750": {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी की ब्रुसेल्स (यूरोपीय संघ) दौरे के परिणामों की सूची",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350750",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "08:00",
-      "ts": "2026-12-17T08:00:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350767": {
-      "title": "भारत-यूरोपीय संघ नेताओं की बैठक के बाद संयुक्त प्रेस विज्ञप्ति",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350767",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "07:51",
-      "ts": "2026-12-17T07:51:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350730": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350743": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350742": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350744": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350741": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350768": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350737": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350735": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350740": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351144": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351175": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351157": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351153": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351171": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351123": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351174": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351146": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351095": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351140": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351125": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351104": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351145": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351127": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351128": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351044": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351101": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351107": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351073": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351173": null
   }
 }
