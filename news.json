@@ -1,15 +1,25 @@
 {
   "date": "2026-12-17",
-  "updated": "01:37",
-  "items": [],
+  "updated": "07:00",
+  "items": [
+    {
+      "title": "Prime Minister unveils ten-year plan to reset Britain and take back control for people and places",
+      "link": "https://www.gov.uk/government/news/prime-minister-unveils-ten-year-plan-to-reset-britain-and-take-back-control-for-people-and-places",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-17T04:00:01+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     },
     {
       "name": "UN News: Top stories",
@@ -64,7 +74,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -76,5 +86,26 @@
       "note": ""
     }
   ],
-  "checked": {}
+  "checked": {
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350704": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350659": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350616": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350630": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350639": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350594": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350623": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350535": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350599": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350552": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350545": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350575": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350518": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350534": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350570": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350536": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350548": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350468": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350590": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350540": null
+  }
 }
