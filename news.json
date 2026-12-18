@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "04:48",
+  "updated": "08:04",
   "items": [
     {
       "title": "Jade's Law introduced to protect children from killer parents' control",
@@ -43,10 +43,10 @@
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     },
     {
       "name": "UN News: Top stories",
