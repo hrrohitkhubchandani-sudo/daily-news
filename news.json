@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "01:47",
+  "updated": "05:18",
   "items": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -8,18 +8,27 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "00:29",
-      "ts": "2026-12-19T00:29:02+05:30"
+      "time": "04:56",
+      "ts": "2026-12-19T04:56:51+05:30"
+    },
+    {
+      "title": "New crackdown on antisocial behaviour: 18 December 2026",
+      "link": "https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-19T04:00:00+05:30"
     }
   ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": true,
-      "entries": 20,
+      "ok": false,
+      "entries": 0,
       "today": 0,
-      "note": ""
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "UN News: Top stories",
@@ -74,7 +83,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
