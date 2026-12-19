@@ -1,7 +1,106 @@
 {
   "date": "2026-12-19",
-  "updated": "15:20",
+  "updated": "20:49",
   "items": [
+    {
+      "title": "UK secures £1.2 billion in fishing quota deals for 2027",
+      "link": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "18:13",
+      "ts": "2026-12-19T18:13:59+05:30"
+    },
+    {
+      "title": "Huge boost for rural England with first Rural Strategy in 22 years",
+      "link": "https://www.gov.uk/government/news/huge-boost-for-rural-england-with-first-rural-strategy-in-22-years",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "18:01",
+      "ts": "2026-12-19T18:01:13+05:30"
+    },
+    {
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:04",
+      "ts": "2026-12-19T17:04:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:54",
+      "ts": "2026-12-19T16:54:00+05:30"
+    },
+    {
+      "title": "गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:52",
+      "ts": "2026-12-19T16:52:00+05:30"
+    },
+    {
+      "title": "भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:37",
+      "ts": "2026-12-19T14:37:00+05:30"
+    },
+    {
+      "title": "आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:45",
+      "ts": "2026-12-19T13:45:00+05:30"
+    },
+    {
+      "title": "भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:43",
+      "ts": "2026-12-19T13:43:00+05:30"
+    },
+    {
+      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:41",
+      "ts": "2026-12-19T13:41:00+05:30"
+    },
+    {
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:40",
+      "ts": "2026-12-19T13:40:00+05:30"
+    },
+    {
+      "title": "भारतीय नौसेना ने मॉरीशस के तट पर मादक पदार्थों के खिलाफ चलाए गए अभियान में मॉरीशस नेशनल कोस्ट गार्ड की मदद की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:31",
+      "ts": "2026-12-19T12:31:00+05:30"
+    },
     {
       "title": "वाणिज्य और उद्योग राज्य मंत्री श्री जितिन प्रसाद ने मोरक्को के विदेश व्यापार मंत्री (प्रतिनिधि) के साथ द्विपक्षीय बैठक की",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351843",
@@ -21,6 +120,15 @@
       "ts": "2026-12-19T11:28:00+05:30"
     },
     {
+      "title": "भारत में डिजाइन, भारत के स्वामित्व में, विश्व के लिए निर्माण: केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकॉन 2.0 के अंर्तगत 'डिज़ाइन पिलर' का शुभारंभ किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:22",
+      "ts": "2026-12-19T09:22:00+05:30"
+    },
+    {
       "title": "प्रधानमंत्री ने गोवा मुक्ति दिवस पर शुभकामनाएं दीं",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799",
       "source": "PIB, Government of India (Hindi)",
@@ -28,15 +136,6 @@
       "category": "Government",
       "time": "08:56",
       "ts": "2026-12-19T08:56:00+05:30"
-    },
-    {
-      "title": "M 7.1 - East of Hokkaido, Japan",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "08:19",
-      "ts": "2026-12-19T08:19:55+05:30"
     },
     {
       "title": "New crackdown on antisocial behaviour: 18 December 2026",
@@ -63,7 +162,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 4,
+      "today": 14,
       "note": ""
     },
     {
@@ -109,17 +208,17 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": true,
-      "entries": 1,
-      "today": 1,
-      "note": ""
+      "ok": false,
+      "entries": 0,
+      "today": 0,
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 3,
       "note": ""
     },
     {
@@ -193,6 +292,96 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351770": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351768": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351765": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351766": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925": {
+      "title": "उपराष्ट्रपति श्री सी. पी. राधाकृष्णन ने उपराष्ट्रपति भवन में क्रिसमस भोज का आयोजन किया; क्रिसमस की शुभकामनाएं दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:04",
+      "ts": "2026-12-19T17:04:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915": {
+      "title": "प्रधानमंत्री ने डोमिनिका के प्रधानमंत्री के रूप में पुनः निर्वाचित होने पर रूजवेल्ट स्केरिट को बधाई दी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:54",
+      "ts": "2026-12-19T16:54:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938": {
+      "title": "गति शक्ति विश्वविद्यालय विनिर्माण क्षेत्र, टनल इंजीनियरिंग, रक्षा लॉजिस्टिक्स और समाधान की सोच को आगे बढ़ाएगा: श्री अश्विनी वैष्णव",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "16:52",
+      "ts": "2026-12-19T16:52:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926": {
+      "title": "भारतीय नौसेना ने एएसडब्ल्यू शैलो वॉटर क्राफ्ट आईएनएस अमिनी और डाइविंग सपोर्ट क्राफ्ट डीएससी ए22 को नौसेना में शामिल किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "14:37",
+      "ts": "2026-12-19T14:37:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918": {
+      "title": "आर्टिफिशियल इंटैलिजेंस, डीप टेक और क्वांटम टेक्नोलॉजी अगली औद्योगिक क्रांति को आकार देंगी: केंद्रीय मंत्री डॉ. जितेंद्र सिंह",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:45",
+      "ts": "2026-12-19T13:45:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943": {
+      "title": "भारत, किफायती स्वास्थ्य सेवाओं, औषधीय नवाचार और निवारक चिकित्सा के क्षेत्र में वैश्विक गंतव्य के रूप में उभर रहा है: डॉ. जितेंद्र सिंह",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:43",
+      "ts": "2026-12-19T13:43:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890": {
+      "title": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:41",
+      "ts": "2026-12-19T13:41:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921": {
+      "title": "केंद्रीय स्वास्थ्य मंत्री श्री जे. पी. नड्डा ने एम्स, नई दिल्ली के 52वें दीक्षांत समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "13:40",
+      "ts": "2026-12-19T13:40:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857": {
+      "title": "भारतीय नौसेना ने मॉरीशस के तट पर मादक पदार्थों के खिलाफ चलाए गए अभियान में मॉरीशस नेशनल कोस्ट गार्ड की मदद की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:31",
+      "ts": "2026-12-19T12:31:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847": {
+      "title": "भारत में डिजाइन, भारत के स्वामित्व में, विश्व के लिए निर्माण: केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकॉन 2.0 के अंर्तगत 'डिज़ाइन पिलर' का शुभारंभ किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:22",
+      "ts": "2026-12-19T09:22:00+05:30"
+    }
   }
 }
