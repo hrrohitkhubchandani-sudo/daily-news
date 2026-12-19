@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "05:18",
+  "updated": "09:09",
   "items": [
     {
       "title": "M 7.1 - East of Hokkaido, Japan",
@@ -8,8 +8,8 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "04:56",
-      "ts": "2026-12-19T04:56:51+05:30"
+      "time": "08:19",
+      "ts": "2026-12-19T08:19:55+05:30"
     },
     {
       "title": "New crackdown on antisocial behaviour: 18 December 2026",
@@ -25,10 +25,10 @@
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     },
     {
       "name": "UN News: Top stories",
