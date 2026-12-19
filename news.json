@@ -1,7 +1,17 @@
 {
   "date": "2026-12-20",
-  "updated": "00:42",
-  "items": [],
+  "updated": "03:55",
+  "items": [
+    {
+      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "03:43",
+      "ts": "2026-12-20T03:43:33+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -54,10 +64,10 @@
     {
       "name": "USGS: Significant earthquakes",
       "country": "World",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 1,
+      "today": 1,
+      "note": ""
     },
     {
       "name": "GOV.UK: News and communications",
