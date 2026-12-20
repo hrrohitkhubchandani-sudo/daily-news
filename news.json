@@ -1,159 +1,15 @@
 {
-  "date": "2026-12-20",
-  "updated": "23:10",
+  "date": "2026-12-21",
+  "updated": "02:30",
   "items": [
     {
-      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "21:19",
-      "ts": "2026-12-20T21:19:31+05:30"
-    },
-    {
-      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
+      "title": "UK invests in sovereign AI infrastructure to accelerate military innovation with Ukraine",
+      "link": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
       "category": "Government",
-      "time": "21:17",
-      "ts": "2026-12-20T21:17:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:48",
-      "ts": "2026-12-20T20:48:00+05:30"
-    },
-    {
-      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:06",
-      "ts": "2026-12-20T19:06:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-20T18:15:00+05:30"
-    },
-    {
-      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:58",
-      "ts": "2026-12-20T17:58:00+05:30"
-    },
-    {
-      "title": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:33",
-      "ts": "2026-12-20T17:33:00+05:30"
-    },
-    {
-      "title": "The courage to speak out and defend human rights",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-20T17:30:00+05:30"
-    },
-    {
-      "title": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:04",
-      "ts": "2026-12-20T17:04:00+05:30"
-    },
-    {
-      "title": "आज, 20 दिसंबर 2026 को संसद में सभी राजनीतिक दलों के नेताओं के साथ बैठक हुई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:07",
-      "ts": "2026-12-20T16:07:00+05:30"
-    },
-    {
-      "title": "भारत 'विश्व की फार्मेसी' से 'ग्लोबल फार्मा पावरहाउस' बनने की ओर अग्रसर; फार्मास्युटिकल उद्योग को अगली पीढ़ी के स्वास्थ्य नवाचारों में भागीदार बनना होगा: डॉ. जितेंद्र सिंह",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:37",
-      "ts": "2026-12-20T15:37:00+05:30"
-    },
-    {
-      "title": "राष्ट्रीय जैव विविधता प्राधिकरण ने जैव विविधता संरक्षण और सामुदायिक कल्याण के लिए पहुँच और लाभ साझाकरण व्यवस्था के तहत 13.97 करोड़ रुपये वितरित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:41",
-      "ts": "2026-12-20T12:41:00+05:30"
-    },
-    {
-      "title": "एक हज़ार यूएलबी तक कवरेज का विस्तार करने और संगोष्ठी से प्राप्त सीख के आधार पर शहरी भूमि प्रशासन को मजबूत बनाने पर ध्यान केंद्रित करते हुए नक्शा पर राष्ट्रीय संगोष्ठी संपन्न",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:34",
-      "ts": "2026-12-20T11:34:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:13",
-      "ts": "2026-12-20T10:13:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:09",
-      "ts": "2026-12-20T10:09:00+05:30"
-    },
-    {
-      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:29",
-      "ts": "2026-12-20T09:29:00+05:30"
-    },
-    {
-      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:27",
-      "ts": "2026-12-20T09:27:00+05:30"
+      "time": "00:27",
+      "ts": "2026-12-21T00:27:55+05:30"
     }
   ],
   "health": [
@@ -162,7 +18,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 15,
+      "today": 0,
       "note": ""
     },
     {
@@ -170,7 +26,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -210,7 +66,7 @@
       "country": "World",
       "ok": true,
       "entries": 1,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -218,7 +74,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -231,163 +87,25 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351975": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351979": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351976": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351925": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351915": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351938": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351926": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351918": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351943": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351921": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351857": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351843": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351833": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036": {
-      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:13",
-      "ts": "2026-12-20T10:13:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035": {
-      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:09",
-      "ts": "2026-12-20T10:09:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038": {
-      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:29",
-      "ts": "2026-12-20T09:29:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024": {
-      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:27",
-      "ts": "2026-12-20T09:27:00+05:30"
-    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122": {
-      "title": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:04",
-      "ts": "2026-12-20T17:04:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108": {
-      "title": "आज, 20 दिसंबर 2026 को संसद में सभी राजनीतिक दलों के नेताओं के साथ बैठक हुई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:07",
-      "ts": "2026-12-20T16:07:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109": {
-      "title": "भारत 'विश्व की फार्मेसी' से 'ग्लोबल फार्मा पावरहाउस' बनने की ओर अग्रसर; फार्मास्युटिकल उद्योग को अगली पीढ़ी के स्वास्थ्य नवाचारों में भागीदार बनना होगा: डॉ. जितेंद्र सिंह",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:37",
-      "ts": "2026-12-20T15:37:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085": {
-      "title": "राष्ट्रीय जैव विविधता प्राधिकरण ने जैव विविधता संरक्षण और सामुदायिक कल्याण के लिए पहुँच और लाभ साझाकरण व्यवस्था के तहत 13.97 करोड़ रुपये वितरित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:41",
-      "ts": "2026-12-20T12:41:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083": {
-      "title": "एक हज़ार यूएलबी तक कवरेज का विस्तार करने और संगोष्ठी से प्राप्त सीख के आधार पर शहरी भूमि प्रशासन को मजबूत बनाने पर ध्यान केंद्रित करते हुए नक्शा पर राष्ट्रीय संगोष्ठी संपन्न",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:34",
-      "ts": "2026-12-20T11:34:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160": {
-      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "21:17",
-      "ts": "2026-12-20T21:17:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179": {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:48",
-      "ts": "2026-12-20T20:48:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147": {
-      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:06",
-      "ts": "2026-12-20T19:06:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141": {
-      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-20T18:15:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": {
-      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:58",
-      "ts": "2026-12-20T17:58:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159": {
-      "title": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:33",
-      "ts": "2026-12-20T17:33:00+05:30"
-    }
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978": null
   }
 }
