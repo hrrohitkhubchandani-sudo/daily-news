@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "06:46",
+  "updated": "12:19",
   "items": [
     {
       "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
@@ -8,8 +8,44 @@
       "source": "USGS: Significant earthquakes",
       "country": "World",
       "category": "Disasters",
-      "time": "05:12",
-      "ts": "2026-12-20T05:12:16+05:30"
+      "time": "10:25",
+      "ts": "2026-12-20T10:25:18+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:13",
+      "ts": "2026-12-20T10:13:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:09",
+      "ts": "2026-12-20T10:09:00+05:30"
+    },
+    {
+      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:29",
+      "ts": "2026-12-20T09:29:00+05:30"
+    },
+    {
+      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:27",
+      "ts": "2026-12-20T09:27:00+05:30"
     }
   ],
   "health": [
@@ -18,7 +54,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 4,
       "note": ""
     },
     {
@@ -106,6 +142,45 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351833": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351847": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351799": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351801": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036": {
+      "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:13",
+      "ts": "2026-12-20T10:13:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035": {
+      "title": "प्रधानमंत्री ने गीता जयंती पर नागरिकों को शुभकामनाएँ दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:09",
+      "ts": "2026-12-20T10:09:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038": {
+      "title": "भारतीय वायु सेना तांबरम एयर फोर्स स्टेशन में स्वदेशी एचटीटी-40 (अंकुर) बुनियादी प्रशिक्षक विमान को अपने बेड़े में शामिल करेगी",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:29",
+      "ts": "2026-12-20T09:29:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024": {
+      "title": "रक्षा मंत्री नई दिल्ली में मिस्र के रक्षा मंत्री के साथ द्विपक्षीय वार्ता करेंगे",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:27",
+      "ts": "2026-12-20T09:27:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023": null
   }
 }
