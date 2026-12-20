@@ -1,7 +1,79 @@
 {
   "date": "2026-12-20",
-  "updated": "18:30",
+  "updated": "23:10",
   "items": [
+    {
+      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+      "source": "USGS: Significant earthquakes",
+      "country": "World",
+      "category": "Disasters",
+      "time": "21:19",
+      "ts": "2026-12-20T21:19:31+05:30"
+    },
+    {
+      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "21:17",
+      "ts": "2026-12-20T21:17:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:48",
+      "ts": "2026-12-20T20:48:00+05:30"
+    },
+    {
+      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:06",
+      "ts": "2026-12-20T19:06:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:15",
+      "ts": "2026-12-20T18:15:00+05:30"
+    },
+    {
+      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:58",
+      "ts": "2026-12-20T17:58:00+05:30"
+    },
+    {
+      "title": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:33",
+      "ts": "2026-12-20T17:33:00+05:30"
+    },
+    {
+      "title": "The courage to speak out and defend human rights",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "source": "UN News: Top stories",
+      "country": "World",
+      "category": "World",
+      "time": "17:30",
+      "ts": "2026-12-20T17:30:00+05:30"
+    },
     {
       "title": "10वां ‘सिद्ध दिवस’ कल चेन्नई में ‘सिद्ध फॉर वन हेल्थ’ थीम के साथ मनाया जाएगा",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122",
@@ -48,15 +120,6 @@
       "ts": "2026-12-20T11:34:00+05:30"
     },
     {
-      "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
-      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-      "source": "USGS: Significant earthquakes",
-      "country": "World",
-      "category": "Disasters",
-      "time": "10:25",
-      "ts": "2026-12-20T10:25:18+05:30"
-    },
-    {
       "title": "प्रधानमंत्री ने राजस्थान के नागौर में घटी दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036",
       "source": "PIB, Government of India (Hindi)",
@@ -99,7 +162,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 9,
+      "today": 15,
       "note": ""
     },
     {
@@ -107,7 +170,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
@@ -271,6 +334,60 @@
       "category": "Government",
       "time": "11:34",
       "ts": "2026-12-20T11:34:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160": {
+      "title": "शिक्षा प्रत्येक बच्चे तक पहुंचनी चाहिए; भौगोलिक परिस्थितियां अथवा आर्थिक सीमाएं शिक्षा प्राप्ति में बाधक नहीं बननी चाहिए: लोक सभा अध्यक्ष",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "21:17",
+      "ts": "2026-12-20T21:17:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179": {
+      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के सूरत में हुई एक दुर्घटना में लोगों की जान जाने पर शोक व्यक्त किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "20:48",
+      "ts": "2026-12-20T20:48:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147": {
+      "title": "वन्यजीव संरक्षण जागरूकता और प्रकृति शिक्षा को बढ़ावा देने के लिए राष्ट्रीय प्राणी उद्यान ने 26वीं ‘संडे बर्ड वॉक’ का आयोजन किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "19:06",
+      "ts": "2026-12-20T19:06:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141": {
+      "title": "प्रधानमंत्री ने सशस्त्र सीमा बल के स्थापना दिवस पर जवानों को शुभकामनाएँ दीं",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "18:15",
+      "ts": "2026-12-20T18:15:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": {
+      "title": "भारतीय वन सेवा संघ की केंद्रीय इकाई की वार्षिक आम सभा की बैठक नई दिल्ली में आयोजित",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:58",
+      "ts": "2026-12-20T17:58:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159": {
+      "title": "केंद्रीय स्वास्थ्य सचिव पुण्य सलिला श्रीवास्तव ने एनडीडीटीसी, एम्स नई दिल्ली का दौरा किया, देशभर में नशा मुक्ति उपचार सेवाओं को मजबूत करने की पहलों की समीक्षा की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "17:33",
+      "ts": "2026-12-20T17:33:00+05:30"
     }
   }
 }
