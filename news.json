@@ -1,384 +1,33 @@
 {
-  "date": "2026-12-21",
-  "updated": "22:02",
+  "date": "2026-12-22",
+  "updated": "04:55",
   "items": [
     {
-      "title": "How to submit applications and complaints to the CAC",
-      "link": "https://www.gov.uk/government/news/applications-and-complaints",
+      "title": "Rayner brings aspiring first-time buyers one step closer to their dream home",
+      "link": "https://www.gov.uk/government/news/rayner-brings-aspiring-first-time-buyers-one-step-closer-to-their-dream-home",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "21:39",
-      "ts": "2026-12-21T21:39:20+05:30"
+      "time": "04:00",
+      "ts": "2026-12-22T04:00:07+05:30"
     },
     {
-      "title": "Tens of thousands of Yemeni civilians to receive vital support from UK as Houthi violence intensifies",
-      "link": "https://www.gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "source": "US Federal Reserve: Press releases",
+      "country": "United States",
+      "category": "Economy",
+      "time": "02:30",
+      "ts": "2026-12-22T02:30:00+05:30"
+    },
+    {
+      "title": "PM call with the leader of Spain’s Peoples Party and future Prime Minister of Spain, Alberto Núñez Feijóo: 21 December 2026",
+      "link": "https://www.gov.uk/government/news/pm-call-with-the-leader-of-spains-peoples-party-and-future-prime-minister-of-spain-alberto-nunez-feijoo-21-december-2026",
       "source": "GOV.UK: News and communications",
       "country": "United Kingdom",
       "category": "Government",
-      "time": "21:12",
-      "ts": "2026-12-21T21:12:02+05:30"
-    },
-    {
-      "title": "Certification Officer: Announcements",
-      "link": "https://www.gov.uk/government/news/certification-officer-announcements--2",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:59",
-      "ts": "2026-12-21T20:59:09+05:30"
-    },
-    {
-      "title": "Thurso Hosts Graduation of New Recruits to CNC",
-      "link": "https://www.gov.uk/government/news/thurso-hosts-graduation-of-new-recruits-to-cnc",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:46",
-      "ts": "2026-12-21T20:46:28+05:30"
-    },
-    {
-      "title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
-      "link": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:40",
-      "ts": "2026-12-21T20:40:26+05:30"
-    },
-    {
-      "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:30",
-      "ts": "2026-12-21T20:30:00+05:30"
-    },
-    {
-      "title": "Six new Trustees appointed to The British Museum Board",
-      "link": "https://www.gov.uk/government/news/six-new-trustees-appointed-to-the-british-museum-board",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:30",
-      "ts": "2026-12-21T20:30:00+05:30"
-    },
-    {
-      "title": "56 American leaders awarded Marshall Scholarships to study in UK",
-      "link": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:27",
-      "ts": "2026-12-21T20:27:10+05:30"
-    },
-    {
-      "title": "भारत की राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव-2027 के तृतीय संस्करण का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:18",
-      "ts": "2026-12-21T20:18:00+05:30"
-    },
-    {
-      "title": "Sizewell sites win international award for environmental excellence",
-      "link": "https://www.gov.uk/government/news/sizewell-sites-win-international-award-for-environmental-excellence",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "20:02",
-      "ts": "2026-12-21T20:02:55+05:30"
-    },
-    {
-      "title": "वित्तीय अनिश्चितता से एक सुरक्षित भविष्य तक",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352696",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:46",
-      "ts": "2026-12-21T19:46:00+05:30"
-    },
-    {
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज वीडियो कॉन्फ्रेंसिंग के माध्यम से श्री स्वामीनारायण गुरुकुल, मेमनगर के स्वर्ण जयंती महोत्सव को संबोधित किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:42",
-      "ts": "2026-12-21T19:42:00+05:30"
-    },
-    {
-      "title": "वित्तीय निर्भरता से पेशेवर सफलता तक",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352691",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:34",
-      "ts": "2026-12-21T19:34:00+05:30"
-    },
-    {
-      "title": "Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs",
-      "link": "https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:30",
-      "ts": "2026-12-21T19:30:00+05:30"
-    },
-    {
-      "title": "Bronze masterpiece with deep ties to British history at risk of leaving the UK",
-      "link": "https://www.gov.uk/government/news/bronze-masterpiece-with-deep-ties-to-british-history-at-risk-of-leaving-the-uk",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "19:30",
-      "ts": "2026-12-21T19:30:00+05:30"
-    },
-    {
-      "title": "भारत की राष्ट्रपति हैदराबाद स्थित अंग्रेजी एवं विदेशी भाषा विश्वविद्यालय के द्वितीय दीक्षांत समारोह में शामिल हुईं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:26",
-      "ts": "2026-12-21T19:26:00+05:30"
-    },
-    {
-      "title": "दिल्ली के यूसीएमएस–जीटीबी अस्पताल में समर्पित ट्रॉमा सेंटर सहित 250 बिस्तरों वाले सुपर स्पेशियलिटी ब्लॉक के लिए केंद्र ने 244.87 करोड़ रुपये की परियोजना को मंजूरी दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352690",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:52",
-      "ts": "2026-12-21T18:52:00+05:30"
-    },
-    {
-      "title": "सीईओ गोलमेज बैठक में भारत के घरेलू चिकित्सा उपकरण विनिर्माण इकोसिस्टम को सुदृढ़ बनाने के लिए पीएलआई-एमडी 2.0 के तहत अवसरों पर चर्चा की गई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:40",
-      "ts": "2026-12-21T18:40:00+05:30"
-    },
-    {
-      "title": "डॉ. जितेंद्र सिंह ने कार्मिक मंत्रालय की उपलब्धियों पर आयोजित वर्षांत संवाददताता सम्‍मेलन में कहा:वर्ष 2026 में मोदी सरकार की 'रिफॉर्म एक्सप्रेस' ने कई नई उपलब्धियां हासिल कीं। प्रौद्योगिकी, नागरिक-केंद्रित सुधारों और सामाजिक सशक्तीकरण के माध्यम से शासन व्यवस्था में बदलाव आया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352751",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:40",
-      "ts": "2026-12-21T18:40:00+05:30"
-    },
-    {
-      "title": "पर्यटन मंत्रालय के सचिव श्री भुवनेश कुमार ने ‘पर्यटन के लिए कृत्रिम बुद्धिमत्ता(एआई): भारत की अंतर्देशीय पर्यटन अर्थव्यवस्था को सहयोग' विषय पर रिपोर्ट जारी की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352676",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:25",
-      "ts": "2026-12-21T18:25:00+05:30"
-    },
-    {
-      "title": "गरिमापूर्ण वृद्धावस्था और सामाजिक समावेशन का उत्सव",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352688",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-21T18:15:00+05:30"
-    },
-    {
-      "title": "वर्षांत समीक्षा 2026 - सहकारिता मंत्रालय: “सहकार से समृद्धि”",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:14",
-      "ts": "2026-12-21T18:14:00+05:30"
-    },
-    {
-      "title": "केंद्रीय योग एवं प्राकृतिक चिकित्सा अनुसंधान परिषद में विश्व मेडिटेशन दिवस 2026 मनाया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:13",
-      "ts": "2026-12-21T18:13:00+05:30"
-    },
-    {
-      "title": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण ने 'स्टैच्यू ऑफ यूनिटी' को 'स्टैच्यू ऑफ वननेस' से जोड़ने वाले नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:03",
-      "ts": "2026-12-21T18:03:00+05:30"
-    },
-    {
-      "title": "ग्वालियर में 24 दिसंबर को होने वाले भूमि पूजन समारोह से पहले, श्री ज्योतिरादित्य एम. सिंधिया ने संचार भवन में टेलीकॉम मैन्युफैक्चरिंग ज़ोन के संबंध में एक संवाददाता सम्मेलन को संबोधित किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:55",
-      "ts": "2026-12-21T17:55:00+05:30"
-    },
-    {
-      "title": "मैसूरु नगर निगम ने धार्मिक चित्रों के सम्मानजनक निपटान की पहल का नेतृत्व किया, आस्था के साथ पर्यावरणीय जिम्मेदारी का समन्वय",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:51",
-      "ts": "2026-12-21T17:51:00+05:30"
-    },
-    {
-      "title": "नमामि गंगे कार्यक्रम की प्रगति तथा प्रदूषित नदी खंडों का उपचार",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:49",
-      "ts": "2026-12-21T17:49:00+05:30"
-    },
-    {
-      "title": "केन-बेतवा नदी जोड़ो परियोजना की प्रगति",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:44",
-      "ts": "2026-12-21T17:44:00+05:30"
-    },
-    {
-      "title": "Covid loan fraudster caught out by gold scam in Ghana",
-      "link": "https://www.gov.uk/government/news/covid-loan-fraudster-caught-out-by-gold-scam-in-ghana",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:38",
-      "ts": "2026-12-21T17:38:47+05:30"
-    },
-    {
-      "title": "\"गृह मामलों से संबंधित विभागीय संसदीय स्थायी समिति की 262वीं और 263वीं रिपोर्ट पर प्रेस विज्ञप्ति\"",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:36",
-      "ts": "2026-12-21T17:36:00+05:30"
-    },
-    {
-      "title": "Reception quality webinar series",
-      "link": "https://www.gov.uk/government/case-studies/reception-quality-webinar-series",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:33",
-      "ts": "2026-12-21T17:33:49+05:30"
-    },
-    {
-      "title": "Member reappointed to the Building Digital UK Board",
-      "link": "https://www.gov.uk/government/news/member-reappointed-to-the-building-digital-uk-board",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:30",
-      "ts": "2026-12-21T17:30:02+05:30"
-    },
-    {
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-21T17:30:00+05:30"
-    },
-    {
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-21T17:30:00+05:30"
-    },
-    {
-      "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:28",
-      "ts": "2026-12-21T17:28:00+05:30"
-    },
-    {
-      "title": "New industry and lower bills for communities in Wales through ten-year Plan for Britain",
-      "link": "https://www.gov.uk/government/news/new-industry-and-lower-bills-for-communities-in-wales-through-ten-year-plan-for-britain",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:17",
-      "ts": "2026-12-21T17:17:49+05:30"
-    },
-    {
-      "title": "Environment Secretary hails British farmers and food producers at the “heart of Christmas”",
-      "link": "https://www.gov.uk/government/news/environment-secretary-hails-british-farmers-and-food-producers-at-the-heart-of-christmas",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "17:05",
-      "ts": "2026-12-21T17:05:07+05:30"
-    },
-    {
-      "title": "People across England can help shape how local waterways are protected",
-      "link": "https://www.gov.uk/government/news/people-across-england-can-help-shape-how-local-waterways-are-protected",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:56",
-      "ts": "2026-12-21T16:56:33+05:30"
-    },
-    {
-      "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-      "link": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:50",
-      "ts": "2026-12-21T16:50:48+05:30"
-    },
-    {
-      "title": "Driving home for Christmas? New parking rules take effect",
-      "link": "https://www.gov.uk/government/news/driving-home-for-christmas-new-parking-rules-take-effect",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:45",
-      "ts": "2026-12-21T16:45:40+05:30"
-    },
-    {
-      "title": "November 2026 Transaction Data",
-      "link": "https://www.gov.uk/government/news/november-2026-transaction-data",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:30",
-      "ts": "2026-12-21T16:30:02+05:30"
-    },
-    {
-      "title": "UK secures £1.1 billion in fishing quota deals for 2027",
-      "link": "https://www.gov.uk/government/news/uk-secures-12-billion-in-fishing-quota-deals-for-2027",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:23",
-      "ts": "2026-12-21T16:23:43+05:30"
+      "time": "00:33",
+      "ts": "2026-12-22T00:33:27+05:30"
     }
   ],
   "health": [
@@ -387,7 +36,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 20,
+      "today": 0,
       "note": ""
     },
     {
@@ -395,7 +44,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 2,
+      "today": 0,
       "note": ""
     },
     {
@@ -419,7 +68,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -443,7 +92,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 20,
+      "today": 2,
       "note": ""
     },
     {
@@ -451,231 +100,30 @@
       "country": "United States",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352160": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352179": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352147": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352141": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352139": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352159": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352122": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352109": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352085": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352083": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352036": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352035": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352038": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352024": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352022": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351987": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352040": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352023": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351978": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352217": {
-      "title": "संसद के शीतकालीन सत्र से पहले मीडिया को दिए गए प्रधानमंत्री के वक्तव्य का मूल पाठ",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352217",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:13",
-      "ts": "2026-12-21T11:13:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352230": {
-      "title": "प्रधानमंत्री ने संस्कृत सुभाषितम् के माध्यम से संसाधनों के विवेकपूर्ण उपयोग के महत्व को दर्शाया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352230",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "07:56",
-      "ts": "2026-12-21T07:56:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352210": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352209": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352211": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743": {
-      "title": "नशा मुक्त भारत के लक्ष्य की दिशा में सामाजिक न्याय एवं अधिकारिता मंत्रालय ने मादक पदार्थों की मांग में कमी लाने संबंधी राष्ट्रीय कार्य योजना के माध्यम से देशव्यापी प्रयासों को मजबूती दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:30",
-      "ts": "2026-12-21T20:30:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673": {
-      "title": "भारत की राष्ट्रपति ने राष्ट्रपति निलयम में उद्यान उत्सव-2027 के तृतीय संस्करण का उद्घाटन किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "20:18",
-      "ts": "2026-12-21T20:18:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352696": {
-      "title": "वित्तीय अनिश्चितता से एक सुरक्षित भविष्य तक",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352696",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:46",
-      "ts": "2026-12-21T19:46:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646": {
-      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज वीडियो कॉन्फ्रेंसिंग के माध्यम से श्री स्वामीनारायण गुरुकुल, मेमनगर के स्वर्ण जयंती महोत्सव को संबोधित किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:42",
-      "ts": "2026-12-21T19:42:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352691": {
-      "title": "वित्तीय निर्भरता से पेशेवर सफलता तक",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352691",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:34",
-      "ts": "2026-12-21T19:34:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644": {
-      "title": "भारत की राष्ट्रपति हैदराबाद स्थित अंग्रेजी एवं विदेशी भाषा विश्वविद्यालय के द्वितीय दीक्षांत समारोह में शामिल हुईं",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "19:26",
-      "ts": "2026-12-21T19:26:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352690": {
-      "title": "दिल्ली के यूसीएमएस–जीटीबी अस्पताल में समर्पित ट्रॉमा सेंटर सहित 250 बिस्तरों वाले सुपर स्पेशियलिटी ब्लॉक के लिए केंद्र ने 244.87 करोड़ रुपये की परियोजना को मंजूरी दी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352690",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:52",
-      "ts": "2026-12-21T18:52:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643": {
-      "title": "सीईओ गोलमेज बैठक में भारत के घरेलू चिकित्सा उपकरण विनिर्माण इकोसिस्टम को सुदृढ़ बनाने के लिए पीएलआई-एमडी 2.0 के तहत अवसरों पर चर्चा की गई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:40",
-      "ts": "2026-12-21T18:40:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352751": {
-      "title": "डॉ. जितेंद्र सिंह ने कार्मिक मंत्रालय की उपलब्धियों पर आयोजित वर्षांत संवाददताता सम्‍मेलन में कहा:वर्ष 2026 में मोदी सरकार की 'रिफॉर्म एक्सप्रेस' ने कई नई उपलब्धियां हासिल कीं। प्रौद्योगिकी, नागरिक-केंद्रित सुधारों और सामाजिक सशक्तीकरण के माध्यम से शासन व्यवस्था में बदलाव आया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352751",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:40",
-      "ts": "2026-12-21T18:40:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352676": {
-      "title": "पर्यटन मंत्रालय के सचिव श्री भुवनेश कुमार ने ‘पर्यटन के लिए कृत्रिम बुद्धिमत्ता(एआई): भारत की अंतर्देशीय पर्यटन अर्थव्यवस्था को सहयोग' विषय पर रिपोर्ट जारी की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352676",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:25",
-      "ts": "2026-12-21T18:25:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352688": {
-      "title": "गरिमापूर्ण वृद्धावस्था और सामाजिक समावेशन का उत्सव",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352688",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:15",
-      "ts": "2026-12-21T18:15:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563": {
-      "title": "वर्षांत समीक्षा 2026 - सहकारिता मंत्रालय: “सहकार से समृद्धि”",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:14",
-      "ts": "2026-12-21T18:14:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616": {
-      "title": "केंद्रीय योग एवं प्राकृतिक चिकित्सा अनुसंधान परिषद में विश्व मेडिटेशन दिवस 2026 मनाया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:13",
-      "ts": "2026-12-21T18:13:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631": {
-      "title": "भारतीय अंतर्देशीय जलमार्ग प्राधिकरण ने 'स्टैच्यू ऑफ यूनिटी' को 'स्टैच्यू ऑफ वननेस' से जोड़ने वाले नर्मदा नदी क्रूज सर्किट की प्रगति की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "18:03",
-      "ts": "2026-12-21T18:03:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698": {
-      "title": "ग्वालियर में 24 दिसंबर को होने वाले भूमि पूजन समारोह से पहले, श्री ज्योतिरादित्य एम. सिंधिया ने संचार भवन में टेलीकॉम मैन्युफैक्चरिंग ज़ोन के संबंध में एक संवाददाता सम्मेलन को संबोधित किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:55",
-      "ts": "2026-12-21T17:55:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595": {
-      "title": "मैसूरु नगर निगम ने धार्मिक चित्रों के सम्मानजनक निपटान की पहल का नेतृत्व किया, आस्था के साथ पर्यावरणीय जिम्मेदारी का समन्वय",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:51",
-      "ts": "2026-12-21T17:51:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520": {
-      "title": "नमामि गंगे कार्यक्रम की प्रगति तथा प्रदूषित नदी खंडों का उपचार",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:49",
-      "ts": "2026-12-21T17:49:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514": {
-      "title": "केन-बेतवा नदी जोड़ो परियोजना की प्रगति",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:44",
-      "ts": "2026-12-21T17:44:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502": {
-      "title": "\"गृह मामलों से संबंधित विभागीय संसदीय स्थायी समिति की 262वीं और 263वीं रिपोर्ट पर प्रेस विज्ञप्ति\"",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:36",
-      "ts": "2026-12-21T17:36:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600": {
-      "title": "चेन्नई में “स्वस्थ जीवन के लिए सिद्ध चिकित्सा” (Siddha for One Health) थीम के साथ 10वाँ सिद्ध दिवस मनाया गया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "17:28",
-      "ts": "2026-12-21T17:28:00+05:30"
-    }
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352743": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352673": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352696": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352646": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352691": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352644": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352690": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352643": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352751": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352676": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352688": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352563": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352616": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352631": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352698": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352595": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352520": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352514": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352502": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352600": null
   }
 }
