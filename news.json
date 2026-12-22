@@ -1,7 +1,26 @@
 {
   "date": "2026-12-23",
-  "updated": "00:11",
-  "items": [],
+  "updated": "05:08",
+  "items": [
+    {
+      "title": "Secretary of State welcomes decision by Executive Parties to accept £1.5 billion budget offer",
+      "link": "https://www.gov.uk/government/news/secretary-of-state-welcomes-decision-by-executive-parties-to-accept-15-billion-budget-offer",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "00:54",
+      "ts": "2026-12-23T00:54:00+05:30"
+    },
+    {
+      "title": "Certification Officer: Announcements",
+      "link": "https://www.gov.uk/government/news/certification-officer-announcements--2",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "00:08",
+      "ts": "2026-12-23T00:08:16+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -46,10 +65,10 @@
     {
       "name": "World Health Organization: News",
       "country": "World",
-      "ok": true,
-      "entries": 83,
+      "ok": false,
+      "entries": 0,
       "today": 0,
-      "note": ""
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "USGS: Significant earthquakes",
@@ -64,7 +83,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
