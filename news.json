@@ -1,7 +1,25 @@
 {
   "date": "2026-12-24",
-  "updated": "05:08",
+  "updated": "10:10",
   "items": [
+    {
+      "title": "PM Andy Burnham's Christmas Message 2026",
+      "link": "https://www.gov.uk/government/news/pm-andy-burnhams-christmas-message-2026",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-24T05:31:01+05:30"
+    },
+    {
+      "title": "Christmas comes early for British food producers as government announces new export push to win back Europe",
+      "link": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-24T05:31:01+05:30"
+    },
     {
       "title": "PM call with Prime Minister Eisenkot of Israel: 23 December 2026",
       "link": "https://www.gov.uk/government/news/pm-call-with-prime-minister-eisenkot-of-israel-23-december-2026",
@@ -56,10 +74,10 @@
     {
       "name": "World Health Organization: News",
       "country": "World",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 83,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     },
     {
       "name": "USGS: Significant earthquakes",
@@ -74,7 +92,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 3,
       "note": ""
     },
     {
@@ -106,6 +124,11 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354218": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354110": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354108": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354134": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354345": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354348": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354353": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354349": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354352": null
   }
 }
