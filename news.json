@@ -1,7 +1,26 @@
 {
   "date": "2026-12-26",
-  "updated": "04:37",
-  "items": [],
+  "updated": "08:43",
+  "items": [
+    {
+      "title": "Millions of people set to benefit from new National River Walks",
+      "link": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-26T05:31:04+05:30"
+    },
+    {
+      "title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+      "link": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-26T05:31:04+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -64,7 +83,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
