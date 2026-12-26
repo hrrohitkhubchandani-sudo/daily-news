@@ -1,7 +1,61 @@
 {
   "date": "2026-12-26",
-  "updated": "08:43",
+  "updated": "15:57",
   "items": [
+    {
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के गांधीनगर में चतुर्वेद युवा सम्मेलन एवं चतुर्वेद ग्रंथों के विमोचन समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "15:17",
+      "ts": "2026-12-26T15:17:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के पुरस्कार विजेताओं की सूची",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355470",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:27",
+      "ts": "2026-12-26T12:27:00+05:30"
+    },
+    {
+      "title": "वाल्वों और नलों के लिए डायनामिक हाइड्रोस्टैटिक दबाव परीक्षण सुविधा का एनटीएच, चेन्नई में उद्घाटन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355450",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:45",
+      "ts": "2026-12-26T11:45:00+05:30"
+    },
+    {
+      "title": "रसायन एवं पेट्रो-रसायन विभाग (डीसीपीसी) ने नागपुर में दो दिवसीय प्रशिक्षण कार्यक्रम के माध्यम से औद्योगिक सुरक्षा जागरूकता को मजबूत किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355451",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:43",
+      "ts": "2026-12-26T11:43:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:41",
+      "ts": "2026-12-26T09:41:00+05:30"
+    },
+    {
+      "title": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:12",
+      "ts": "2026-12-26T09:12:00+05:30"
+    },
     {
       "title": "Millions of people set to benefit from new National River Walks",
       "link": "https://www.gov.uk/government/news/millions-of-people-set-to-benefit-from-new-national-river-walks",
@@ -25,10 +79,10 @@
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": false,
-      "entries": 0,
-      "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "ok": true,
+      "entries": 20,
+      "today": 6,
+      "note": ""
     },
     {
       "name": "UN News: Top stories",
@@ -95,5 +149,74 @@
       "note": ""
     }
   ],
-  "checked": {}
+  "checked": {
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464": {
+      "title": "केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने आज गुजरात के गांधीनगर में चतुर्वेद युवा सम्मेलन एवं चतुर्वेद ग्रंथों के विमोचन समारोह को संबोधित किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355464",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "15:17",
+      "ts": "2026-12-26T15:17:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355470": {
+      "title": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 के पुरस्कार विजेताओं की सूची",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355470",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:27",
+      "ts": "2026-12-26T12:27:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355450": {
+      "title": "वाल्वों और नलों के लिए डायनामिक हाइड्रोस्टैटिक दबाव परीक्षण सुविधा का एनटीएच, चेन्नई में उद्घाटन",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355450",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:45",
+      "ts": "2026-12-26T11:45:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355451": {
+      "title": "रसायन एवं पेट्रो-रसायन विभाग (डीसीपीसी) ने नागपुर में दो दिवसीय प्रशिक्षण कार्यक्रम के माध्यम से औद्योगिक सुरक्षा जागरूकता को मजबूत किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355451",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:43",
+      "ts": "2026-12-26T11:43:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434": {
+      "title": "प्रधानमंत्री ने वीर बाल दिवस पर वीर साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:41",
+      "ts": "2026-12-26T09:41:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431": {
+      "title": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:12",
+      "ts": "2026-12-26T09:12:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355435": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355394": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355330": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355309": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355300": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355331": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355289": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355298": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355395": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355236": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355277": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355246": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355222": null
+  }
 }
