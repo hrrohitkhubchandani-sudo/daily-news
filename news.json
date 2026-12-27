@@ -1,14 +1,33 @@
 {
   "date": "2026-12-27",
-  "updated": "05:48",
-  "items": [],
+  "updated": "11:45",
+  "items": [
+    {
+      "title": "मन की बात की 141वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (27.12.2026)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:39",
+      "ts": "2026-12-27T11:39:00+05:30"
+    },
+    {
+      "title": "2026 में भारत का निर्यात",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:27",
+      "ts": "2026-12-27T09:27:00+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 2,
       "note": ""
     },
     {
@@ -96,6 +115,26 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355539": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355450": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355451": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355434": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617": {
+      "title": "मन की बात की 141वीं कड़ी में प्रधानमंत्री के सम्बोधन का मूल पाठ (27.12.2026)",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:39",
+      "ts": "2026-12-27T11:39:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605": {
+      "title": "2026 में भारत का निर्यात",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "09:27",
+      "ts": "2026-12-27T09:27:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355609": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355608": null
   }
 }
