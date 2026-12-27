@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "02:07",
+  "updated": "05:48",
   "items": [],
   "health": [
     {
@@ -70,10 +70,10 @@
     {
       "name": "US Federal Reserve: Press releases",
       "country": "United States",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     }
   ],
   "checked": {
