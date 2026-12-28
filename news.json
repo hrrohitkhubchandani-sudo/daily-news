@@ -1,86 +1,22 @@
 {
-  "date": "2026-12-28",
-  "updated": "16:16",
-  "items": [
-    {
-      "title": "12 reasons to be optimistic about global health in 2026",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-      "source": "UN News: Top stories",
-      "country": "World",
-      "category": "World",
-      "time": "17:30",
-      "ts": "2026-12-28T17:30:00+05:30"
-    },
-    {
-      "title": "राष्ट्रीय बाल पुरस्कार विजेताओं के साथ प्रधानमंत्री की बातचीत का मूल पाठ",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355859",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:53",
-      "ts": "2026-12-28T13:53:00+05:30"
-    },
-    {
-      "title": "श्रम बल में बढ़ती भागीदारी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355844",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:14",
-      "ts": "2026-12-28T12:14:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने राष्ट्रीय बाल पुरस्कार विजेताओं के साथ संवाद किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355838",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:01",
-      "ts": "2026-12-28T12:01:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने आंध्र प्रदेश के कुर्नूल जिले में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355802",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:32",
-      "ts": "2026-12-28T10:32:00+05:30"
-    },
-    {
-      "title": "प्रधानमंत्री ने एक संस्कृत सुभाषितम् साझा किया, जिसमें बताया गया है कि शासन और नीति-निर्माण में व्यक्तिगत हितों के बजाय सदैव जनकल्याण को प्राथमिकता दी जानी चाहिए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355803",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:33",
-      "ts": "2026-12-28T09:33:00+05:30"
-    },
-    {
-      "title": "A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences",
-      "link": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2026-12-28T05:31:02+05:30"
-    }
-  ],
+  "date": "2026-12-29",
+  "updated": "02:49",
+  "items": [],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
-      "ok": true,
-      "entries": 20,
-      "today": 5,
-      "note": ""
+      "ok": false,
+      "entries": 0,
+      "today": 0,
+      "note": "no entries returned (address may be wrong or blocked)"
     },
     {
       "name": "UN News: Top stories",
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -88,7 +24,7 @@
       "country": "World",
       "ok": true,
       "entries": 30,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
@@ -128,84 +64,17 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 1,
+      "today": 0,
       "note": ""
     },
     {
       "name": "US Federal Reserve: Press releases",
       "country": "United States",
-      "ok": false,
-      "entries": 0,
+      "ok": true,
+      "entries": 20,
       "today": 0,
-      "note": "no entries returned (address may be wrong or blocked)"
+      "note": ""
     }
   ],
-  "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355739": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355749": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355730": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355731": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355738": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355704": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355667": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355670": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355664": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355655": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355665": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355668": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355681": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355617": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355635": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355666": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355605": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355583": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355598": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355575": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355859": {
-      "title": "राष्ट्रीय बाल पुरस्कार विजेताओं के साथ प्रधानमंत्री की बातचीत का मूल पाठ",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355859",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:53",
-      "ts": "2026-12-28T13:53:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355844": {
-      "title": "श्रम बल में बढ़ती भागीदारी",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355844",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:14",
-      "ts": "2026-12-28T12:14:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355838": {
-      "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने राष्ट्रीय बाल पुरस्कार विजेताओं के साथ संवाद किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355838",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:01",
-      "ts": "2026-12-28T12:01:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355802": {
-      "title": "प्रधानमंत्री ने आंध्र प्रदेश के कुर्नूल जिले में हुई दुर्घटना में लोगों की मृत्यु पर शोक व्यक्त किया",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355802",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "10:32",
-      "ts": "2026-12-28T10:32:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355803": {
-      "title": "प्रधानमंत्री ने एक संस्कृत सुभाषितम् साझा किया, जिसमें बताया गया है कि शासन और नीति-निर्माण में व्यक्तिगत हितों के बजाय सदैव जनकल्याण को प्राथमिकता दी जानी चाहिए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355803",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "09:33",
-      "ts": "2026-12-28T09:33:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355776": null
-  }
+  "checked": {}
 }
