@@ -1,7 +1,88 @@
 {
   "date": "2026-12-31",
-  "updated": "03:47",
+  "updated": "08:23",
   "items": [
+    {
+      "title": "Douglas Alexander: 2027 Will Deliver for Scotland",
+      "link": "https://www.gov.uk/government/news/douglas-alexander-2027-will-deliver-for-scotland",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2026-12-31T05:31:04+05:30"
+    },
+    {
+      "title": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
+      "link": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:10",
+      "ts": "2026-12-31T04:10:37+05:30"
+    },
+    {
+      "title": "UK celebrates recipients from Northern Ireland in HM The King's New Year Honours List",
+      "link": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-northern-ireland-in-hm-the-kings-new-year-honours-list",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:01+05:30"
+    },
+    {
+      "title": "Dstl scientists recognised in King's New Year Honours 2026",
+      "link": "https://www.gov.uk/government/news/dstl-scientists-recognised-in-kings-new-year-honours-2026",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:01+05:30"
+    },
+    {
+      "title": "Former SFO Director made a CBE in New Year Honours",
+      "link": "https://www.gov.uk/government/news/former-sfo-director-made-a-cbe-in-new-year-honours",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:01+05:30"
+    },
+    {
+      "title": "The Military and Civilian Divisions of the New Year Honours 2027",
+      "link": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:00+05:30"
+    },
+    {
+      "title": "Scots celebrated in HM The King's New Year Honours List",
+      "link": "https://www.gov.uk/government/news/scots-celebrated-in-hm-the-kings-new-year-honours-list",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:00+05:30"
+    },
+    {
+      "title": "UK celebrates recipients from Wales in HM The King's New Year Honours List",
+      "link": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-wales-in-hm-the-kings-new-year-honours-list--2",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:00+05:30"
+    },
+    {
+      "title": "UK celebrates change-makers and campaigners from across the UK in HM The King's New Year Honours list",
+      "link": "https://www.gov.uk/government/news/uk-celebrates-change-makers-and-campaigners-from-across-the-uk-in-hm-the-kings-new-year-honours-list",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:00",
+      "ts": "2026-12-31T04:00:00+05:30"
+    },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
@@ -74,7 +155,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 9,
       "note": ""
     },
     {
