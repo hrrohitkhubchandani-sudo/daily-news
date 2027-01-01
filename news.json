@@ -1,168 +1,14 @@
 {
-  "date": "2027-01-01",
-  "updated": "17:35",
-  "items": [
-    {
-      "title": "A very hopeful day- a smoke-free generation",
-      "link": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "16:32",
-      "ts": "2027-01-01T16:32:03+05:30"
-    },
-    {
-      "title": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:07",
-      "ts": "2027-01-01T16:07:00+05:30"
-    },
-    {
-      "title": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:55",
-      "ts": "2027-01-01T15:55:00+05:30"
-    },
-    {
-      "title": "Support to give millions breathing space comes into force",
-      "link": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "15:52",
-      "ts": "2027-01-01T15:52:54+05:30"
-    },
-    {
-      "title": "राष्ट्रीय उपभोक्ता हेल्पलाइन के जरिए शिकायतों की निगरानी और विश्लेषण को बेहतर बनाने के लिए 'सजग डैशबोर्ड' की शुरुआत",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:52",
-      "ts": "2027-01-01T15:52:00+05:30"
-    },
-    {
-      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने आज नई दिल्ली में गृह मंत्रालय की विभिन्न योजनाओं, परियोजनाओं, नागरिक-केंद्रित पहलों (Citizen-Centric Initiatives) तथा सेवा वितरण (Service Deliveries) की रियल टाइम मॉनिटरिंग के लिए विकसित किए गए MHA Dashboard की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:16",
-      "ts": "2027-01-01T15:16:00+05:30"
-    },
-    {
-      "title": "श्री सुनील कुमार सिंह ने वित्त मंत्रालय में राजस्व विभाग के अंतर्गत केंद्रीय प्रत्यक्ष कर बोर्ड (सीबीडीटी) अध्यक्ष के तौर पर कार्यभार संभाला",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358195",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:40",
-      "ts": "2027-01-01T14:40:00+05:30"
-    },
-    {
-      "title": "भारत सरकार और एडीबी ने बिहार में सड़क कनेक्टिविटी को बेहतर बनाने के लिए 200 मिलियन डॉलर के लोन समझौते पर हस्ताक्षर किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358193",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:20",
-      "ts": "2027-01-01T14:20:00+05:30"
-    },
-    {
-      "title": "21वें रोजगार मेले के अंतर्गत प्रधानमंत्री 2 जनवरी को नवनियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358133",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:02",
-      "ts": "2027-01-01T14:02:00+05:30"
-    },
-    {
-      "title": "'परीक्षा पे चर्चा 2027' के दसवें संस्करण के लिए पंजीकरण शुरू",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358144",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:43",
-      "ts": "2027-01-01T13:43:00+05:30"
-    },
-    {
-      "title": "मोढेरा सूर्य मंदिर के एक हजार वर्ष पर आस्था और स्वाभिमान का उत्सव बना ‘स्वाभिमान सूर्योत्सव’",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358097",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:06",
-      "ts": "2027-01-01T13:06:00+05:30"
-    },
-    {
-      "title": "सरकार ने दूरसंचार (टेलीविजन, रेडियो और संबंधित सेवाएं) नियम, 2026 अधिसूचित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:25",
-      "ts": "2027-01-01T12:25:00+05:30"
-    },
-    {
-      "title": "रेल (संशोधन) अधिनियम, 2026",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358241",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:52",
-      "ts": "2027-01-01T11:52:00+05:30"
-    },
-    {
-      "title": "सरकार ने भारत के औद्योगिक विकास का अपने शुद्ध शून्य मार्ग के साथ संतुलन आगे बढ़ाते हुए लोहा और इस्पात क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्य अधिसूचित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:04",
-      "ts": "2027-01-01T11:04:00+05:30"
-    },
-    {
-      "title": "Historic day in fight against harms of smoking",
-      "link": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2027-01-01T05:31:08+05:30"
-    },
-    {
-      "title": "Biggest Great British Rail Sale yet: 4 million half-price tickets on offer",
-      "link": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2027-01-01T05:31:08+05:30"
-    },
-    {
-      "title": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
-      "link": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
-      "source": "GOV.UK: News and communications",
-      "country": "United Kingdom",
-      "category": "Government",
-      "time": "05:31",
-      "ts": "2027-01-01T05:31:07+05:30"
-    }
-  ],
+  "date": "2027-01-02",
+  "updated": "01:44",
+  "items": [],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 12,
+      "today": 0,
       "note": ""
     },
     {
@@ -218,7 +64,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 5,
+      "today": 0,
       "note": ""
     },
     {
@@ -231,139 +77,25 @@
     }
   ],
   "checked": {
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357894": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357944": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357893": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357934": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357887": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357862": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357811": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357847": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357806": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357843": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357812": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357834": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357825": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357830": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357837": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357723": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184": {
-      "title": "सरकार ने कपास के आयात पर सीमा शुल्क में छूट 30 जून 2027 तक बढ़ाई",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "16:07",
-      "ts": "2027-01-01T16:07:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211": {
-      "title": "गुणवत्ता और वित्तीय व्यवहार्यता सुनिश्चित करने के लिए एनएचएआई ने बार–बिलाड़ा–जोधपुर राजमार्ग रखरखाव अनुबंध की असामान्य रूप से कम बोली खारिज की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:55",
-      "ts": "2027-01-01T15:55:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182": {
-      "title": "राष्ट्रीय उपभोक्ता हेल्पलाइन के जरिए शिकायतों की निगरानी और विश्लेषण को बेहतर बनाने के लिए 'सजग डैशबोर्ड' की शुरुआत",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358182",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:52",
-      "ts": "2027-01-01T15:52:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138": {
-      "title": "केन्द्रीय गृह मंत्री श्री अमित शाह ने आज नई दिल्ली में गृह मंत्रालय की विभिन्न योजनाओं, परियोजनाओं, नागरिक-केंद्रित पहलों (Citizen-Centric Initiatives) तथा सेवा वितरण (Service Deliveries) की रियल टाइम मॉनिटरिंग के लिए विकसित किए गए MHA Dashboard की समीक्षा की",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358138",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "15:16",
-      "ts": "2027-01-01T15:16:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358195": {
-      "title": "श्री सुनील कुमार सिंह ने वित्त मंत्रालय में राजस्व विभाग के अंतर्गत केंद्रीय प्रत्यक्ष कर बोर्ड (सीबीडीटी) अध्यक्ष के तौर पर कार्यभार संभाला",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358195",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:40",
-      "ts": "2027-01-01T14:40:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358193": {
-      "title": "भारत सरकार और एडीबी ने बिहार में सड़क कनेक्टिविटी को बेहतर बनाने के लिए 200 मिलियन डॉलर के लोन समझौते पर हस्ताक्षर किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358193",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:20",
-      "ts": "2027-01-01T14:20:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358133": {
-      "title": "21वें रोजगार मेले के अंतर्गत प्रधानमंत्री 2 जनवरी को नवनियुक्त युवाओं को 71,000 से अधिक नियुक्ति पत्र वितरित करेंगे",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358133",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "14:02",
-      "ts": "2027-01-01T14:02:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358144": {
-      "title": "'परीक्षा पे चर्चा 2027' के दसवें संस्करण के लिए पंजीकरण शुरू",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358144",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:43",
-      "ts": "2027-01-01T13:43:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358097": {
-      "title": "मोढेरा सूर्य मंदिर के एक हजार वर्ष पर आस्था और स्वाभिमान का उत्सव बना ‘स्वाभिमान सूर्योत्सव’",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358097",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "13:06",
-      "ts": "2027-01-01T13:06:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087": {
-      "title": "सरकार ने दूरसंचार (टेलीविजन, रेडियो और संबंधित सेवाएं) नियम, 2026 अधिसूचित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358087",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "12:25",
-      "ts": "2027-01-01T12:25:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358241": {
-      "title": "रेल (संशोधन) अधिनियम, 2026",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358241",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:52",
-      "ts": "2027-01-01T11:52:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063": {
-      "title": "सरकार ने भारत के औद्योगिक विकास का अपने शुद्ध शून्य मार्ग के साथ संतुलन आगे बढ़ाते हुए लोहा और इस्पात क्षेत्र के लिए ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्य अधिसूचित किए",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358063",
-      "source": "PIB, Government of India (Hindi)",
-      "country": "India",
-      "category": "Government",
-      "time": "11:04",
-      "ts": "2027-01-01T11:04:00+05:30"
-    },
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358064": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358015": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358086": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358057": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358387": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358376": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358344": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358334": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358323": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358341": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358338": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358309": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358315": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358306": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358275": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358284": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358276": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358292": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358279": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358342": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211": null
   }
 }
