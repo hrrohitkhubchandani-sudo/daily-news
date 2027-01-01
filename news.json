@@ -1,7 +1,35 @@
 {
   "date": "2027-01-01",
-  "updated": "04:54",
-  "items": [],
+  "updated": "09:23",
+  "items": [
+    {
+      "title": "Historic day in fight against harms of smoking",
+      "link": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2027-01-01T05:31:08+05:30"
+    },
+    {
+      "title": "Biggest Great British Rail Sale yet: 4 million half-price tickets on offer",
+      "link": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2027-01-01T05:31:08+05:30"
+    },
+    {
+      "title": "Professor Madeleine Campbell reappointed as chair of the Animal Welfare Committee, along with five committee members",
+      "link": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "05:31",
+      "ts": "2027-01-01T05:31:07+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -64,7 +92,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 3,
       "note": ""
     },
     {
@@ -96,6 +124,8 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357832": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357836": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357845": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357750": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357998": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357999": null
   }
 }
