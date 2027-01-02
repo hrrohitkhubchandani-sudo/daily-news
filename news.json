@@ -1,7 +1,17 @@
 {
   "date": "2027-01-02",
-  "updated": "01:44",
-  "items": [],
+  "updated": "06:55",
+  "items": [
+    {
+      "title": "PM call with President Trump of the United States: 1 January 2027",
+      "link": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
+      "source": "GOV.UK: News and communications",
+      "country": "United Kingdom",
+      "category": "Government",
+      "time": "04:36",
+      "ts": "2027-01-02T04:36:08+05:30"
+    }
+  ],
   "health": [
     {
       "name": "PIB, Government of India (Hindi)",
@@ -64,7 +74,7 @@
       "country": "United Kingdom",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 1,
       "note": ""
     },
     {
