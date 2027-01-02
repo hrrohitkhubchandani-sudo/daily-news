@@ -1,7 +1,43 @@
 {
   "date": "2027-01-02",
-  "updated": "06:55",
+  "updated": "13:33",
   "items": [
+    {
+      "title": "वीडियो कॉन्फ्रेंसिंग के जरिए 21वें रोजगार मेले में नियुक्ति पत्र वितरण के दौरान प्रधानमंत्री के संबोधन का मूल पाठ",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:57",
+      "ts": "2027-01-02T12:57:00+05:30"
+    },
+    {
+      "title": "राष्ट्रीय शक्ति का नया आधार",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358422",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:18",
+      "ts": "2027-01-02T11:18:00+05:30"
+    },
+    {
+      "title": "विश्व गिरमिटिया गेम्स 2027",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:08",
+      "ts": "2027-01-02T10:08:00+05:30"
+    },
+    {
+      "title": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "08:32",
+      "ts": "2027-01-02T08:32:00+05:30"
+    },
     {
       "title": "PM call with President Trump of the United States: 1 January 2027",
       "link": "https://www.gov.uk/government/news/pm-call-with-president-trump-of-the-united-states-1-january-2027",
@@ -18,7 +54,7 @@
       "country": "India",
       "ok": true,
       "entries": 20,
-      "today": 0,
+      "today": 4,
       "note": ""
     },
     {
@@ -106,6 +142,47 @@
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358307": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358247": null,
     "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358184": null,
-    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211": null
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358211": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443": {
+      "title": "वीडियो कॉन्फ्रेंसिंग के जरिए 21वें रोजगार मेले में नियुक्ति पत्र वितरण के दौरान प्रधानमंत्री के संबोधन का मूल पाठ",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358443",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "12:57",
+      "ts": "2027-01-02T12:57:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358422": {
+      "title": "राष्ट्रीय शक्ति का नया आधार",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358422",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "11:18",
+      "ts": "2027-01-02T11:18:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415": {
+      "title": "विश्व गिरमिटिया गेम्स 2027",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358415",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "10:08",
+      "ts": "2027-01-02T10:08:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409": {
+      "title": "प्रधानमंत्री ने मन्नथु पद्मनाभन जी की जयंती पर उनका स्मरण किया",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358409",
+      "source": "PIB, Government of India (Hindi)",
+      "country": "India",
+      "category": "Government",
+      "time": "08:32",
+      "ts": "2027-01-02T08:32:00+05:30"
+    },
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358412": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358414": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358411": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358416": null,
+    "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358453": null
   }
 }
